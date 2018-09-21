@@ -1,0 +1,1 @@
+MicrobeTrace has the ability to generate Flow Diagrams (specifically, [alluvial](https://en.wikipedia.org/wiki/Alluvial_diagram) or [Sankey diagrams](https://en.wikipedia.org/wiki/Sankey_diagram)). These can be generated from any data, as they rely exclusively on node characteristics.
