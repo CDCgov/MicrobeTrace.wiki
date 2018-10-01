@@ -1,4 +1,4 @@
-**Note:** If you're a MicrobeTrace User, this section is unlikely to mean anything or be on any use to you.
+**Please note that this page is for developers and likely does not contain any information relevant to users of MicrobeTrace.**
 
 In general, MicrobeTrace tries to adhere to the following style guide:
 
