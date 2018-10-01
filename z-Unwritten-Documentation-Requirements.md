@@ -4,7 +4,7 @@ If the above warning hasn't dissuaded you and you read this document, and see a 
 
 ## Inputs
 
-content of input file screen including status messages, progress bar.
+content of input file screen including status messages.
 
 * description of input checking, error and information dialog boxes - i.e. might
   go wrong with csv and fasta inputs
