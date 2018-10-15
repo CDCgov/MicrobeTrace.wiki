@@ -101,7 +101,17 @@ and do amazing things with it, be my guest.
 
 ## Other stuff
 
-In addition to MicrobeTrace, several related Open Source projects have been developed or improved-upon in support of MicrobeTrace. These are:
+In addition to MicrobeTrace, several related Open Source projects have been employed, developed or improved-upon in support of MicrobeTrace. These are:
+
+### [NtSeq](https://github.com/keithwhor/NtSeq)
+
+This is the library that MicrobeTrace uses for ungapped alignments. It's
+[blisteringly fast](http://keithwhor.github.io/NtSeq/#benchmarks-and-tests)
+because [it uses binary encoding and bitwise comparisons for nucleotides.](https://medium.com/@keithwhor/nbeam-how-i-wrote-an-ultra-fast-dna-sequence-alignment-algorithm-in-javascript-c199e936da). Right now, MicrobeTrace uses it sort of like this:
+
+![](https://imgs.xkcd.com/comics/software_development.png)
+
+MicrobeTrace could leverage this encoding scheme for faster computations, but sadly, NtSeq doesn't do much else besides Ungapped Alignments. I believe we could gain a substantial speed advantage by extending it to subsume the tasks of tn93 and bioseq (see below). 
 
 ### [tn93.js](https://www.npmjs.com/package/tn93)
 
@@ -123,13 +133,6 @@ Anyway, I've maintained tn93.js in [a separate repository](http://github.com/aab
 
 This is the library that MicrobeTrace uses for gapped alignments. I didn't code it originally, but I added the scaffolding to make it work in Node and in Browser, and [published it on NPM](https://www.npmjs.com/package/bioseq). It's generally fine, but you should know what it is (just in case).
 
-### [NtSeq](https://github.com/keithwhor/NtSeq)
-
-This is the library that MicrobeTrace uses for ungapped alignments. It's
-[blisteringly fast](http://keithwhor.github.io/NtSeq/#benchmarks-and-tests)
-because [it uses binary encoding and bitwise comparisons for nucleotides.](https://medium.com/@keithwhor/nbeam-how-i-wrote-an-ultra-fast-dna-sequence-alignment-algorithm-in-javascript-c199e936da)
-Sadly, it doesn't do much else. We should really extend it to subsume the task of the above two libraries. I believe we could gain a substantial speed advantage.
-
 ### [AlignmentViewer](https://github.com/AABoyles/AlignmentViewer)
 
-In past iterations, MicrobeTrace used [MSAViewer](http://msa.biojs.net/) to show sequences. However, MSAViewer's esoteric handling of its dependencies made it a bad candidate for inclusion in a larger application like MicrobeTrace. However, there weren't any other viable alternatives, so we wrote one.
+In past iterations, MicrobeTrace used [MSAViewer](http://msa.biojs.net/) to show sequences. However, MSAViewer's esoteric handling of its dependencies made it a bad candidate for inclusion in a larger application like MicrobeTrace. However, there weren't any other viable alternatives, so we wrote one. It's OK, but feature-limited and possibly a bit slower than absolutely necessary.
