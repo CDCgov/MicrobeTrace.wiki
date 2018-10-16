@@ -97,11 +97,18 @@ the best I could do to begin with. If you can take
 and do amazing things with it, be my guest.
 3. The Algorithm - We're computing a distance matrix, which is an O(kN^2) operation, where N is the number of sequences and k is the length of the sequences. However, all we need is actually to know whether any two nodes are within some threshold of each other, not the exact distance. Accordingly, we may be able to compute a consensus sequence and distance from each node to the consensus. Then, in lieu of computing each pairwise distance, we can compute the difference and sum of their consensus distances, and if that range covers the default threshold value, only then do we know we need to compute the actual genetic distance. (Huge Hat tip to @Sergey-Knyazev for designing this scheme). Now we just need to implement it.
 4. The Output - The network is rendered to the browser using [D3](https://d3js.org/), generating SVG. However, SVG is extremely costly for large networks (>1e4 elements). We should transition to [a blend](https://engineering.mongodb.com/post/d3-round-two-how-to-blend-html5-canvas-with-svg-to-speed-up-rendering) of SVG (for selection identifiers) and Canvas (for everything else) to keep the DOM from dragging.
-4. The data architecture - we've come close to a writing fully-featured network library in javascript. It's primary components can be found in the `app` global (from `scripts/common.js`), but we've toyed with the idea of spinning it out for others to use.
+5. The Data Architecture - we've come close to a writing fully-featured network library in javascript. It's primary components can be found in the `app` global (from `scripts/common.js`), but we've toyed with the idea of spinning it out for others to use.
+6. Data Security - Being a browser-based, offline application, MicrobeTrace is pretty secure by default. However, we have some ideas about ways that data could be compromised. Most of these are (far) outside of MicrobeTrace's control, but maybe some aren't. This is a topic worth investigating, but we'd prefer to discuss it offline (for obvious reasons).
 
-## Other stuff
+## Contribute to other Open Source Projects to Help MicrobeTrace
 
-In addition to MicrobeTrace, several related Open Source projects have been employed, developed or improved-upon in support of MicrobeTrace. These are:
+### [Phylotree](http://phylotree.hyphy.org/documentation/) and [neighbor-joining](https://github.com/biosustain/neighbor-joining)
+
+MicrobeTrace has, at various times in its history, employed MSAViewer, Phylotree, Phylocanvas, and bare D3 in the construction of its phylogenetic trees. The first pass at this was actually a mistake: MicrobeTrace used an unconfigured MSAViewer, which includes a phylogenetic tree (for some reason). @nrf1 discovered it, started using it, and requested some support for it. Once we realized this could be a useful supplement to MicrobeTrace's core network-based functionality, we looked into supporting it properly.
+
+Because MicrobeTrace isolates its views, we needed to transition away from MSAViewer (which has been a good long-term development decision). However, that left us with the new responsibilities of computing the tree and visualizing it. To compute the tree, we started by using [neighbor-joining](https://github.com/biosustain/neighbor-joining), which is technically only works in node.js. At the time this was fine, since MicrobeTrace was [an electron app](https://github.com/CDCGov/MicrobeTrace/). However, when we transitioned to WebMicrobeTrace, we had to recode it for the browser. There's no functionality in neighbor-joining that genuinely requires the node environment, so we were able to [browserify](http://browserify.org/) it with minimal hacking. However, we didn't automate the requisite process to generate [our version](https://github.com/CDCgov/WebMicrobeTrace/blob/master/vendor/neighbor-joining.js), and we didn't pass anything upstream to the ur-version of neighbor-joining. So, the first opportunity is to contribute to FOSS for MicrobeTrace is to (properly) patch neighbor-joining to work on the browser natively.
+
+Now with our trees computed, all that was left was to plug them into a Tree viewer. We chose Phylotree at first because of its extensive feature set. However, we needed a visualization that didn't rely on an earlier version of d3 than the one MicrobeTrace uses (^5.0.0), and Phylotree uses d3 3.0. To work around this, we've hacked a version of phylotree that uses the global variable `d3v3`, but there's no reason it should be stuck in the past like that. I don't suspect the phylotree dev team [will tackle that project soon](https://github.com/veg/phylotree.js/issues/44), so a great FOSS contribution opportunity would be to fork it and patch it to work with d3v5 (also submit a pull request to remain in good taste, although I don't imagine it'd be accepted).
 
 ### [NtSeq](https://github.com/keithwhor/NtSeq)
 
@@ -112,6 +119,10 @@ because [it uses binary encoding and bitwise comparisons for nucleotides.](https
 ![](https://imgs.xkcd.com/comics/software_development.png)
 
 MicrobeTrace could leverage this encoding scheme for faster computations, but sadly, NtSeq doesn't do much else besides Ungapped Alignments. I believe we could gain a substantial speed advantage by extending it to subsume the tasks of tn93 and bioseq (see below). 
+
+## Libraries we built Specifically for MicrobeTrace
+
+In addition to MicrobeTrace, several related Open Source projects have been employed, developed or improved-upon in support of MicrobeTrace. These are:
 
 ### [tn93.js](https://www.npmjs.com/package/tn93)
 
