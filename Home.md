@@ -5,7 +5,7 @@ For additional information, download and read the [User Manual](https://github.c
 ## Before Use
 
 * [System Requirements](https://github.com/CDCgov/MicrobeTrace/wiki/System-Requirements)
-* [Download Sample Data](https://github.com/CDCgov/MicrobeTrace/blob/master/demo/MicrobetraceDemoData.zip)
+* [Download Sample Data](https://github.com/CDCgov/MicrobeTrace/raw/master/demo/MicrobetraceDemoData.zip)
 
 ## [Inputs](https://github.com/CDCgov/MicrobeTrace/wiki/Inputs)
 
