@@ -5,7 +5,7 @@ MicrobeTrace is designed to be an easy-to-deploy, client-side application. Howev
 ```{bash}
 # 1. Clone MicrobeTrace
 
-git clone https://github.com/CDCgov/WebMicrobeTrace.git && cd WebMicrobeTrace
+git clone https://github.com/CDCgov/MicrobeTrace.git && cd MicrobeTrace
 
 # 2. Download Dependencies
 
@@ -24,7 +24,7 @@ You should now be able to access your MicrobeTrace instance by visiting http://l
 
 The public instance of MicrobeTrace is currently served from Heroku, following the `master` branch of the repository. If you'd like to mirror this architecture for your own instance of MicrobeTrace, simply:
 
-1. [Fork this Repository](https://github.com/CDCgov/WebMicrobeTrace).
+1. [Fork this Repository](https://github.com/CDCgov/MicrobeTrace).
 2. [Create a new Heroku App](https://dashboard.heroku.com/new-app).
 3. Point the Heroku app to your fork of the MicrobeTrace Repo.
 4. Set Heroku to update automatically whenever `whateveryourbranchis` is updated.

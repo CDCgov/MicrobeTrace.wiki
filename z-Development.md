@@ -14,9 +14,9 @@ To develop, you're going to need a computer with:
 
 ## Getting Started
 
-To jump right to development, [Fork the repository](https://github.com/CDCgov/WebMicrobeTrace#fork-destination-box). Once Github finishes, open up your terminal emulator, `cd` over to your favorite projects directory, and clone your fork of the repository. i.e., run 
+To jump right to development, [Fork the repository](https://github.com/CDCgov/MicrobeTrace#fork-destination-box). Once Github finishes, open up your terminal emulator, `cd` over to your favorite projects directory, and clone your fork of the repository. i.e., run 
 
-    git clone https://github.com/<your-github-username>/MicrobeTRACE.git
+    git clone https://github.com/<your-github-username>/MicrobeTrace.git
 
 This will download this repo. Next, enter the repository:
 
@@ -40,7 +40,7 @@ This will launch the server, but not your browser. Open your preferred browser a
 
 ## Design
 
-The basic design of MicrobeTrace works like this: first, the browser loads the [`index.html`](https://github.com/CDCgov/WebMicrobeTrace/blob/master/index.html) file, like every other static file load at the root of a directory. That file contains the core DOM for the app, as well as link and script tags for all dependencies used by more than one widget in the app. However, most importantly, it contains an in-line Javascript which sets up this MicrobeTrace session. It also sets up the DOM components which must be [procedurally constructed](http://golden-layout.com/), rather than statically interpreted. Finally, it loads the contents of [`components/files.html`](https://github.com/CDCgov/WebMicrobeTrace/blob/master/components/files.html)
+The basic design of MicrobeTrace works like this: first, the browser loads the [`index.html`](https://github.com/CDCgov/MicrobeTrace/blob/master/index.html) file, like every other static file load at the root of a directory. That file contains the core DOM for the app, as well as link and script tags for all dependencies used by more than one widget in the app. However, most importantly, it contains an in-line Javascript which sets up this MicrobeTrace session. It also sets up the DOM components which must be [procedurally constructed](http://golden-layout.com/), rather than statically interpreted. Finally, it loads the contents of [`components/files.html`](https://github.com/CDCgov/MicrobeTrace/blob/master/components/files.html)
 
 Each file in the `components/` directory mirrors the structure of `index.html`. At the top are the `link`s to the stylesheets required by the view, followed by the DOM content, followed by an in-line Javascript to set up the view's interactive features.
 
@@ -66,8 +66,8 @@ session.style - everything needed to color, draw and style your session.
 
 ## Getting your feet wet
 
-1. Testing - [(Our testing regime)](https://github.com/CDCgov/WebMicrobeTrace/tree/master/test) leaves something to be desired. We need to develop a battery of Unit tests, E2E tests, and adversarial tests, along with an automated testing infrastructure to verify application consistency before deployment.
-2. Check out what's going on [in the issues](https://github.com/CDCgov/WebMicrobeTrace/issues). Try picking a feature request and seeing if you can implement it.
+1. Testing - [(Our testing regime)](https://github.com/CDCgov/MicrobeTrace/tree/master/test) leaves something to be desired. We need to develop a battery of Unit tests, E2E tests, and adversarial tests, along with an automated testing infrastructure to verify application consistency before deployment.
+2. Check out what's going on [in the issues](https://github.com/CDCgov/MicrobeTrace/issues). Try picking a feature request and seeing if you can implement it.
 
 ### Adding a component
 
@@ -81,7 +81,7 @@ are some good places to start.
 1. The DOM Architecture - This is a biggie. Right now, this project is mostly
 powered by jQuery spaghetti. It works if you (the developer) catch all the edge
 cases, but there are a lot of things that can go wrong. The exception to this is
-the [table view](https://github.com/CDCgov/WebMicrobeTrace/blob/master/components/table.html),
+the [table view](https://github.com/CDCgov/MicrobeTrace/blob/master/components/table.html),
 which is powered by [Vue.js](https://vuejs.org/). This could just as easily be
 [React](), [Angular 2](), [Moon](), [backbonejs](http://backbonejs.org/), <whatever's popular now>, etc...
 Basically, we should probably transition views away from jQuery towards more MV*.
@@ -106,7 +106,7 @@ and do amazing things with it, be my guest.
 
 MicrobeTrace has, at various times in its history, employed MSAViewer, Phylotree, Phylocanvas, and bare D3 in the construction of its phylogenetic trees. The first pass at this was actually a mistake: MicrobeTrace used an unconfigured MSAViewer, which includes a phylogenetic tree (for some reason). @nrf1 discovered it, started using it, and requested some support for it. Once we realized this could be a useful supplement to MicrobeTrace's core network-based functionality, we looked into supporting it properly.
 
-Because MicrobeTrace isolates its views, we needed to transition away from MSAViewer (which has been a good long-term development decision). However, that left us with the new responsibilities of computing the tree and visualizing it. To compute the tree, we started by using [neighbor-joining](https://github.com/biosustain/neighbor-joining), which is technically only works in node.js. At the time this was fine, since MicrobeTrace was [an electron app](https://github.com/CDCGov/MicrobeTrace/). However, when we transitioned to WebMicrobeTrace, we had to recode it for the browser. There's no functionality in neighbor-joining that genuinely requires the node environment, so we were able to [browserify](http://browserify.org/) it with minimal hacking. However, we didn't automate the requisite process to generate [our version](https://github.com/CDCgov/WebMicrobeTrace/blob/master/vendor/neighbor-joining.js), and we didn't pass anything upstream to the ur-version of neighbor-joining. So, the first opportunity is to contribute to FOSS for MicrobeTrace is to (properly) patch neighbor-joining to work on the browser natively.
+Because MicrobeTrace isolates its views, we needed to transition away from MSAViewer (which has been a good long-term development decision). However, that left us with the new responsibilities of computing the tree and visualizing it. To compute the tree, we started by using [neighbor-joining](https://github.com/biosustain/neighbor-joining), which is technically only works in node.js. At the time this was fine, since MicrobeTrace was [an electron app](https://github.com/CDCgov/MicrobeTrace/). However, when we transitioned to MicrobeTrace, we had to recode it for the browser. There's no functionality in neighbor-joining that genuinely requires the node environment, so we were able to [browserify](http://browserify.org/) it with minimal hacking. However, we didn't automate the requisite process to generate [our version](https://github.com/CDCgov/MicrobeTrace/blob/master/vendor/neighbor-joining.js), and we didn't pass anything upstream to the ur-version of neighbor-joining. So, the first opportunity is to contribute to FOSS for MicrobeTrace is to (properly) patch neighbor-joining to work on the browser natively.
 
 Now with our trees computed, all that was left was to plug them into a Tree viewer. We chose Phylotree at first because of its extensive feature set. However, we needed a visualization that didn't rely on an earlier version of d3 than the one MicrobeTrace uses (^5.0.0), and Phylotree uses d3 3.0. To work around this, we've hacked a version of phylotree that uses the global variable `d3v3`, but there's no reason it should be stuck in the past like that. I don't suspect the phylotree dev team [will tackle that project soon](https://github.com/veg/phylotree.js/issues/44), so a great FOSS contribution opportunity would be to fork it and patch it to work with d3v5 (also submit a pull request to remain in good taste, although I don't imagine it'd be accepted).
 

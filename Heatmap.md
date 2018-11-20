@@ -10,7 +10,7 @@ You can see the actual distance metric by hovering over the desired cell in the 
 
 ## Modifying
 
-The heatmap can be customized to suit your styling preferences. Click on "Edit" and "Settings" to open the settings modal. You can select the [distance metric](https://github.com/CDCgov/WebMicrobeTrace/wiki/Distance-Metrics) used to populate the heatmap.
+The heatmap can be customized to suit your styling preferences. Click on "Edit" and "Settings" to open the settings modal. You can select the [distance metric](https://github.com/CDCgov/MicrobeTrace/wiki/Distance-Metrics) used to populate the heatmap.
 
 By default, the heatmap shows values emanating from bottom-left to top right, but this can be reconfigured to suit your use case by inverting either or both axes.
 

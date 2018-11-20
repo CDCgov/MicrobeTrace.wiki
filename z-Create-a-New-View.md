@@ -2,7 +2,7 @@ So you want to create a new view? Cool! Here's what you'll need to know. (Verbia
 
 ## Step 1: Pick a Model to Copy
 
-The fastest way to bootstrap a new view is to simply duplicate the most similar [existing view](https://github.com/CDCgov/WebMicrobeTrace/tree/master/components). Any view should be considered fair game, but I'd advise against using the 2d Network or Map views. They're the most complex parts of the app, and once you start to change things, the bug farm will really ramp up.
+The fastest way to bootstrap a new view is to simply duplicate the most similar [existing view](https://github.com/CDCgov/MicrobeTrace/tree/master/components). Any view should be considered fair game, but I'd advise against using the 2d Network or Map views. They're the most complex parts of the app, and once you start to change things, the bug farm will really ramp up.
 
 When you're picking a view to copy, some things to consider:
 

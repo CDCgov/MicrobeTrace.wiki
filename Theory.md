@@ -25,7 +25,7 @@ Well, it only takes one mutation to transform A into B, so let's say that happen
 
 ## Scaling up
 
-This type of reasoning is fundamentally based on computing the genetic distances between sequences. The type of genetic distance in this case is called [Single Nucleotide Polymorphisms](https://github.com/CDCgov/WebMicrobeTrace/wiki/SNPs), but that's just the fancy name for "count of letters that changed." A and B have a distance of 1, B and C have a distance of 1, and A and C have a distance of 2. When you give MicrobeTrace a [FASTA file](FASTA-File), it does this to every pair of sequences in that file. (Note that MicrobeTrace computes SNPs, but by default uses a different genetic distance algorithm called [TN93](https://en.wikipedia.org/wiki/Models_of_DNA_evolution#TN93_model_(Tamura_and_Nei_1993)), but the general principle is similar).
+This type of reasoning is fundamentally based on computing the genetic distances between sequences. The type of genetic distance in this case is called [Single Nucleotide Polymorphisms](https://github.com/CDCgov/MicrobeTrace/wiki/SNPs), but that's just the fancy name for "count of letters that changed." A and B have a distance of 1, B and C have a distance of 1, and A and C have a distance of 2. When you give MicrobeTrace a [FASTA file](FASTA-File), it does this to every pair of sequences in that file. (Note that MicrobeTrace computes SNPs, but by default uses a different genetic distance algorithm called [TN93](https://en.wikipedia.org/wiki/Models_of_DNA_evolution#TN93_model_(Tamura_and_Nei_1993)), but the general principle is similar).
 
 We can represent this data as an [edge list](Edge-CSV), like so:
 

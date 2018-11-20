@@ -14,4 +14,4 @@ We can [polyfill](https://en.wikipedia.org/wiki/Polyfill_(programming)) those fe
 
 Good Question! We could possibly build IE-compatibility by structuring a build system around the [Babel interpreter](https://babeljs.io/), which can be set to [target IE11](https://babeljs.io/docs/plugins/preset-env/#targetsbrowsers) (or even possibly earlier versions). If MicrobeTrace ever becomes IE-compatible, it will almost certainly because of Babel (or some sort of successor to it).
 
-We've never built Babel into the production pipeline because we haven't needed to (yet). If you urgently need IE Support in MicrobeTrace for a cluster investigation, please [file an issue requesting it](https://github.com/CDCgov/WebMicrobeTrace/issues/new).
+We've never built Babel into the production pipeline because we haven't needed to (yet). If you urgently need IE Support in MicrobeTrace for a cluster investigation, please [file an issue requesting it](https://github.com/CDCgov/MicrobeTrace/issues/new).

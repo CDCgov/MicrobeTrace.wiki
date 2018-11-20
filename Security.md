@@ -22,7 +22,7 @@ If you search for MicrobeTrace on Google, you won't have to look far before you 
 
 Well, no; That's not how that works. For some context, here's what really happened: In early 2018, the IT department for the State of Kentucky was considering clearing MicrobeTrace (which at that time was a *desktop application*) for use on their computer systems. They hired a reputable security professional to perform an audit of MicrobeTrace. In the course of his audit, [he discovered](https://github.com/wshepherd0010/advisories/blob/master/CVE-2018-8974.md) a way that an attacker could gain access to a computer running MicrobeTrace by including some bad data in a dataset that the user would attempt to analyze using MicrobeTrace.
 
-(In case you're interested in the specifics of the exploit, it was an XSS attack by [inserting a script tag into a CSV file](https://github.com/CDCgov/WebMicrobeTrace/blob/master/test/adversarial/linksFieldnameInjection.csv)).
+(In case you're interested in the specifics of the exploit, it was an XSS attack by [inserting a script tag into a CSV file](https://github.com/CDCgov/MicrobeTrace/blob/master/test/adversarial/linksFieldnameInjection.csv)).
 
 We resolved that specific bug as quickly as possible, but failed to do so perfectly. In assessing our solution, the auditor discovered [another similar way](https://github.com/wshepherd0010/advisories/blob/master/CVE-2018-9113.md) to compromise the data. Following this, we changed tactics and protected MicrobeTrace against the entire class of exploits. MicrobeTrace is safe from this sort of attack, and has been in every release since.
 

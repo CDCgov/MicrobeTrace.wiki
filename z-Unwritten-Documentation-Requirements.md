@@ -1,6 +1,6 @@
-This page contains a list of topics which require help files, but those help files have not yet been written. If you're seeking help using MicrobeTrace, please see visit the [Help Portal](https://github.com/CDCgov/WebMicrobeTrace/wiki).
+This page contains a list of topics which require help files, but those help files have not yet been written. If you're seeking help using MicrobeTrace, please see visit the [Help Portal](https://github.com/CDCgov/MicrobeTrace/wiki).
 
-If the above warning hasn't dissuaded you and you read this document, and see a bullet point which you believe covers your use case, please review the [existing open issues](https://github.com/CDCgov/WebMicrobeTrace/issues) to see if someone else already shares your concern, and comment on the relevant issue if that is the case. If not, please [submit a new issue](https://github.com/CDCgov/WebMicrobeTrace/issues/new).
+If the above warning hasn't dissuaded you and you read this document, and see a bullet point which you believe covers your use case, please review the [existing open issues](https://github.com/CDCgov/MicrobeTrace/issues) to see if someone else already shares your concern, and comment on the relevant issue if that is the case. If not, please [submit a new issue](https://github.com/CDCgov/MicrobeTrace/issues/new).
 
 ## Inputs
 
