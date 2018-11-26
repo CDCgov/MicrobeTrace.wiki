@@ -57,21 +57,24 @@ Under the hood, MicrobeTrace tracks everything it needs in two global objects: `
 ### `session` in detail
 
 `session` contains all the information that is unique to that session of MicrobeTrace. Specifically:
+
 ```javascript
 session.data - all the data, as Javascript objects
 session.data.nodes - an array of distinct nodes (i.e. with a unique "id") as a Javascript object
 session.data.links - an array of distinct, non-directed links. While we may be able to paint arrows on links, link objects are deduplicated by checking for (a.source === b.source && a.target === b.target) || (a.source === b.target && a.target === b.source), meaning we cannot represent two directed links between two nodes.
+session.data.distance_matrix - an object containing an array of labels, and two-dimensional arrays of tn93s and snps.
+session.data.trees - an object containing newick strings (mapped to tn93 and snps).
 session.style - everything needed to color, draw and style your session.
 ```
 
 ## Getting your feet wet
 
-1. Testing - [(Our testing regime)](https://github.com/CDCgov/MicrobeTrace/tree/master/test) leaves something to be desired. We need to develop a battery of Unit tests, E2E tests, and adversarial tests, along with an automated testing infrastructure to verify application consistency before deployment.
-2. Check out what's going on [in the issues](https://github.com/CDCgov/MicrobeTrace/issues). Try picking a feature request and seeing if you can implement it.
+1. Check out what's going on [in the issues](https://github.com/CDCgov/MicrobeTrace/issues). This is where we keep up-to-date documentation on bugs, feature requests, and development goals. Try [picking a feature request](https://github.com/CDCgov/MicrobeTrace/issues?q=is%3Aissue+is%3Aopen+label%3A%22%5Bissue-type%5D+enhancement%22) and see if you can implement it.
+2. Testing - [(Our testing regime)](https://github.com/CDCgov/MicrobeTrace/tree/master/test) leaves something to be desired. We need to develop a battery of Unit tests, E2E tests, and adversarial tests, along with an automated testing infrastructure to verify application consistency before deployment.
 
-### Adding a component
+### Adding a new type of view
 
-To add a component, simply duplicate the most similar component.
+[Follow these directions](https://github.com/CDCgov/MicrobeTrace/wiki/z-Create-a-New-View).
 
 ## Diving in headfirst
 
@@ -80,14 +83,9 @@ are some good places to start.
 
 1. The DOM Architecture - This is a biggie. Right now, this project is mostly
 powered by jQuery spaghetti. It works if you (the developer) catch all the edge
-cases, but there are a lot of things that can go wrong. The exception to this is
-the [table view](https://github.com/CDCgov/MicrobeTrace/blob/master/components/table.html),
-which is powered by [Vue.js](https://vuejs.org/). This could just as easily be
-[React](), [Angular 2](), [Moon](), [backbonejs](http://backbonejs.org/), <whatever's popular now>, etc...
-Basically, we should probably transition views away from jQuery towards more MV*.
-Since we already have one example using Vue, that should probably be the framework
-we adopt, but we don't have enough committed to it to fight too hard if there's a
-highly compelling reason to adopt one of the others.
+cases, but there are a lot of things that can go wrong. Basically, we should probably
+transition views away from jQuery towards more MV*. Try taking a view and converting
+all of its functionality to React.
 2. The UI - I'm no UX designer. I like to make things that look clean and friendly,
 but it's easy to take pot-shots at UI design without having any substantive criticism,
 so a lot of people do. Accordingly, I don't have a strong set of beliefs about whether
