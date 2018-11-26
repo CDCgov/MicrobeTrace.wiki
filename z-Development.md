@@ -10,7 +10,7 @@ To develop, you're going to need a computer with:
 
 * [git](https://git-scm.com)
 * [node](https://nodejs.org/en/) and [npm](https://www.npmjs.com)
-* [yarn](https://yarnpkg.com/en/) (optional, but preferred)
+* A good text editor
 
 ## Getting Started
 
@@ -24,19 +24,15 @@ This will download this repo. Next, enter the repository:
 
 ... and install the dependencies:
 
-    yarn
-
-(Alternately, if you didn't follow my advice and install `yarn`, run this:)
-
     npm install
 
 This will download all of the development dependencies for this project. Note that this will download several hundred megabytes. Luckily, the dev dependencies are much, much larger than the prod dependencies, so the distribution file that should be output will only take up a few tens of megabytes.
 
 Next, issue the following command to your command prompt:
 
-    yarn start #or npm start
+    npm start
 
-This will launch the server, but not your browser. Open your preferred browser and go to http://localhost:5000/ to see MicrobeTrace.
+This will launch the server, but not your browser. Open your preferred browser and go to http://localhost:5000/ to see MicrobeTrace. Now, time for that text editor!
 
 ## Design
 
