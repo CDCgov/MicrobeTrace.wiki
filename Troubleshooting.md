@@ -6,4 +6,4 @@ If you cannot find a description of your issue in the documentation or the issue
 
 If your issue is an emergency requiring immediate attention, please [e-mail us](mailto:ells@cdc.gov). However, in the interest of assuring that any issues can be addressed systematically, please follow the above steps prior to sending your email. If possible, please also include sanitized data files, step-by-step instructions to replicate the issue, and a screenshot of the error message or otherwise confusing thing.
 
-    **WARNING**: DO NOT E-MAIL PERSONALLY IDENTIFIABLE INFORMATION TO US. Doing so will result in your email being deleted and your address being blocked to prevent further leaks. In the event of such a leak, relevant information security offices will also be notified.
+**WARNING**: DO NOT E-MAIL PERSONALLY IDENTIFIABLE INFORMATION TO US. Doing so will result in your email being deleted and all relevant information security offices notified. It's a huge nuisance for us and liability for you--save us all the trouble and don't do it.
