@@ -7,7 +7,7 @@ MicrobeTrace is safe for PII data because it performs all analysis on the comput
 1. Open [MicrobeTrace](https://microbetrace.herokuapp.com/) in a web browser.
 2. Turn off your WiFi or disconnect your ethernet connection.
 3. Open a new tab and go to any website to see if it loads.
-4. Now that you're certain there's no internet connection, go back to your MicrobeTrace tab and load some data.
+4. Now that you're certain there's no internet connection, go back to your MicrobeTrace tab and load some data. You can even refresh the page and it should still load correctly.
 5. MicrobeTrace will process that data completely normally, and output your visualizations.
 
 If you need further verification, this experiment can be re-run in a [Faraday cage](https://en.wikipedia.org/wiki/Faraday_cage). Seriously!
@@ -26,7 +26,7 @@ Well, no; That's not how that works. For some context, here's what really happen
 
 We resolved that specific bug as quickly as possible, but failed to do so perfectly. In assessing our solution, the auditor discovered [another similar way](https://github.com/wshepherd0010/advisories/blob/master/CVE-2018-9113.md) to compromise the data. Following this, we changed tactics and protected MicrobeTrace against the entire class of exploits. MicrobeTrace is safe from this sort of attack, and has been in every release since.
 
-## But all those results!
+## But all those search results!
 
 ...Are just thousands of vulnerability scrapers reporting the same two advisories, over and over again.
 
