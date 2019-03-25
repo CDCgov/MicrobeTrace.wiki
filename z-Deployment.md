@@ -42,3 +42,12 @@ aws s3 cp s3://<your-bucket>/ * -R
 As soon as the upload is complete, your MicrobeTrace instance should be available at `http://<your-bucket>.s3-website-<AWS-region>.amazonaws.com`
 
 Note that this won't update like a heroku deployment will ([there is not enough room on this wikipage](https://en.wikiquote.org/wiki/Pierre_de_Fermat) to explain how to set up that architecture).
+
+## Deploying with Docker
+
+MicrobeTrace includes a Dockerfile. To deploy into a docker environment, you should be able to simply clone the repo (see above) and run the following commands:
+
+```sh
+docker build -t microbetrace .
+docker run -p 5000:5000 -d microbetrace
+```
