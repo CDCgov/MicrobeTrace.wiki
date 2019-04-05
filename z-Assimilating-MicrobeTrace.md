@@ -12,7 +12,7 @@ To set up a local deployment of MicrobeTrace, all you should need is Node.js.
  
 In a console, cd to the directory where you want to keep it, clone the repo from github (or download and unzip it if you don't use git). Then cd into the MicrobeTrace directory and run `npm install`. That will download all of MicrobeTrace's dependencies. If the directory you've put it in is already being served, you can launch MicrobeTrace in your browser. If not, you can run `npm start`, which will launch a simple static file server on port 5000, and you can see MicrobeTrace by going to http://localhost:5000/ in your browser.
 
-(This process is described in more detail in both the Development and Deployment pages of this wiki.)
+(This process is described in more detail in both the [Development](https://github.com/CDCgov/MicrobeTrace/wiki/z-Development) and [Deployment](https://github.com/CDCgov/MicrobeTrace/wiki/z-Deployment) pages of this wiki.)
 
 ## The Easy Way
 
