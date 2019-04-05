@@ -16,7 +16,7 @@ In a console, cd to the directory where you want to keep it, clone the repo from
 
 ## The Easy Way
 
-The way to get your data into MicrobeTrace and then MicrobeTrace out of your server is to hack a copy of MicrobeTrace's [`index.html`](https://github.com/CDCgov/MicrobeTrace/blob/master/index.html). Duplicate that to the index-dot-whatever's appropriate for your stack (index.php, index.jsp, index.asp, whatever). That's the easy part. The hard part is that the server will need to emit four discrete pieces of information: the nodes, the links, the list of attributes each node has, and the list of attributes each link has. Moreover, it has to do it very specifically at the point in index.html where MicrobeTrace calls [`app.launchView('files')`] (presently [around line 1050](https://github.com/CDCgov/MicrobeTrace/blob/master/index.html#L1053), but this will probably have changed by the time you're reading this).
+The way to get your data into MicrobeTrace and then MicrobeTrace out of your server is to hack a copy of MicrobeTrace's [`index.html`](https://github.com/CDCgov/MicrobeTrace/blob/master/index.html). Duplicate that to the index-dot-whatever's appropriate for your stack (index.php, index.jsp, index.asp, whatever). That's the easy part. The hard part is that the server will need to emit four discrete pieces of information: the nodes, the links, the list of attributes each node has, and the list of attributes each link has. Moreover, it has to do it very specifically at the point in index.html where MicrobeTrace calls `app.launchView('files')` (presently [around line 1050](https://github.com/CDCgov/MicrobeTrace/blob/master/index.html#L1053), but this will probably have changed by the time you're reading this).
 
 `app.launchView` takes, as a second argument, a callback function. That callback is the place where we need to inject the data from your server into MicrobeTrace. In the end it should look something like this:
 
@@ -68,4 +68,19 @@ The global session object is created by `app.sessionSkeleton()`, and structured 
 
 `session.style` - all of the required styling information. This changes pretty often, so I'd suggest just calling `app.sessionSkeleton().style` and then modifying its output with whatever customizations you desire.
 
-Good luck!
+Once you've completed this session object, you should load it at the same time specified above: once MicrobeTrace has completed running `app.launchView('files')`. Here's what is should look like:
+
+```javascript
+app.launchView('files', function(){
+  var foreignSession = {
+    /*...Server Code to serialize the Session as valid javascript...*/
+  };
+  app.applySession(foreignSession);
+});
+```
+
+As you can see, there's less cleanup, since we can hook into the same system that MicrobeTrace uses to load save files and stashed sessions.
+
+## Good Luck!
+
+That's about the extent of the guidance I can provide without knowing more about you server stack. So, Good luck!
