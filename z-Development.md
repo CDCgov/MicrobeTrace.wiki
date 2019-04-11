@@ -94,21 +94,19 @@ and do amazing things with it, be my guest.
 5. The Data Architecture - we've come close to a writing fully-featured network library in javascript. It's primary components can be found in the `app` global (from `scripts/common.js`), but we've toyed with the idea of spinning it out for others to use.
 6. Data Security - Being a browser-based, offline application, MicrobeTrace is pretty secure by default. However, we have some ideas about ways that data could be compromised. Most of these are (far) outside of MicrobeTrace's control, but maybe some aren't. This is a topic worth investigating, but we'd prefer to discuss it offline (for obvious reasons).
 
+## Packaging your changes
+
+If (and ONLY IF) you add any new libraries to MicrobeTrace, you should do the following:
+
+1. Develop your changes however is convenient. However, please *do not* commit new script tags or css links directly into any html files. Instead:
+2. Add the Javascript and CSS files to the commands in the [bundle.sh](https://github.com/CDCgov/MicrobeTrace/blob/master/bundle.sh) script. The run that script using `./bundle.sh` or `npm run build`
+3. Commit the new versions of stylesheets/bundle.css, stylesheets/bundle.min.css, scripts/bundle.js, and scripts/bundle.min.js along with your changes.
+
 ## Contribute to other Open Source Projects to Help MicrobeTrace
-
-### [Phylotree](http://phylotree.hyphy.org/documentation/) and [neighbor-joining](https://github.com/biosustain/neighbor-joining)
-
-MicrobeTrace has, at various times in its history, employed MSAViewer, Phylotree, Phylocanvas, and bare D3 in the construction of its phylogenetic trees. The first pass at this was actually a mistake: MicrobeTrace used an unconfigured MSAViewer, which includes a phylogenetic tree (for some reason). @nrf1 discovered it, started using it, and requested some support for it. Once we realized this could be a useful supplement to MicrobeTrace's core network-based functionality, we looked into supporting it properly.
-
-Because MicrobeTrace isolates its views, we needed to transition away from MSAViewer (which has been a good long-term development decision). However, that left us with the new responsibilities of computing the tree and visualizing it. To compute the tree, we started by using [neighbor-joining](https://github.com/biosustain/neighbor-joining), which is technically only works in node.js. At the time this was fine, since MicrobeTrace was [an electron app](https://github.com/CDCgov/MicrobeTrace/). However, when we transitioned to MicrobeTrace, we had to recode it for the browser. There's no functionality in neighbor-joining that genuinely requires the node environment, so we were able to [browserify](http://browserify.org/) it with minimal hacking. However, we didn't automate the requisite process to generate [our version](https://github.com/CDCgov/MicrobeTrace/blob/master/vendor/neighbor-joining.js), and we didn't pass anything upstream to the ur-version of neighbor-joining. So, the first opportunity is to contribute to FOSS for MicrobeTrace is to (properly) patch neighbor-joining to work on the browser natively.
-
-Now with our trees computed, all that was left was to plug them into a Tree viewer. We chose Phylotree at first because of its extensive feature set. However, we needed a visualization that didn't rely on an earlier version of d3 than the one MicrobeTrace uses (^5.0.0), and Phylotree uses d3 3.0. To work around this, we've hacked a version of phylotree that uses the global variable `d3v3`, but there's no reason it should be stuck in the past like that. I don't suspect the phylotree dev team [will tackle that project soon](https://github.com/veg/phylotree.js/issues/44), so a great FOSS contribution opportunity would be to fork it and patch it to work with d3v5 (also submit a pull request to remain in good taste, although I don't imagine it'd be accepted).
 
 ### [NtSeq](https://github.com/keithwhor/NtSeq)
 
-This is the library that MicrobeTrace uses for ungapped alignments. It's
-[blisteringly fast](http://keithwhor.github.io/NtSeq/#benchmarks-and-tests)
-because [it uses binary encoding and bitwise comparisons for nucleotides.](https://medium.com/@keithwhor/nbeam-how-i-wrote-an-ultra-fast-dna-sequence-alignment-algorithm-in-javascript-c199e936da). Right now, MicrobeTrace uses it sort of like this:
+This is the library that MicrobeTrace has sometimes used for ungapped alignments. It's [blisteringly fast](http://keithwhor.github.io/NtSeq/#benchmarks-and-tests) because [it uses binary encoding and bitwise comparisons for nucleotides.](https://medium.com/@keithwhor/nbeam-how-i-wrote-an-ultra-fast-dna-sequence-alignment-algorithm-in-javascript-c199e936da). Right now, MicrobeTrace uses it sort of like this:
 
 ![](https://imgs.xkcd.com/comics/software_development.png)
 
@@ -141,3 +139,11 @@ This is the library that MicrobeTrace uses for gapped alignments. I didn't code 
 ### [AlignmentViewer](https://github.com/AABoyles/AlignmentViewer)
 
 In past iterations, MicrobeTrace used [MSAViewer](http://msa.biojs.net/) to show sequences. However, MSAViewer's esoteric handling of its dependencies made it a bad candidate for inclusion in a larger application like MicrobeTrace. However, there weren't any other viable alternatives, so we wrote one. It's OK, but feature-limited and possibly a bit slower than absolutely necessary.
+
+### [patristic](https://cdcgov.github.io/patristic/)
+
+Patristic is a phylogeny toolkit for javascript. It's pretty complete for our purposes, but it could use a more extensive testing regime. It's the data backbone for...
+
+### [TidyTree](https://cdcgov.github.io/TidyTree/)
+
+TidyTree is the Phylogenetic Tree Renderer we wrote for MicrobeTrace. All the others were varying degrees of terrible, and we'd had enough of it. TidyTree is not terrible, but [it can be improved](https://github.com/CDCgov/TidyTree/issues)!
