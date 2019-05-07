@@ -18,7 +18,7 @@ Second, the MicrobeTrace aligner has been tuned to the pecularities of HIV. Thes
 
 A sequence diagram is a simple visualization designed to show you, at a glance, if your alignment is satisfactory. In general, it is a table of colored cells in which each row represents a sequence, and each column represents a nucleotide location in the sequence. So, for example:
 
-![](https://image.ibb.co/nkL8oc/align_Good.png)
+![](https://i.imgur.com/UukV173.png)
 
 (Note: this was taken directly from MicrobeTrace using the Aligner "Preview" button.)
 
@@ -28,24 +28,15 @@ Here we can see that columns of reasonably consistent colors represent nucleotid
 
 One reason we're so cautious about alignments is that it is the only place in the MicrobeTrace workflow where a mis-calibrated option can lead to erroneous conclusions in every other vestige of the application. For example, here is a set of sequences which has been aligned using exceedingly poor configurations:
 
-<a href="https://ibb.co/huf8oc">
-<img src="https://image.ibb.co/kiQKuH/align_VBad.png" alt="align_VBad" border="0"><br />
-Click for the full view
-</a>
+![A horrible alignment](https://i.imgur.com/0CHxIA2.png)
 
 While you can see that the sequences sort-of line up, the computer cannot. What it sees is that at any given point, the sequences don't match, and it penalizes them accordingly. This alignment is so harmful to the analytic product, it is likely that the analysis would be more accurate with no alignment at all.
 
-<a href="https://ibb.co/kqNzuH">
-<img src="https://image.ibb.co/hWUeuH/alignBad.png" alt="alignBad" border="0"><br />
-Click for the full view
-</a>
+![A bad alignment](https://i.imgur.com/F3Mv6AW.png)
 
 Here we have a much better alignment. This is a typical default configuration for this algorithm (though not MicrobeTrace's default). However, we can still see some bases being dropped in unsequenced regions and, more alarmingly, some sequences near the bottom showing slight shifts, which are very bad. However, the net effects may be within the bounds of analytic accuracy. Your mileage may vary.
 
-<a href="https://ibb.co/fgxA1x">
-<img src="https://image.ibb.co/nkL8oc/align_Good.png" alt="align_Good" border="0"><br />
-Click for the full view
-</a>
+![A good alignment](https://i.imgur.com/UukV173.png)
 
 Finally, this is a good alignment. We can discern clear columns, and it does not look like any row in the diagram is systematically shifted one direction or the other, relative to its neighbors. This is the alignment using MicrobeTrace's default settings.
 
