@@ -19,18 +19,22 @@ Types of Files:
 
 ## Views
 
-* [Network](https://github.com/CDCgov/MicrobeTrace/wiki/Network-View)
-* [Table](https://github.com/CDCgov/MicrobeTrace/wiki/Table)
-* [Histogram](https://github.com/CDCgov/MicrobeTrace/wiki/Histogram)
-* [Map](https://github.com/CDCgov/MicrobeTrace/wiki/Map)
-* [Sequences](https://github.com/CDCgov/MicrobeTrace/wiki/Sequences)
-* [Heatmap](https://github.com/CDCgov/MicrobeTrace/wiki/Heatmap)
-* [Flow Diagram](https://github.com/CDCgov/MicrobeTrace/wiki/Flow-Diagram)
+* [2D Network](https://github.com/CDCgov/MicrobeTrace/wiki/Network-View)
 * [3D Network](https://github.com/CDCgov/MicrobeTrace/wiki/3D-Network)
+* [Histogram](https://github.com/CDCgov/MicrobeTrace/wiki/Histogram)
+* [Table](https://github.com/CDCgov/MicrobeTrace/wiki/Table)
+* [Aggregation](https://github.com/CDCgov/MicrobeTrace/wiki/Aggregation)
 * [Bubbles](https://github.com/CDCgov/MicrobeTrace/wiki/Bubbles)
+* [Flow Diagram](https://github.com/CDCgov/MicrobeTrace/wiki/Flow-Diagram)
+* [Scatterplot](https://github.com/CDCgov/MicrobeTrace/wiki/Scatterplot)
 * [Waterfall](https://github.com/CDCgov/MicrobeTrace/wiki/Waterfall)
+* [Map](https://github.com/CDCgov/MicrobeTrace/wiki/Map)
+* [Globe](https://github.com/CDCgov/MicrobeTrace/wiki/Globe)
 * [Gantt](https://github.com/CDCgov/MicrobeTrace/wiki/Gantt)
 * [Timeline](https://github.com/CDCgov/MicrobeTrace/wiki/Timeline)
+* [Heatmap](https://github.com/CDCgov/MicrobeTrace/wiki/Heatmap)
+* [Phylogenetic Tree](https://github.com/CDCgov/MicrobeTrace/wiki/Phylogenetic-Tree)
+* [Sequences](https://github.com/CDCgov/MicrobeTrace/wiki/Sequences)
 
 ## More
 
