@@ -16,6 +16,15 @@ Types of Files:
 * [Edge Lists](https://github.com/CDCgov/MicrobeTrace/wiki/Edge-CSVs)
 * [Node Lists](https://github.com/CDCgov/MicrobeTrace/wiki/Node-CSVs)
 * [Distance Matrices](https://github.com/CDCgov/MicrobeTrace/wiki/Distance-Matrices)
+* [Newick Trees](https://github.com/CDCgov/MicrobeTrace/wiki/Newick-Trees)
+
+Special Files:
+* [MicrobeTrace Save Files]()
+* [HIV-TRACE JSON Files]()
+* [SVGs](https://github.com/CDCgov/MicrobeTrace/wiki/SVGs)
+
+Simulated Data:
+* [Spawning Random Sequences](https://github.com/CDCgov/MicrobeTrace/wiki/Spawning-Random-Sequences)
 
 ## Views
 
