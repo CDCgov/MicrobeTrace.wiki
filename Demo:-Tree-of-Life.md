@@ -1,4 +1,4 @@
-MicrobeTrace can ingest Phylogenetic Trees (as Newick Files). It does this by computing a patristic distance matrix, which it then translates into a link list. This is exactly backwards from the original Microbetrace pipeline, which took a set of sequences, computed a link list and then assembled that into a distance matrix (which could then be used to compute a phylogenetic tree with neighbor joining). To show this process, let's look at the Tree of life.
+MicrobeTrace can ingest Phylogenetic Trees (as Newick Files). It does this by computing a patristic distance matrix, which it then translates into a link list. This is exactly backwards from the original Microbetrace pipeline, which took a set of sequences, computed a link list and then assembled that into a distance matrix (which could then be used to compute a phylogenetic tree with neighbor joining). To show this process, let's look at [the Tree of life](https://www.jasondavies.com/tree-of-life/).
 
 To start, let's consider the Tree of life as, well, a Tree:
 
@@ -6,9 +6,9 @@ To start, let's consider the Tree of life as, well, a Tree:
 
 *Screenshot from https://observablehq.com/@mbostock/tree-of-life.*
 
-What we see here is a phylogenetic tree, colored by [Domain](https://en.wikipedia.org/wiki/Domain_(biology)). It will be useful to note the distribution: The Bacteria (in blue) dominate the tree, constituting roughly 2/3s of the represented species. The remainder is split between the Archaea and Eukaryota, with slightly more representatives of Eukaryota (orange) than Archaea (green).
+What we see here is a phylogenetic tree, colored by [Domain](https://en.wikipedia.org/wiki/Domain_(biology)). It will be useful to note the distribution: The Bacteria (in blue) dominate the tree, constituting roughly 3/4 of the represented species. The remaining quare is split between the Archaea and Eukaryota, with slightly more representatives of Eukaryota (orange) than Archaea (green).
 
-Now, let's load the same data into MicrobeTrace.
+Now, let's load [the same data](https://gist.githubusercontent.com/mbostock/c034d66572fd6bd6815a/raw/98778537e42f5605d9eddae5fba3329d969b813c/life.txt) into MicrobeTrace.
 
 ![Default Network](https://i.imgur.com/UxTWaQW.png)
 
@@ -20,7 +20,7 @@ Under MicrobeTrace's default settings (which will cut off all links with a dista
 
 *This is taken from the MicrobeTrace Histogram View. However, to actually change the threshold, you'll view the much smaller threshold histogram, which looks like this:*
 
-![](https://i.imgur.com/90Ih82K.png)
+![MicrobeTrace Filtering Settings](https://i.imgur.com/90Ih82K.png)
 
 What we see here is, writ large, distances sorted into two big humps. So, what does the network look like if we include all the links from the first hump, but none from the second hump?
 
@@ -36,7 +36,7 @@ We spun off the two clusters by setting the distance threshold around A (a Patri
 
 ![Domain Clusters](https://i.imgur.com/Tzsc2Oy.png)
 
-Voila! One cluster for Each Domain. *(Note that I set Color Nodes By to "Cluster", and set the colors to match the corresponding groups in the Original Tree of Life)* This is not, however, especially interpretable. There are twp things we can try here. We can either ratchet down the genetic distance threshold to the next minima, or we can prune the links using Nearest Neighbor. Let's give that one a try:
+Voila! One cluster for Each Domain. *(Note that I set Color Nodes By to "Cluster", and set the colors to match the corresponding groups in the Original Tree of Life.)* This is not, however, especially interpretable. There are twp things we can try here. We can either ratchet down the genetic distance threshold to the next minima, or we can prune the links using Nearest Neighbor. Let's give Nearest Neighbor a try:
 
 ![Network Tree of Life](https://i.imgur.com/k46thKQ.png)
 
