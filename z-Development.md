@@ -10,7 +10,7 @@ To develop, you're going to need a computer with:
 
 * [git](https://git-scm.com)
 * [node](https://nodejs.org/en/) and [npm](https://www.npmjs.com)
-* A good text editor
+* [A good text editor](https://atom.io)
 
 ## Getting Started
 
@@ -36,19 +36,17 @@ This will launch the server, but not your browser. Open your preferred browser a
 
 ## Design
 
-The basic design of MicrobeTrace works like this: first, the browser loads the [`index.html`](https://github.com/CDCgov/MicrobeTrace/blob/master/index.html) file, like every other static file load at the root of a directory. That file contains the core DOM for the app, as well as link and script tags for all dependencies used by more than one widget in the app. However, most importantly, it contains an in-line Javascript which sets up this MicrobeTrace session. It also sets up the DOM components which must be [procedurally constructed](http://golden-layout.com/), rather than statically interpreted. Finally, it loads the contents of [`components/files.html`](https://github.com/CDCgov/MicrobeTrace/blob/master/components/files.html)
+The basic design of MicrobeTrace works like this: first, the browser loads the [`index.html`](https://github.com/CDCgov/MicrobeTrace/blob/master/index.html) file. That file contains the core DOM for the app, as well as link and script tags for all the dependencies in the app. It also sets up the DOM components which must be [procedurally constructed](http://golden-layout.com/). Finally, it loads the contents of [`components/files.html`](https://github.com/CDCgov/MicrobeTrace/blob/master/components/files.html).
 
-Each file in the `components/` directory mirrors the structure of `index.html`. At the top are the `link`s to the stylesheets required by the view, followed by the DOM content, followed by an in-line Javascript to set up the view's interactive features.
-
-Note how the files in the `components/` directory are not complete HTML documents by themselves. They aren't intended to be loaded in independent windows, but to loaded into GoldenLayout [panes](http://golden-layout.com/docs/Item.html) within the same window.
+Each file in the `components/` directory mirrors the structure of `index.html`. At the top is the DOM content, followed by an in-line Javascript to set up the view's interactive features. Note that *the files in the `components/` directory are not complete HTML documents by themselves*. They aren't intended to be loaded in independent windows, but to loaded into GoldenLayout [panes](http://golden-layout.com/docs/Item.html) within the same window.
 
 ## Data
 
-Under the hood, MicrobeTrace tracks everything it needs in two global objects: `app` and `session`. `app` contains all the mechanical functions which are required globally, but are not provided by other libraries (e.g. [underscore.js](https://underscorejs.org/)). `session` contains all the information required to reconstruct that session of MicrobeTrace. In particular, `session.data` contains all the data used to construct the network.
+Under the hood, MicrobeTrace tracks everything it needs in three global objects: `MT`, `session`, and `temp`. `MT` contains all the mechanical functions which are required globally, but are not provided by other libraries. `session` contains all the information required to reconstruct that session of MicrobeTrace. In particular, `session.data` contains all the data used to construct the network. Finally `temp` includes stuff that must be computed on-the-fly and cannot be readily stored away in text (e.g. dynamically-created functions).
 
-### `app`, in detail
+### `MT`, in detail
 
-`app` is almost completely created by the `scripts/common.js` file, which was used in earlier versions of MicrobeTrace to make code portable across windows. Now it is simply included in `index.html` (along with all the requisite libraries).
+`MT` is almost completely created by the `scripts/common.js` file, which was used in earlier versions of MicrobeTrace to make code portable across windows. Now it is simply included in `index.html` (along with all the requisite libraries).
 
 ### `session` in detail
 
