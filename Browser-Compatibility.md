@@ -23,6 +23,8 @@ MicrobeTrace makes heavy usage of cutting-edge (as of July 2019) web technologie
 | Heatmaps           | ✓ | ✓ | ✓ | ✓ | ✗ | ✗ |
 | Sequences          | ✓ | ✓ | ? | ✓ | ✗ | ✗ |
 
+Where ✓ means "Works great!", ✗ means "Nope!", and ? means "not sure, need to test it."
+
 ## Note regarding Microsoft Edge
 
 In late 2018, Microsoft announced that it's preferred browser (Edge) would be transitioning from it's own Javascript engine (Chakra) to using the open-source V8 engine (which powers Chrome). At the time of writing (July 2019), this new version of Edge is [only available in development builds](https://www.microsoftedgeinsider.com/en-us/). Once the production Edge is updated to this new version, Edge support should essentially come into line with Chrome.
