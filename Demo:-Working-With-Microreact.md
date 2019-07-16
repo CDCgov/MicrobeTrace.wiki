@@ -13,7 +13,7 @@ MicrobeTrace is able to work with [Microreact](https://microreact.org/showcase) 
 
 In the top-right corner, there's a Download button. If you click it, it gives you options to download [the data](https://microreact.org/api/viewer/data?project=N1TRn11L) or [the tree](https://microreact.org/api/viewer/tree?project=N1TRn11L). Let's download each of those.
 
-3. Now, let's launch [MicrobeTrace](https://microbetrace.herokuapp.com/). Load up both the Tree file and the CSV data file. Be sure to set the data file to "Node". It should looks like this:
+3. Now, let's launch [MicrobeTrace](https://microbetrace.cdc.gov/MicrobeTrace/). Load up both the Tree file and the CSV data file. Be sure to set the data file to "Node". It should looks like this:
 
 ![](https://i.imgur.com/ixVeAe2.png)
 

@@ -4,7 +4,7 @@ MicrobeTrace is a serverless web application designed specifically for analysis 
 
 MicrobeTrace is safe for PII data because it performs all analysis on the computer sitting in front of you. Your data is never sent back across the 'net to a server. If you want to see this for yourself, try this experiment:
 
-1. Open [MicrobeTrace](https://microbetrace.herokuapp.com/) in a web browser.
+1. Open [MicrobeTrace](https://microbetrace.cdc.gov/MicrobeTrace/) in a web browser.
 2. Turn off your WiFi or disconnect your ethernet connection.
 3. Open a new tab and go to any website to see if it loads.
 4. Now that you're certain there's no internet connection, go back to your MicrobeTrace tab and load some data. You can even refresh the page and it should still load correctly.

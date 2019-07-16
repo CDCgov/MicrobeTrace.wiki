@@ -6,7 +6,7 @@ On certain systems, webapps (like MicrobeTrace) be "installed" to act more like 
 
 ## In Chrome 69+
 
-1. Navigate to [MicrobeTrace](https://microbetrace.herokuapp.com/)
+1. Navigate to [MicrobeTrace](https://microbetrace.cdc.gov/MicrobeTrace/)
 2. Click on the three dots at the top-right corner of the browser, hover over "More Tools" and click "Create Shortcut".
 3. In the popup dialog, click the "Add" button.
 
@@ -14,7 +14,7 @@ MicrobeTrace should now appear on your desktop as though it were an installed pr
 
 ## [In Firefox](https://support.mozilla.org/en-US/kb/create-desktop-shortcut-website)
 
-1. Navigate to [MicrobeTrace](https://microbetrace.herokuapp.com/)
+1. Navigate to [MicrobeTrace](https://microbetrace.cdc.gov/MicrobeTrace/)
 2. Resize the Firefox window so you can see both your computer's desktop and the Firefox window on the same screen
 3. Click-and-hold the icon on the left of the address bar (where the URL is shown)
 4. While still holding the mouse button down, move the pointer to the desktop, then release the mouse button. 
