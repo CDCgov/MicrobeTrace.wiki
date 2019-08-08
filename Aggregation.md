@@ -16,7 +16,13 @@ So, of the 1000 nodes in the dataset, 485 represent females, 490 represent males
 
 ## Multiple Aggregations
 
-The Aggregate view enables you to view multiple such aggregations simultaneously. To do so, simple click "Add Variable" and select the the Variable you wish to see in the second table. The tables can be sorted by dragging the up-and-down-arrow beside the variable dropdown.
+The Aggregate view enables you to view multiple such aggregations simultaneously. To do so, simple click "Add Variable" and select the variable you wish to see in the second table. 
+
+![Settings for aggregation view](https://i.ibb.co/9Zfgtb7/Aggregate-settings.jpg)
+
+The tables can be sorted by dragging the up-and-down-arrow beside the variable drop down.
+
+![Aggregate view with three variables](https://i.ibb.co/Smz1Df2/Aggregate-3-variables.jpg)
 
 ## Exporting
 
