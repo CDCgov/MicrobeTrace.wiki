@@ -2,17 +2,19 @@ _Alignment_ refers to the process of matching each base (or gap) of a sequence (
 
 ## How Alignment Works
 
-For example, let's discuss HIV. 95% of HIV cases in the US are of the HIV-1 subtype, for which there is a canonical reference sequence. This sequence is called **HXB2**.
-
-In the analysis of HIV, two common sites of interest are the polymerase region and the transcriptase region. However, these regions are separated by 
+For example, let's discuss HIV. 95% of HIV cases in the US are HIV-1 subtype, for which there is a canonical reference sequence. This sequence is called **HXB2**.
 
 ## MicrobeTrace is not intended to be an aligner
 
-In spite of the fact that MicrobeTrace is capable of performing rudimentary alignments on sequences, this has never been its principle application. Accordingly, the best results from MicrobeTrace are likeliest to follow from using it with sequences which have been aligned by a capable bioinformaticist in [another program](https://en.wikipedia.org/wiki/List_of_sequence_alignment_software). However, recognizing the limitations of reality, we have attempted to make the aligner straightforward to use and test.
+In spite of the fact that MicrobeTrace is capable of performing rudimentary alignments on sequences, this has never been its principal application. Accordingly, the best results from MicrobeTrace are likeliest to follow from using it with sequences which have been aligned by a capable bioinformaticist in [another program](https://en.wikipedia.org/wiki/List_of_sequence_alignment_software). However, we have attempted to make the aligner straightforward to use and test.
 
 The first thing to be aware of is the the included aligner uses HXB2 as its reference by default. If you are using MicrobeTrace to analyze sequences from other pathogens or organisms, **YOU MUST PROVIDE YOUR OWN REFERENCE SEQUENCE**. We cannot emphasize this strongly enough. Aligning non-HIV sequences to HXB2 will produce nonsense, and MicrobeTrace cannot tell the difference between HIV and non-HIV sequences to warn you.
+See image below to see reference selection options and preview
 
-Second, the MicrobeTrace aligner has been tuned to the pecularities of HIV. These may be acceptable for your use case, but you should try modifying the settings to see.
+![ Settings before loading a FASTA file](https://i.ibb.co/PFKDngY/Seq-file-Smith-Watermanpreview.jpg)
+
+
+Second, the MicrobeTrace aligner has been tuned to the peculiarities of HIV. These may be acceptable for your use case, but you should try modifying the settings to see.
 
 ## Interpreting sequence diagrams
 
@@ -41,3 +43,7 @@ Here we have a much better alignment. This is a typical default configuration fo
 Finally, this is a good alignment. We can discern clear columns, and it does not look like any row in the diagram is systematically shifted one direction or the other, relative to its neighbors. This is the alignment using MicrobeTrace's default settings.
 
 Please note that while the default settings created the best alignment, this is the from the use case for which MicrobeTrace's aligner was specifically designed. Again, your mileage may vary. I strongly encourage you to change the default settings and test them using the "Preview" feature.
+
+Below is an image of how a FASTA file looks in the sequence view. This view can be used to double check the integrity of your alignment.
+
+![Sequence view- shows alignment as well as options for settings changes](https://i.ibb.co/5nQVRTr/Sequences-settings-view.jpg)
