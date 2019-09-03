@@ -1,6 +1,8 @@
 **Please note that this page is for developers and system administrators, and likely does not contain any information relevant to users of MicrobeTrace.**
 
-MicrobeTrace is designed to be an easy-to-deploy, client-side application. However, most of MicrobeTrace's dependencies are served directly out of its `node_modules` directory, so you'll need to populate that in order to generate a working deployment.
+MicrobeTrace is designed to be an easy-to-deploy, client-side application. To set it up, simply clone the repository (or download the files) into a served directory, and you're done!
+
+That said, MicrobeTrace also includes its own server. This server provides you with the added advantage of being able to serve MicrobeTrace's assets using gzip or brotli compression, substantially reducing the amount of bandwidth required to load MicrobeTrace. To set MicrobeTrace to leverage this, do the following:
 
 ```{bash}
 # 1. Clone MicrobeTrace
@@ -10,19 +12,21 @@ git clone https://github.com/CDCgov/MicrobeTrace.git && cd MicrobeTrace
 # 2. Download Dependencies
 
 npm install
-```
 
-If npm returned successfully, then MicrobeTrace is ready to be served. If you already have a fileserver set up, you need only copy (or link) the MicrobeTrace files to the server's directory. If you don't, you can launch MicrobeTrace's barebones server like so:
+# 3. Create compressed versions of relevant files.
 
-```{bash}
+npm run compress
+
+# 4. Start the server
+
 npm start
 ```
 
-You should now be able to access your MicrobeTrace instance by visiting http://localhost:5000/
+You should now be able to access your MicrobeTrace instance by visiting http://localhost:5000/ You can subsequently configure a [reverse proxy](https://docs.nginx.com/nginx/admin-guide/web-server/reverse-proxy/) to integrate the MicrobeTrace server into your existing server stack.
 
 ## Deploying to Heroku
 
-The public instance of MicrobeTrace is currently served from Heroku, following the `master` branch of the repository. If you'd like to mirror this architecture for your own instance of MicrobeTrace, simply:
+The [development instance of MicrobeTrace](https://devmicrobetrace.herokuapp.com/) is currently served from [Heroku](https://heroku.com/), following the `dev` branch of the repository. If you'd like to mirror this architecture for your own instance of MicrobeTrace, simply:
 
 1. [Fork this Repository](https://github.com/CDCgov/MicrobeTrace).
 2. [Create a new Heroku App](https://dashboard.heroku.com/new-app).
