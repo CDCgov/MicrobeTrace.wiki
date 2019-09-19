@@ -26,7 +26,30 @@ Special Files:
 Simulated Data:
 * [Spawning Random Sequences](https://github.com/CDCgov/MicrobeTrace/wiki/Spawning-Random-Sequences)
 
-## Views
+## **Training videos**
+* [MicrobeTrace Webinar ](https://www.youtube.com/watch?v=5E-_Kb7yvHU)
+* [MicrobeTrace - Overview ](https://www.youtube.com/watch?v=O52eeyUbpIo)
+* [MicrobeTrace - Design and development](https://www.youtube.com/watch?v=YD5wdl51vzI)
+* [Using MicrobeTrace -  Loading files  ](https://www.youtube.com/watch?v=QWFdnK4IVoM)
+* [Using MicrobeTrace - 2D network view ](https://www.youtube.com/watch?v=T5IHSveMBPY)
+* [Using MicrobeTrace - 3D network view ](https://www.youtube.com/watch?v=BP8Ai0QXnGk)
+* [Using MicrobeTrace -Table view with 2D network ](https://www.youtube.com/watch?v=ohoIePqNfrA)
+* [Using MicrobeTrace -Histogram View ](https://www.youtube.com/watch?v=cs9pmL3LK_A)
+* [Using MicrobeTrace - Aggregate View ](https://www.youtube.com/watch?v=MW9oT-8mV0I)
+* [Using MicrobeTrace - Bubble View ](https://www.youtube.com/watch?v=rUx-DwGE9wU)
+* [Using MicrobeTrace - Flow Diagram View ](https://www.youtube.com/watch?v=QZ79M8XEXag)
+* [Using MicrobeTrace - Waterfall View ](https://www.youtube.com/watch?v=f_dp0hbC1dM)
+* [Using MicrobeTrace - Map View ](https://m.youtube.com/watch?v=HqLkGqqt6cc)
+* [Using MicrobeTrace - Gantt View ](https://www.youtube.com/watch?v=ebs2k8EkQ-c)
+* [Using MicrobeTrace - Loading and aligning sequence data ](https://www.youtube.com/watch?v=puys17g_hPc)
+* [Using MicrobeTrace - Sequence view ](https://www.youtube.com/watch?v=RUuKKs6Hv9M)
+* [Using MicrobeTrace - Heatmap view ](https://www.youtube.com/watch?v=lqV9pebwVt8)
+* [Using MicrobeTrace - Phylogenetic tree view ](https://www.youtube.com/watch?v=KWeuKBr8RUw)
+* [Using MicrobeTrace - Adjusting genetic distance threshold settings ](https://www.youtube.com/watch?v=gvg-GfZcM4Y)
+* [Using MicrobeTrace - Overlaying genetic distance network with edge list data ](https://www.youtube.com/watch?v=sH62msza3qo)
+* [MicrobeTrace - Feedback and Support ](https://www.youtube.com/watch?v=tbGg0nar8_o)
+
+## **Views**
 
 * [2D Network](https://github.com/CDCgov/MicrobeTrace/wiki/Network-View)
 * [3D Network](https://github.com/CDCgov/MicrobeTrace/wiki/3D-Network)
