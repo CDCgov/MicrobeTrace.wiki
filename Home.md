@@ -27,6 +27,7 @@ Simulated Data:
 * [Spawning Random Sequences](https://github.com/CDCgov/MicrobeTrace/wiki/Spawning-Random-Sequences)
 
 ## **Training videos**
+Clicking on the links below will take you to some helpful tutorial videos. The first one is a comprehensive training which will take you through all of MicrobeTrace's features. The rest of them are modules on specific visualization tools/ views for your convenience. 
 * [MicrobeTrace Webinar ](https://www.youtube.com/watch?v=5E-_Kb7yvHU)
 * [MicrobeTrace - Overview ](https://www.youtube.com/watch?v=O52eeyUbpIo)
 * [MicrobeTrace - Design and development](https://www.youtube.com/watch?v=YD5wdl51vzI)
