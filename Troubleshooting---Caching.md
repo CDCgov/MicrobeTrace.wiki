@@ -25,7 +25,7 @@ MicrobeTrace is a single-page application (SPA), meaning that as it requires add
 ![](https://i.imgur.com/7o3khh5.png)
 
 3. Set the "Time range to clear" dropdown to "Everything"
-4. Uncheck everything *except* "Cahce" and "Offline Website Data"
+4. Uncheck everything *except* "Cache" and "Offline Website Data"
 5. Click "Clear Now"
 6. [Reopen MicrobeTrace](https://microbetrace.cdc.gov/MicrobeTrace/). Everything should work now.
 
