@@ -24,6 +24,9 @@ npm start
 
 You should now be able to access your MicrobeTrace instance by visiting http://localhost:5000/ You can subsequently configure a [reverse proxy](https://docs.nginx.com/nginx/admin-guide/web-server/reverse-proxy/) to integrate the MicrobeTrace server into your existing server stack.
 
+Note for Windows users: dist folder files [common.js, index.js, main.css] uses symbolic links or symlinks as a shortcut to the actual file. You will have to manually move the contents of the src/[common.js, index.js, main.css] 
+to dist/[common.js, index.js, main.css] to get MicrobeTrace to work properly.
+
 ## Deploying to Heroku
 
 The [development instance of MicrobeTrace](https://devmicrobetrace.herokuapp.com/) is currently served from [Heroku](https://heroku.com/), following the `dev` branch of the repository. If you'd like to mirror this architecture for your own instance of MicrobeTrace, simply:
