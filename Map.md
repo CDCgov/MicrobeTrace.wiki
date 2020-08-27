@@ -9,8 +9,7 @@ In this example, we would like to visualize data by latitude and longitude. ***N
 
 ## **Components tab** 
 Selecting Components will enable making changes to the actual network that will be displayed, including nodes and links. You can also choose whether to would like to use Map View while online or offline. This option will determine which features are displayed. When offline, you can choose to show or hide countries, states and counties. When online, you can choose to display either base map or satellite view layers that are not available offline in MicrobeTrace. If you select these options, MicrobeTrace will download the base map and satellite geographic data (called tiles) from the internet, which are similar to the Google map features. MicrobeTrace also has the capability to load GeoJSON files if you have generated data with specific location information in that file format. To add GeoJSON files into MicrobeTrace, select User-Provided, browse to the location on your computer where the file is stored, and load the file.
-
-INSERT IMAGe
+https://user-images.githubusercontent.com/33426295/91456195-fa255600-e850-11ea-82f6-daa478307595.png
 
 ## **Nodes tab** 
 Select Nodes to change the appearance of nodes on the map. Nodes can be colored by any variable in your node file. Selecting Color Options opens up the Global Settings menu, and you can customize the Style settings, background, etc. as in other views. 
