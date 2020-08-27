@@ -5,7 +5,7 @@ The settings dialog box has four tabs: **Data, Components, Nodes, and Links.**
 ## **Data**
 In this example, we would like to visualize data by latitude and longitude. ***NOTE*: The map display is hierarchical**, so if your data set has all the data columns listed below, and you select multiple properties, the map displayed will default to the highest available level of geographic precision. Please ensure you select only the variable that works best for your data set, and leave the others as None. 
 
-INSERT IMAGE
+![map data tab](https://user-images.githubusercontent.com/33426295/91455166-c269de80-e84f-11ea-815e-84ae110c755f.png)
 
 ## **Components tab** 
 Selecting Components will enable making changes to the actual network that will be displayed, including nodes and links. You can also choose whether to would like to use Map View while online or offline. This option will determine which features are displayed. When offline, you can choose to show or hide countries, states and counties. When online, you can choose to display either base map or satellite view layers that are not available offline in MicrobeTrace. If you select these options, MicrobeTrace will download the base map and satellite geographic data (called tiles) from the internet, which are similar to the Google map features. MicrobeTrace also has the capability to load GeoJSON files if you have generated data with specific location information in that file format. To add GeoJSON files into MicrobeTrace, select User-Provided, browse to the location on your computer where the file is stored, and load the file.
