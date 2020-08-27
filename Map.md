@@ -17,7 +17,7 @@ The transparency and jitter speed of the nodes are changed using the respective 
 
 ![map: Nodes tab](https://user-images.githubusercontent.com/33426295/91458058-16c28d80-e853-11ea-8b6a-e822a00a74de.png)
 
-**## Links tab** Select Links to change the link settings. The features are identical to those in the Node tab. You can adjust color, transparency and tooltip settings.
+## **Links tab** Select Links to change the link settings. The features are identical to those in the Node tab. You can adjust color, transparency and tooltip settings.
 
 The image below shows the map with nodes colored by risk factor, and links hidden. When viewing a map, the scroll bar on your mouse can be used to pan around or zoom in and out. By default, the map is zoomed out, and you see a circle with a number that represents the number of nodes. When you zoom in, the nodes pop out to form smaller, more discrete groups. Individual or multiple nodes can be selected or de-selected by using the mouse pointer. These selections will propagate to the Network and Table Views. This enables tracking of particular individuals between multiple visualization windows. As with other views, map images can be exported and saved as .png, .svg, or .jpg image files.
 
