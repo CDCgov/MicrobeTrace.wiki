@@ -24,8 +24,8 @@ Types of Files:
 * [Newick Trees](https://github.com/CDCgov/MicrobeTrace/wiki/Newick-Trees)
 
 Special Files:
-* [MicrobeTrace Save Files](https://github.com/CDCgov/MicrobeTrace/wiki/MicrobeTrace-files)
-* [HIV-TRACE JSON Files]()
+* [MicrobeTrace Saved Files](https://github.com/CDCgov/MicrobeTrace/wiki/MicrobeTrace-files)
+* [HIV-TRACE JSON Files](https://github.com/CDCgov/MicrobeTrace/wiki/Secure-HIV-TRACE-JSON-Files)
 * [SVGs](https://github.com/CDCgov/MicrobeTrace/wiki/SVGs)
 
 Simulated Data:
