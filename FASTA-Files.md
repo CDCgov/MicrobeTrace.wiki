@@ -1,8 +1,9 @@
 A [FASTA](https://en.wikipedia.org/wiki/FASTA_format) file
 represents one or more DNA sequences. It is a simple text
 format, composed of a greater than sign (>) followed by an
-identifier, followed by a newline, followed by a nucleotide
-string (actg). For example:
+identifier, followed by a nucleotide string (actg) on a new line. 
+
+For example:
 
     > ID_of_person_A
     CCTCAGATCACTCTTTGGCAACGACCCCTCGTCACAATAAARATAGGRGGGCA
