@@ -1,4 +1,4 @@
-MicrobeTrace include an _Aggregation_ view. This is similar to the table view (in that it shows a sortable table), but it does one thing very differently. Instead of showing the raw Node, Link, or Cluster dataset, the Aggregation view takes a given variable, figures out all the different values that populate that variable within the dataset, and count the number of members of the dataset with each value. (Database Nerds will recognize this as a `SELECT COUNT(1) from <Dataset> GROUP BY <Variable>` query.)
+The Aggregation view is similar to the table view (in that it shows a sortable table), but it does one thing very differently. Instead of showing the raw Node, Link, or Cluster dataset, the Aggregation view takes a given variable, figures out all the different values that populate that variable within the dataset, and counts the number of members of the dataset with each value. 
 
 ## Example
 
@@ -10,7 +10,7 @@ To give a more concrete example, consider a node dataset which includes a "Gende
 | Male        |    490 |      49.0% |
 | Other       |     25 |       2.5% |
 
-*Please note that I just made these numbers up, and they should not be construed as anything other than a demonstrative example of this technology.*
+*Please note that these numbers are purely for example purposes*
 
 So, of the 1000 nodes in the dataset, 485 represent females, 490 represent males, and 25 represent people who didn't identify as either.
 
