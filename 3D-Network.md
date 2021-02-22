@@ -1,3 +1,5 @@
+[![MicrobeTrace](https://raw.githubusercontent.com/CDCgov/MicrobeTrace/master/img/android-chrome-192x192.png "MicrobeTrace")](https://microbetrace.cdc.gov/MicrobeTrace/)
+
 You can generate a 3D version of the network view by selecting "3D Network" from the "View" dropdown in the main menu. The same network will then be rendered in 3D, which can sometimes be useful for further exploration.
 
 In the 3D view, you can zoom in or out with the mouse wheel. Although you cannot reposition nodes in the 3D view, you can rotate the network to find the position that gives you the best visualization of clusters and links.
