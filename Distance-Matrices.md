@@ -1,3 +1,5 @@
+[![MicrobeTrace](https://raw.githubusercontent.com/CDCgov/MicrobeTrace/master/img/android-chrome-192x192.png "MicrobeTrace")](https://microbetrace.cdc.gov/MicrobeTrace/)
+
 MicrobeTrace is capable of taking, as input, a form of Distance Matrix. In order to parse properly, this distance matrix must be of the following format:
 
 ```
