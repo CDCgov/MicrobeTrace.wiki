@@ -1,3 +1,5 @@
+[![MicrobeTrace](https://raw.githubusercontent.com/CDCgov/MicrobeTrace/master/img/android-chrome-192x192.png "MicrobeTrace")](https://microbetrace.cdc.gov/MicrobeTrace/)
+
 ## You probably don't need to optimize
 
 Seriously! Take a breath, think about it for awhile, go for a walk. Meditate on this:
