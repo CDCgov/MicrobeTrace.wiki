@@ -1,3 +1,5 @@
+[![MicrobeTrace](https://raw.githubusercontent.com/CDCgov/MicrobeTrace/master/img/android-chrome-192x192.png "MicrobeTrace")](https://microbetrace.cdc.gov/MicrobeTrace/)
+
 MicrobeTrace has had several bugs related to caching over its history. If you're having a problem with MicrobeTrace, there are two likely culprits: the system breaks because of a specific thing about your data, or the cache has somehow screwed up. This is a guide to the latter issue.
 
 ## Browser Caching
