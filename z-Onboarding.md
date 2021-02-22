@@ -1,3 +1,5 @@
+[![MicrobeTrace](https://raw.githubusercontent.com/CDCgov/MicrobeTrace/master/img/android-chrome-192x192.png "MicrobeTrace")](https://microbetrace.cdc.gov/MicrobeTrace/)
+
 Hi, I'm Tony, the original developer of MicrobeTrace. Welcome to the project! Let's get you set up to start developing!
 
 # Set up your system
