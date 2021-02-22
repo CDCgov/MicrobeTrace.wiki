@@ -1,3 +1,5 @@
+[![MicrobeTrace](https://raw.githubusercontent.com/CDCgov/MicrobeTrace/master/img/android-chrome-192x192.png "MicrobeTrace")](https://microbetrace.cdc.gov/MicrobeTrace/)
+
 There are a number of network patterns that strongly suggest that something has gone wrong. Unfortunately, these are difficult to test for directly, so MicrobeTrace cannot do this for you. However, there are only a small number of predictably erroneous network topologies.
 
 1. **The Starburst** - Many nodes connected to a single, central node. If they were all close enough to the central node, why aren't they close enough to _each other_ to merit a link? Likely culprit: an incorrectly parsed dataset. Check the [Table view](https://github.com/CDCgov/MicrobeTrace/wiki/Table) to see if the central node is actually a node, or something silly like a blank line.
