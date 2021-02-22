@@ -1,3 +1,5 @@
+[![MicrobeTrace](https://raw.githubusercontent.com/CDCgov/MicrobeTrace/master/img/android-chrome-192x192.png "MicrobeTrace")](https://microbetrace.cdc.gov/MicrobeTrace/)
+
 **Please note that this page is for developers and system administrators, and likely does not contain any information relevant to users of MicrobeTrace.**
 
 This is the MicrobeTrace API (as of 2019-05). All functions are accessed through the `app` global (e.g. `app.DFS`).
