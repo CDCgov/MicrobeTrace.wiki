@@ -1,3 +1,5 @@
+[![MicrobeTrace](https://raw.githubusercontent.com/CDCgov/MicrobeTrace/master/img/android-chrome-192x192.png "MicrobeTrace")](https://microbetrace.cdc.gov/MicrobeTrace/)
+
 MicrobeTrace is a Web Application. Like most web applications, you don't typically "install" it, the way you might install a program. Unlike most web applications, it has been designed to work without internet access. It does this by downloading all of its files into your browser the first time you load it, and the loading the browser's copy of its files each time you go to the MicrobeTrace URL. This gives it the curious ability to behave as though it is connected to the internet, even when internet connection is available.
 
 The benefits to this are two-fold: first, because MicrobeTrace performs all computations on the computer on which it is running (rather than on a cloud server), it is safe for use with PII. Second, because it caches all its resources on the user's computer, it can be deployed to environments without reliable internet access.
