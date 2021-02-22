@@ -1,3 +1,5 @@
+[![MicrobeTrace](https://raw.githubusercontent.com/CDCgov/MicrobeTrace/master/img/android-chrome-192x192.png "MicrobeTrace")](https://microbetrace.cdc.gov/MicrobeTrace/)
+
 If you experience issues while using MicrobeTrace, please [consult the documentation](https://github.com/CDCgov/MicrobeTrace/wiki/Home) to see if there's a guide to explaining what you're seeing or correcting the error you're encountering.
 
 If the documentation does not cover the problem you're having, please [check to see if anyone else has experienced similar issues in the past](https://github.com/CDCgov/MicrobeTrace/issues?q=is%3Aissue).
