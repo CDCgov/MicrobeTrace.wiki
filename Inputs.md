@@ -1,5 +1,3 @@
-[![MicrobeTrace](https://raw.githubusercontent.com/CDCgov/MicrobeTrace/master/img/android-chrome-192x192.png "MicrobeTrace")](https://microbetrace.cdc.gov/MicrobeTrace/)
-
 There are essentially four types of inputs:
 
 * [FASTA Files](https://github.com/CDCgov/MicrobeTrace/wiki/FASTA-Files),
