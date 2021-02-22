@@ -1,3 +1,5 @@
+[![MicrobeTrace](https://raw.githubusercontent.com/CDCgov/MicrobeTrace/master/img/android-chrome-192x192.png "MicrobeTrace")](https://microbetrace.cdc.gov/MicrobeTrace/)
+
 MicrobeTrace has adopted a [very secure architecture](https://github.com/CDCgov/MicrobeTrace/wiki/Security),
 but that doesn't mean that development can neglect security concerns. There is
 one publicly-disclosed MicrobeTrace threat vector. The relevant CVEs are:
