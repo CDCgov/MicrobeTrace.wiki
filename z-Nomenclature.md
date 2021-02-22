@@ -1,3 +1,5 @@
+[![MicrobeTrace](https://raw.githubusercontent.com/CDCgov/MicrobeTrace/master/img/android-chrome-192x192.png "MicrobeTrace")](https://microbetrace.cdc.gov/MicrobeTrace/)
+
 **Please note that this page is for developers and likely does not contain any information relevant to users of MicrobeTrace.**
 
 In general, MicrobeTrace tries to adhere to the following style guide:
