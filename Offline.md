@@ -1,3 +1,5 @@
+[![MicrobeTrace](https://raw.githubusercontent.com/CDCgov/MicrobeTrace/master/img/android-chrome-192x192.png "MicrobeTrace")](https://microbetrace.cdc.gov/MicrobeTrace/)
+
 MicrobeTrace works _offline_ in two complementary senses of the term:
 1. MicrobeTrace never sends data to a server. Instead, it performs all of its computations on your computer. (For more on this, see [Security](https://github.com/CDCgov/MicrobeTrace/wiki/Security).)
 2. MicrobeTrace can run without internet access.
