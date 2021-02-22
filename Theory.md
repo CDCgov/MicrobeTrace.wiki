@@ -1,3 +1,5 @@
+[![MicrobeTrace](https://raw.githubusercontent.com/CDCgov/MicrobeTrace/master/img/android-chrome-192x192.png "MicrobeTrace")](https://microbetrace.cdc.gov/MicrobeTrace/)
+
 MicrobeTrace is intended to be a simple program based on a relatively complex biological phenomenon. This essay discusses that phenomenon.
 
 ## The Problem
