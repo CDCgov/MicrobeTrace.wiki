@@ -1,3 +1,5 @@
+[![MicrobeTrace](https://raw.githubusercontent.com/CDCgov/MicrobeTrace/master/img/android-chrome-192x192.png "MicrobeTrace")](https://microbetrace.cdc.gov/MicrobeTrace/)
+
 So you want to create a new view? Cool! Here's what you'll need to know. (Verbiage note: the terms _component_ and _view_ are used interchangeably in this document.)
 
 ## Step 1: Pick a Model to Copy
