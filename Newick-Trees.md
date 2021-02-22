@@ -1,1 +1,3 @@
+[![MicrobeTrace](https://raw.githubusercontent.com/CDCgov/MicrobeTrace/master/img/android-chrome-192x192.png "MicrobeTrace")](https://microbetrace.cdc.gov/MicrobeTrace/)
+
 Like genetic distance networks, a phylogenetic tree represents the evolutionary relationships among a set of sequences from a group of organisms. The most common format to save a tree file is Newick (.nwk). You can import Newick phylogenetic tree files generated in a phylogeny program, and MicrobeTrace will generate a network using the genetic distances calculated from the tree branch lengths using a patristic distance algorithm.
