@@ -1,3 +1,5 @@
+[![MicrobeTrace](https://raw.githubusercontent.com/CDCgov/MicrobeTrace/master/img/android-chrome-192x192.png "MicrobeTrace")](https://microbetrace.cdc.gov/MicrobeTrace/)
+
 One of MicrobeTrace's views is a Scatterplot. If you have two continuous variables in one of your datasets, a scatterplot is a good way to determine if they're correlated. First, pick the relevant dataset (Nodes, Links, or Clusters). Then Set the X and Y dropdowns to the two variables you wish to compare. What will appear on-screen is a scatterplot in which each circle corresponds to the entities of the dataset you've selected.
 
 ![Scatterplot of nodes. X-axis is year plotted against Y-axis which is degree](https://i.ibb.co/YRXXHfm/Scatter-plot-for-Github.jpg)
