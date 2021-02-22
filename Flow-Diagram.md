@@ -1,3 +1,5 @@
+[![MicrobeTrace](https://raw.githubusercontent.com/CDCgov/MicrobeTrace/master/img/android-chrome-192x192.png "MicrobeTrace")](https://microbetrace.cdc.gov/MicrobeTrace/)
+
 The Flow Diagram View visualizes the data in a form of a flow diagram (specifically, an [alluvial](https://en.wikipedia.org/wiki/Alluvial_diagram) or [Sankey](https://en.wikipedia.org/wiki/Sankey_diagram) diagram) and allows for a comparison of variables in the data set. Flow diagrams can be generated from any data variable, as they rely exclusively on node characteristics.
 
 The Flow Diagram View default is set to index, so the flow diagram will not be displayed until variables are selected from the Flow Diagram dialog box that is opened using the Toggle Flow Diagram button.
