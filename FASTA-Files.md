@@ -1,3 +1,5 @@
+[![MicrobeTrace](https://raw.githubusercontent.com/CDCgov/MicrobeTrace/master/img/android-chrome-192x192.png "MicrobeTrace")](https://microbetrace.cdc.gov/MicrobeTrace/)
+
 A [FASTA](https://en.wikipedia.org/wiki/FASTA_format) file
 represents one or more DNA sequences. It is a simple text
 format, composed of a greater than sign (>) followed by an
