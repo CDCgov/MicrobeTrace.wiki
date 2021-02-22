@@ -1,3 +1,5 @@
+[![MicrobeTrace](https://raw.githubusercontent.com/CDCgov/MicrobeTrace/master/img/android-chrome-192x192.png "MicrobeTrace")](https://microbetrace.cdc.gov/MicrobeTrace/)
+
 After loading data, you can view it in the table view. Each view owns its own data manipulation tools. A spreadsheet is provided below the network displaying data from the node CSV file. Searches over all CSV textual entries may be performed. Clicking on the column headers will sort all rows according to that column's data. Currently selected nodes in the network display will be sorted to the top of the spreadsheet. Selecting rows in the spreadsheet will highlight corresponding nodes in the network and geographic displays.
 1. Click the button next to the Settings button. The system displays the MicrobeTrace menu.
 2. Click the Table option. The system displays the table in a new window.
