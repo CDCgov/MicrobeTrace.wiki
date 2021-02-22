@@ -1,3 +1,5 @@
+[![MicrobeTrace](https://raw.githubusercontent.com/CDCgov/MicrobeTrace/master/img/android-chrome-192x192.png "MicrobeTrace")](https://microbetrace.cdc.gov/MicrobeTrace/)
+
 An Edge CSV is a list of links, for which each link represents
 some relationship between two individuals. These links could represent a
 report of high-risk sexual contact. The file extension must be ".csv". The
