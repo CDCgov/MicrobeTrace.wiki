@@ -1,3 +1,5 @@
+[![MicrobeTrace](https://raw.githubusercontent.com/CDCgov/MicrobeTrace/master/img/android-chrome-192x192.png "MicrobeTrace")](https://microbetrace.cdc.gov/MicrobeTrace/)
+
 MicrobeTrace is designed to pick up where [HIV-TRACE](https://github.com/veg/hivtrace) leaves off. Accordingly, it owes a tremendous debt of gratitude to the [ACME team](http://lab.hyphy.org/).
 
 That said, MicrobeTrace shares effectively no common code with HIV-TRACE. Instead, the relevant functionality has been translated from C/C++ and Python into Javascript. And, like most modern Javascript projects, MicrobeTrace carries an enormous [list of dependencies](https://github.com/CDCgov/MicrobeTrace/blob/master/package-lock.json). Thanks to all the developers who built and keep up these vital tools.
