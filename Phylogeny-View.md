@@ -1,3 +1,5 @@
+[![MicrobeTrace](https://raw.githubusercontent.com/CDCgov/MicrobeTrace/master/img/android-chrome-192x192.png "MicrobeTrace")](https://microbetrace.cdc.gov/MicrobeTrace/)
+
 The Phylogeny View is used to generate a phylogenetic tree using the sequences in your FASTA file and the genetic distance-based neighbor-joining (NJ) method. Like genetic distance networks, a phylogenetic tree represents the evolutionary relationships among a set of sequences from a group of organisms. 
 
 Phylogenetic trees can be rooted or unrooted. Rooted trees provide information about the order of nodes in the tree. The root of the tree is the oldest ancestral lineage of the dataset examined. Unrooted trees show the relationships of the taxa without making assumptions about ancestry. The NJ method used for Phylogeny View infers a rooted tree.  
