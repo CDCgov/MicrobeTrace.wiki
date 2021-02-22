@@ -1,3 +1,5 @@
+[![MicrobeTrace](https://raw.githubusercontent.com/CDCgov/MicrobeTrace/master/img/android-chrome-192x192.png "MicrobeTrace")](https://microbetrace.cdc.gov/MicrobeTrace/)
+
 If you'd like to help, we could definitely use your assistance!
 
 1. [Documentation](https://github.com/CDCgov/MicrobeTrace/wiki/z-Unwritten-Documentation-Requirements) - There's [this Wiki](https://github.com/CDCgov/MicrobeTrace/wiki), [the Wiki](https://github.com/CDCgov/MicrobeTrace/wiki) from [MicrobeTrace Classic](https://github.com/CDCgov/MicrobeTrace), and [the User Manual](https://github.com/CDCgov/MicrobeTrace/blob/master/docs/MicrobeTrace_Manual.docx). It's all a bit disorganized.
