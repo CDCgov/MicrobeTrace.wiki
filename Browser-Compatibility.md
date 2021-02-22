@@ -1,3 +1,5 @@
+[![MicrobeTrace](https://raw.githubusercontent.com/CDCgov/MicrobeTrace/master/img/android-chrome-192x192.png "MicrobeTrace")](https://microbetrace.cdc.gov/MicrobeTrace/)
+
 MicrobeTrace makes heavy usage of cutting-edge (as of July 2019) web technologies. Accordingly, Browser support for MicrobeTrace is inconsistent. The following table shows the most common browsers and MicrobeTrace features known to be supported (or not):
 
 |                    | Chrome | Opera | Firefox | Safari | Edge | IE11 |
