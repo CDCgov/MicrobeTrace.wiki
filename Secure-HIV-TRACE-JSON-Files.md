@@ -1,1 +1,3 @@
+[![MicrobeTrace](https://raw.githubusercontent.com/CDCgov/MicrobeTrace/master/img/android-chrome-192x192.png "MicrobeTrace")](https://microbetrace.cdc.gov/MicrobeTrace/)
+
 MicrobeTrace can handle many types of input files including JSON files generated from Secure HIV-Trace. You can use these JSON files to generate a host of different visualizations within MicrobeTrace. Drag and drop these files as you would load any other data file.
