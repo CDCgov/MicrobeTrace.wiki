@@ -1,3 +1,5 @@
+[![MicrobeTrace](https://raw.githubusercontent.com/CDCgov/MicrobeTrace/master/img/android-chrome-192x192.png "MicrobeTrace")](https://microbetrace.cdc.gov/MicrobeTrace/)
+
 To load data into MicrobeTrace, [Open MicrobeTrace](http://microbetrace.herokuapp.com/) and click "Add Files". This will open a file selection dialog. Select the file(s) you wish to load.
 
 At this point, MicrobeTrace should show the list of selected files on screen, along with some controls for each file. The first control, in-line with the filename, is the file-type selector. MicrobeTrace will make a guess about which type of file you have loaded, but you should double-check it (it often gets this wrong, especially between node and link CSVs).
