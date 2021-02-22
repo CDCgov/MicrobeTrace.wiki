@@ -1,3 +1,5 @@
+[![MicrobeTrace](https://raw.githubusercontent.com/CDCgov/MicrobeTrace/master/img/android-chrome-192x192.png "MicrobeTrace")](https://microbetrace.cdc.gov/MicrobeTrace/)
+
 MicrobeTrace is not compatible with Internet Explorer, and probably never will be.
 
 (Please note that the remainder of this page is developer-focused documentation.)
