@@ -1,3 +1,5 @@
+[![MicrobeTrace](https://raw.githubusercontent.com/CDCgov/MicrobeTrace/master/img/android-chrome-192x192.png "MicrobeTrace")](https://microbetrace.cdc.gov/MicrobeTrace/)
+
 To Cite MicrobeTrace in academic literature, please use [our paper](https://www.biorxiv.org/content/10.1101/2020.07.22.216275v1):
 
 > Campbell et al. 2020. "MicrobeTrace: Retooling Molecular Epidemiology for Rapid Public Health Response" [doi:10.1101/2020.07.22.216275](https://www.biorxiv.org/content/10.1101/2020.07.22.216275v1)
