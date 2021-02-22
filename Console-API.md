@@ -1,3 +1,5 @@
+[![MicrobeTrace](https://raw.githubusercontent.com/CDCgov/MicrobeTrace/master/img/android-chrome-192x192.png "MicrobeTrace")](https://microbetrace.cdc.gov/MicrobeTrace/)
+
 If you need to do something in MicrobeTrace that's outside the bounds of the UI constraints, you can work around it from the Developer Console. Here are some tricks:
 
 ## Set Filtering Epsilon to a Large Value
