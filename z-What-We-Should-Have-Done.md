@@ -1,3 +1,5 @@
+[![MicrobeTrace](https://raw.githubusercontent.com/CDCgov/MicrobeTrace/master/img/android-chrome-192x192.png "MicrobeTrace")](https://microbetrace.cdc.gov/MicrobeTrace/)
+
 All software development is compromise. You must balance the skills of the team you have against the challenges of the requirements put before them. You must select a technology stack which they are either familiar with, or possess the meta-skills necessary to become fluent in time to deliver a finished product. Such was the case with MicrobeTrace.
 
 ## What We Should've Used
