@@ -1,9 +1,20 @@
 [![MicrobeTrace](https://raw.githubusercontent.com/CDCgov/MicrobeTrace/master/img/android-chrome-192x192.png "MicrobeTrace")](https://microbetrace.cdc.gov/MicrobeTrace/)
 
-MicrobeTrace is designed to pick up where [HIV-TRACE](https://github.com/veg/hivtrace) leaves off. Accordingly, it owes a tremendous debt of gratitude to the [ACME team](http://lab.hyphy.org/).
+# MicrobeTrace team members:
+## Past members
+* Tony Boyles (conceptualization and development)
+* Ellsworth Campbell (Project lead )
+* Jay Kim (development)
+* Michael Chow (development)
+## Current members
+* Evan Moscoso (development),
+* Roxana Cintron (data analytics, testing, collaborations),
+* Frank Ambrosio (project management, training, collaborations, user support)
+* Anupama Shankar ( testing, technical documentation, training and outreach) 
+* Sergey Kniazev (development)
+* **Bill Switzer** **(team lead)**
 
-That said, MicrobeTrace shares effectively no common code with HIV-TRACE. Instead, the relevant functionality has been translated from C/C++ and Python into Javascript. And, like most modern Javascript projects, MicrobeTrace carries an enormous [list of dependencies](https://github.com/CDCgov/MicrobeTrace/blob/master/package-lock.json). Thanks to all the developers who built and keep up these vital tools.
+We thank the developers of HIV-TRACE (including Joel Wertheim, Sergei Kosakovsky Pond, and Steven Weaver) for their pioneering work in HIV transmission research and software development. 
+We also thank the developers of all the open source projects on which MicrobeTrace depends. Finally, we thank the numerous beta-testers for their input. Special thanks to the CDC’s Division of Tuberculosis Elimination epidemiology team (Sarah Talarico, Kathryn Winglee, Ben Silk) who gave us extremely valuable input that led to development of many new and improved features. We are very thankful for the CDC’s Advanced Molecular Detection Initiative and the Division of HIV Preverntion for funding our development of MicrobeTrace.
 
-Any government-funded software development project is ultimately paid for by tax-payers. Our appreciation goes to everyone in (or subject to) the United States Federal Government who make this possible.
-
-Finally, thanks to you for reading this, and hopefully using MicrobeTrace. I hope MicrobeTrace solves a problem for you. And, as always, if it doesn't (but you think it could and should) please [let us know!](https://github.com/CDCgov/MicrobeTrace/issues)
+We hope MicrobeTrace solves a problem for you. And, as always, if it doesn't, please [let us know!](https://github.com/CDCgov/MicrobeTrace/issues).
