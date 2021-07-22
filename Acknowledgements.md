@@ -6,10 +6,10 @@
 * Ellsworth Campbell (project lead)
 * Jay Kim (development)
 * Michael Chiu (development)
+* Frank Ambrosio (project management, training, collaborations, user support)
 ## Current members
 * Evan Moscoso (development),
 * Roxana Cintron (data analytics, testing, collaborations)
-* Frank Ambrosio (project management, training, collaborations, user support)
 * Anupama Shankar (testing, technical documentation, training and outreach) 
 * Sergey Kniazev (development)
 * **Bill Switzer** **(team lead)**
