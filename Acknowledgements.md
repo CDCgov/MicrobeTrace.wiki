@@ -12,6 +12,7 @@
 * Roxana Cintron (data analytics, testing, collaborations)
 * Anupama Shankar (testing, technical documentation, training and outreach) 
 * Sergey Kniazev (development)
+* Reagan Kelly (development)
 * **Bill Switzer** **(team lead)**
 
 We thank the developers of HIV-TRACE (including Joel Wertheim, Sergei Kosakovsky Pond, and Steven Weaver) for their pioneering work in HIV transmission research and software development. 
