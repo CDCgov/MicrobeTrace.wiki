@@ -2,6 +2,8 @@
 
 A Tile map is an online map that downloads "tiles" from the internet as you use it. However, MicrobeTrace was originally designed to be a [completely-offline application](https://github.com/CDCgov/MicrobeTrace/wiki/Offline-Usage). To meet this constraint, we designed a world map using data that was small enough we could send it to every computer that used MicrobeTrace. However, that map couldn't provide high enough resolution, and some users needed to see the underlying geography for very small areas. In order to accommodate these users, MicrobeTrace now includes some tile layers for users who are connected to the internet. MicrobeTrace enables three tile layers: a basemap, labels, and satellite.
 
+MicrobeTrace uses stamen.com as our base map provider
+
 ## Privacy Concerns
 
 Tile maps (such as Google Maps) work by downloading map "tiles". This means that your computer must request the specific tiles which correspond to specific locations on the planet from a map server. If you have zoomed far into a tile map, the tiles that the server provides will show a small area, possibly as small as a single house. The server could log that someone requested that specific tile. If someone with access to the server knew that you were performing analysis on certain stigmatized diseases, they might be able to infer that someone associated with that property may have some interest in that disease (e.g. as a patient with it).
