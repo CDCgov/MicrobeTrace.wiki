@@ -8,8 +8,11 @@ Note that the tool ignores ambiguities.
 * Select **Load Fasta** (sequences **MUST **be aligned), enter the threshold value of your choice. Edges with distances above the cut-off value will not be included in the final output
 * 	Specify the file name and location of your output edge list (output will be in the form of a .csv file)
 * 	Select **Run TN93**
-![](https://cdc-my.sharepoint.com/personal/ikb6_cdc_gov/Documents/MicrobeTrace/Screenshots%20for%20manual/TN93_tool_view.JPG?Web=1)
+
+![TN93 tool GUI](https://user-images.githubusercontent.com/33426295/129960307-ff4e0f56-39da-4528-b93c-cbd49831bdd2.JPG)
 
 Once it is complete, you can open the edge list file. Below is an example.
+
+![](https://user-images.githubusercontent.com/33426295/129960623-47c0b4ba-0981-4da9-9169-9586b8f2c2e4.JPG)
  
 This edge list can now be loaded into MicrobeTrace along with related metadata.
