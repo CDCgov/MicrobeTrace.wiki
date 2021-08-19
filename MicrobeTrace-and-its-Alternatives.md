@@ -12,8 +12,9 @@ MicrobeTrace brings other substantial advantages to the table. Instead of a comp
 
 ## DataMonkey and Secure HIV-TRACE
 
-While MicrobeTrace sought to make HIV-TRACE analysis available through the Browser, [DataMonkey](https://www.datamonkey.org/hivtrace) and Secure HIV-TRACE both sought to make HIV-TRACE available through a server. 
-
+While MicrobeTrace analysis is available through the browser, HIV-TRACE is available through a server. 
+[DataMonkey](https://www.datamonkey.org/hivtrace). Some jurisdictions have access to Secure HIV-TRACE, which is a secure version of HIV-Trace
+ 
 ## GHOST
 
 [GHOST](https://www.ncbi.nlm.nih.gov/pubmed/29244005), or the global hepatitis outbreak and surveillance technology
