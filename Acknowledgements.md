@@ -7,11 +7,12 @@
 * Jay Kim (development)
 * Michael Chiu (development)
 * Frank Ambrosio (project management, training, collaborations, user support)
+* Sergey Kniazev (development)
+
 ## Current members
 * Evan Moscoso (development),
 * Roxana Cintron (data analytics, testing, collaborations)
 * Anupama Shankar (testing, technical documentation, training and outreach) 
-* Sergey Kniazev (development)
 * Reagan Kelly (development)
 * **Bill Switzer** **(team lead)**
 
