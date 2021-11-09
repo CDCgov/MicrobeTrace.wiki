@@ -16,3 +16,5 @@ Some things to note:
 * The top-left cell is empty. It doesn't strictly need to be, but whatever it's contents are will be ignored.
 * The distance matrix must be sorted such that the `i`th row of the `i`th column is reflexive.
 * MicrobeTrace will export this type of Distance Matrix, if you'd like an example. It's also quick to load, so if you've parsed a large FASTA file and want to get to analysis more quickly next time, exporting a Distance Matrix is one way to accomplish that.
+## Using distance matrices exported from Nextstrain (Augur)
+This is the most efficient way of using large datasets like SARS CoV2 alignments processed through Nextstrain workflows.
