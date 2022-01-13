@@ -16,6 +16,8 @@
 
 [The Role of Phylogenetics in Unravelling Patterns of HIV Transmission towards Epidemic Control: The Quebec Experience (2002–2020)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8402830/)
 
+[HIV-1 Outbreak Investigation Among Persons Who Inject Drugs in Massachusetts Enhanced by HIV Sequence Data ](https://pubmed.ncbi.nlm.nih.gov/32877558/)
+
 ## Integration with other pipelines
 ### Viral hepatitis
 [GHOST: global hepatitis outbreak and surveillance technology](https://pubmed.ncbi.nlm.nih.gov/29244005/)
@@ -35,6 +37,7 @@
 
 [Genotyping Cyclospora cayetanensis from multiple outbreak clusters with an emphasis on a cluster linked to bagged salad mix - United States, 2020](https://pubmed.ncbi.nlm.nih.gov/34606577/)
 
+## SARS-CoV-2 and COVID-19
 [Multidisciplinary Community-Based Investigation of a COVID-19 Outbreak Among Marshallese and Hispanic/Latino Communities — Benton and Washington Counties, Arkansas, March–June 2020](https://www.cdc.gov/mmwr/volumes/69/wr/mm6948a2.htm)
 
 
