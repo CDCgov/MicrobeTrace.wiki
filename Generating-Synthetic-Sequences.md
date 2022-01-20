@@ -1,4 +1,4 @@
-[![MicrobeTrace](https://raw.githubusercontent.com/CDCgov/MicrobeTrace/master/img/android-chrome-192x192.png "MicrobeTrace")](https://microbetrace.cdc.gov/MicrobeTrace/)
+![image](https://user-images.githubusercontent.com/33426295/150436851-c33d5a74-1de6-43e1-aab6-3558f14a8be2.png)
 
 # Generating random sequences 
 If you would like to MicrobeTrace explore features but do not want to use your own data, it is possible to use MicrobeTrace to generate a dataset of random sequences from the start menu. You can select the number of sequences you'd like to generate. These are HIV-1 sequences generated based on the HXB2 (HIV reference) _pol_ region.
