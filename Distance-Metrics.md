@@ -1,4 +1,4 @@
-[![MicrobeTrace](https://raw.githubusercontent.com/CDCgov/MicrobeTrace/master/img/android-chrome-192x192.png "MicrobeTrace")](https://microbetrace.cdc.gov/MicrobeTrace/)
+![image](https://user-images.githubusercontent.com/33426295/150403131-0468f0be-2539-4f2d-88ee-0fb7d4fd411c.png)
 
 A Distance Metric (in the context of MicrobeTrace) is an objective mathematical measurement of the difference between two sequences. MicrobeTrace computes two: [SNPs](#snps) and [TN93](#tn93), but can accept [link datasets](https://github.com/CDCgov/MicrobeTrace/wiki/Edge-CSVs) containing any other.
 
