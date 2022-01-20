@@ -1,4 +1,5 @@
-[![MicrobeTrace](https://raw.githubusercontent.com/CDCgov/MicrobeTrace/master/img/android-chrome-192x192.png "MicrobeTrace")](https://microbetrace.cdc.gov/MicrobeTrace/)
+![image](https://user-images.githubusercontent.com/33426295/150436851-c33d5a74-1de6-43e1-aab6-3558f14a8be2.png)
+
 
 A Tile map is an online map that downloads "tiles" from the internet as you use it. However, MicrobeTrace was originally designed to be a [completely-offline application](https://github.com/CDCgov/MicrobeTrace/wiki/Offline-Usage). To meet this constraint, we designed a world map using data that was small enough we could send it to every computer that used MicrobeTrace. However, that map couldn't provide high enough resolution, and some users needed to see the underlying geography for very small areas. In order to accommodate these users, MicrobeTrace now includes some tile layers for users who are connected to the internet. MicrobeTrace enables three tile layers: a basemap, labels, and satellite.
 
