@@ -1,4 +1,5 @@
-[![MicrobeTrace](https://raw.githubusercontent.com/CDCgov/MicrobeTrace/master/img/android-chrome-192x192.png "MicrobeTrace")](https://microbetrace.cdc.gov/MicrobeTrace/)
+![image](https://user-images.githubusercontent.com/33426295/150436851-c33d5a74-1de6-43e1-aab6-3558f14a8be2.png)
+
 
 MicrobeTrace is a Web Application. Like most web applications, you don't typically "install" it, the way you might install a program. Unlike most web applications, it has been designed to work without internet access. It does this by downloading all of its files into your browser the first time you load it, and the loading the browser's copy of its files each time you go to the MicrobeTrace URL. This gives it the curious ability to behave as though it is connected to the internet, even when internet connection is available.
 
