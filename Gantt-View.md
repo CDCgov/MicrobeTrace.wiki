@@ -1,4 +1,5 @@
-[![MicrobeTrace](https://raw.githubusercontent.com/CDCgov/MicrobeTrace/master/img/android-chrome-192x192.png "MicrobeTrace")](https://microbetrace.cdc.gov/MicrobeTrace/)
+![image](https://user-images.githubusercontent.com/33426295/150436851-c33d5a74-1de6-43e1-aab6-3558f14a8be2.png)
+
 
 This view is used with data that includes time spans or time increments in the form of start date and end date columns, such as infectious periods, lengths of time in a hospital or other institution, or for resource management. The Gantt chart plots the time span on the X-axis against node (individual) IDs on the Y-axis. The chart enables you to look at one or more time spans for an individual and look for overlaps if desired. 
 
