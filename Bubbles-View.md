@@ -1,4 +1,4 @@
-[![MicrobeTrace](https://raw.githubusercontent.com/CDCgov/MicrobeTrace/master/img/android-chrome-192x192.png "MicrobeTrace")](https://microbetrace.cdc.gov/MicrobeTrace/)
+![image](https://user-images.githubusercontent.com/33426295/150403131-0468f0be-2539-4f2d-88ee-0fb7d4fd411c.png)
 
 Sometimes you need to visualize demographic distributions within the network, but don't want to see the network. (This happens a lot in interactions with populations suffering from stigmatized illnesses: they don't want to see visual representations of possible/probable transmissions.) For these situations, we built Bubbles.
 
