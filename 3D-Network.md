@@ -1,4 +1,6 @@
-[![MicrobeTrace](https://raw.githubusercontent.com/CDCgov/MicrobeTrace/master/img/android-chrome-192x192.png "MicrobeTrace")](https://microbetrace.cdc.gov/MicrobeTrace/)
+![image](https://user-images.githubusercontent.com/33426295/150403131-0468f0be-2539-4f2d-88ee-0fb7d4fd411c.png)
+
+(https://microbetrace.cdc.gov/MicrobeTrace/)
 
 You can generate a 3D version of the network view by selecting "3D Network" from the "View" dropdown in the main menu. The same network will then be rendered in 3D, which can sometimes be useful for further exploration.
 
