@@ -1,4 +1,5 @@
-[![MicrobeTrace](https://raw.githubusercontent.com/CDCgov/MicrobeTrace/master/img/android-chrome-192x192.png "MicrobeTrace")](https://microbetrace.cdc.gov/MicrobeTrace/)
+![image](https://user-images.githubusercontent.com/33426295/150436851-c33d5a74-1de6-43e1-aab6-3558f14a8be2.png)
+
 
 To load data into MicrobeTrace, [Open MicrobeTrace](http://microbetrace.herokuapp.com/) and click "Add Files". This will open a file selection dialog. Select the file(s) you wish to load.
 
