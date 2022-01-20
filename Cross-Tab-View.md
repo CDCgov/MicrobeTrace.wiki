@@ -1,4 +1,4 @@
-[![MicrobeTrace](https://raw.githubusercontent.com/CDCgov/MicrobeTrace/master/img/android-chrome-192x192.png "MicrobeTrace")](https://microbetrace.cdc.gov/MicrobeTrace/)
+![image](https://user-images.githubusercontent.com/33426295/150403131-0468f0be-2539-4f2d-88ee-0fb7d4fd411c.png)
 
 This view allows bivariate cross-tabulations of your data which can be used to evaluate relationships between categorical variables that may not be readily apparent. It is often used to evaluate multiple response answers to survey questions, typically collected during partner services interviews.  To open, select CrossTab from the View menu.
 Then, use the settings button to select which entity you would like to cross-tabulate over (nodes, links, or clusters). Next, select two categorical attributes that you would like to evaluate from the X and Y variable dropdown menus. 
