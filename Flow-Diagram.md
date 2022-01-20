@@ -1,4 +1,5 @@
-[![MicrobeTrace](https://raw.githubusercontent.com/CDCgov/MicrobeTrace/master/img/android-chrome-192x192.png "MicrobeTrace")](https://microbetrace.cdc.gov/MicrobeTrace/)
+![image](https://user-images.githubusercontent.com/33426295/150436851-c33d5a74-1de6-43e1-aab6-3558f14a8be2.png)
+
 
 The Flow Diagram View visualizes the data in a form of a flow diagram (specifically, an [alluvial](https://en.wikipedia.org/wiki/Alluvial_diagram) or [Sankey](https://en.wikipedia.org/wiki/Sankey_diagram) diagram) and allows for a comparison of variables in the data set. Flow diagrams can be generated from any data variable, as they rely exclusively on node characteristics.
 
