@@ -1,4 +1,4 @@
-[![MicrobeTrace](https://raw.githubusercontent.com/CDCgov/MicrobeTrace/master/img/android-chrome-192x192.png "MicrobeTrace")](https://microbetrace.cdc.gov/MicrobeTrace/)
+https://github.com/CDCgov/MicrobeTrace/wiki/Map-View
 
 You can save your MicrobeTrace session as a .microbetrace file and open it at a later time. The .microbetrace file saves all network changes and customization including node/link sizing, coloring, distance thresholds, and other settings and open views.
 
