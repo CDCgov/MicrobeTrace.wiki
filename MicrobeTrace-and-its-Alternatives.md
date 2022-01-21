@@ -1,4 +1,5 @@
-[![MicrobeTrace](https://raw.githubusercontent.com/CDCgov/MicrobeTrace/master/img/android-chrome-192x192.png "MicrobeTrace")](https://microbetrace.cdc.gov/MicrobeTrace/)
+![image](https://user-images.githubusercontent.com/33426295/150436851-c33d5a74-1de6-43e1-aab6-3558f14a8be2.png)
+
 
 MicrobeTrace is a tool that's trying to make a particular type of analysis easier. There are some other, similar tools trying to accomplish the same thing. Let's talk about a few of them, and compare pros and cons:
 
