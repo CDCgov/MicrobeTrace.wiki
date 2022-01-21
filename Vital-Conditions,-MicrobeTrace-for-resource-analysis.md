@@ -1,3 +1,6 @@
+![image](https://user-images.githubusercontent.com/33426295/150436851-c33d5a74-1de6-43e1-aab6-3558f14a8be2.png)
+
+
 ## Re-tooling MicrobeTrace for resource analysis
 
 MicrobeTrace has been successfully used to visualize and analyze relationships between seven vital conditions for community health and well-being across multiple federal agencies. ([https://www.communitycommons.org/collections/Seven-Vital-Conditions-for-Health-and-Well-Being](https://www.communitycommons.org/collections/Seven-Vital-Conditions-for-Health-and-Well-Being)).
