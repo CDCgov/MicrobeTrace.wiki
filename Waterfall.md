@@ -1,4 +1,5 @@
-[![MicrobeTrace](https://raw.githubusercontent.com/CDCgov/MicrobeTrace/master/img/android-chrome-192x192.png "MicrobeTrace")](https://microbetrace.cdc.gov/MicrobeTrace/)
+![image](https://user-images.githubusercontent.com/33426295/150436851-c33d5a74-1de6-43e1-aab6-3558f14a8be2.png)
+
 
 This view displays cluster, node and link data in a tabular format rather than a network format. Selecting a cluster from the list shows node and link information for that cluster, and then you can in turn select nodes from the list to view link information. This view gives detailed information about the relationships between these three variables in a textual format rather than a visual, network-based view. 
 The waterfall view displays three columns, one each for cluster, node and link.
