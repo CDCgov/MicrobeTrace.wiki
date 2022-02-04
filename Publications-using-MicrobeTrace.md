@@ -24,7 +24,7 @@
 
 [Next-generation sequencing studies on the E1-HVR1 region of hepatitis C virus (HCV) from non-high-risk HCV patients living in Punjab and Khyber Pakhtunkhwa, Pakistan](https://pubmed.ncbi.nlm.nih.gov/34448937/)
 
-## Bacterial diseases
+## Bacterial and parasitic diseases
 [Exploring and comparing the structure of sexual networks affected by Neisseria gonorrhoeae](https://pubmed.ncbi.nlm.nih.gov/34310528/)
 
 [Phylogenomic analysis of Neisseria gonorrhoeae transmission to assess sexual mixing and HIV transmission risk in England: a cross-sectional, observational, whole-genome sequencing study](https://pubmed.ncbi.nlm.nih.gov/31978353/)
@@ -40,6 +40,9 @@
 ## SARS-CoV-2 and COVID-19
 [Multidisciplinary Community-Based Investigation of a COVID-19 Outbreak Among Marshallese and Hispanic/Latino Communities — Benton and Washington Counties, Arkansas, March–June 2020](https://www.cdc.gov/mmwr/volumes/69/wr/mm6948a2.htm)
 
+[Participation in Fraternity and Sorority Activities and the Spread of COVID-19 Among Residential University Communities - Arkansas, August 21-September 5, 2020.](https://pubmed.ncbi.nlm.nih.gov/33411698/) 
+
+[Multiple COVID-19 Outbreaks Linked to a Wedding Reception in Rural Maine — August 7–September 14, 2020](https://www.cdc.gov/mmwr/volumes/69/wr/mm6945a5.htm)
 
 
 
