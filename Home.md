@@ -5,10 +5,13 @@
 
 MicrobeTrace is a web application that renders existing data from high-risk contact networks. The network visualization can be customized according to supplemental data sources and mathematical inferences like the most probable transmission pathways. MicrobeTrace is a highly responsive, visual sequence analytics tool which can reduce the gap between data production and analytics and help you to discover, understand, and display relationships between patients (nodes). MicrobeTrace can be deployed on laptops to locations without any Internet access, thereby reducing both the startup cost and analysis time and effort.
 
-**Ready to explore MicrobeTrace?**
-Follow this link, 
-[https://microbetrace.cdc.gov/MicrobeTrace/](https://microbetrace.cdc.gov/MicrobeTrace/)
+### **Ready to explore MicrobeTrace?**
+### Follow this link, 
+### [https://microbetrace.cdc.gov/MicrobeTrace/](https://microbetrace.cdc.gov/MicrobeTrace/)
+
 or read through the rest of the page for training resources before you try the tool.
+
+### If you'd rather just reach us to ask questions or would like a live demonstration of the tool, email us at : microbetrace@cdc.gov
 
 For additional information, [download and read the User Manual](https://github.com/CDCgov/MicrobeTrace/files/7400342/21_325559-A_MicrobeTrace-508_100121.pdf) ---**NEW!!! WE NOW HAVE A SPANISH VERSION OF THE MANUAL**(https://github.com/CDCgov/MicrobeTrace/blob/master/docs/MicrobeTrace_manual_May_2021_Espanol_508.docx)!!--- and [watch the MicrobeTrace Webinar](https://www.youtube.com/watch?v=5E-_Kb7yvHU).
 
