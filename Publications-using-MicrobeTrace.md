@@ -54,7 +54,7 @@
 
 [COMMUNITY ASSESSMENT OF COVID-19 ELKHART COUNTY, IN](https://health.elkhartcounty.com/documents/752/COVID-19_Elkhart_IN_Final_Report_STLT_ADS_Cleared_JIC_Lead_Cleared_CLEAN_OCT_09_2020.pdf)
 
-[Predicting 4th wave of COIVD-19 Outbreak in Vietnam](https://soha.vn/nhom-nghien-cuu-thuoc-dh-sydney-2-kich-ban-cho-lan-song-dich-thu-4-tai-viet-nam-du-doan-thoi-diem-dich-ket-thuc-20210522164404376.htm)
+[Predicting 4th wave of the COVID-19 Outbreak in Vietnam](https://soha.vn/nhom-nghien-cuu-thuoc-dh-sydney-2-kich-ban-cho-lan-song-dich-thu-4-tai-viet-nam-du-doan-thoi-diem-dich-ket-thuc-20210522164404376.htm)
 
 
 
