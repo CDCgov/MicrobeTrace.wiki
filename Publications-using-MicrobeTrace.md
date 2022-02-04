@@ -44,6 +44,16 @@
 
 [Multiple COVID-19 Outbreaks Linked to a Wedding Reception in Rural Maine — August 7–September 14, 2020](https://www.cdc.gov/mmwr/volumes/69/wr/mm6945a5.htm)
 
+[Multiple Variants of SARS-CoV-2 in a University Outbreak After Spring Break — Chicago, Illinois, March–May 2021](https://www.cdc.gov/mmwr/volumes/70/wr/mm7035a3.htm?s_cid=mm7035a3_w)
+
+[SARS-CoV-2 transmission in a Georgia school district — United States, December 2020–January 2021](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8083290/)
+
+[Transmission Dynamics of COVID-19 Outbreaks Associated with Child Care Facilities — Salt Lake City, Utah, April–July 2020](https://www.cdc.gov/mmwr/volumes/69/wr/mm6937e3.htm)
+
+[Applying Genomic Epidemiology to Characterize a COVID-19 Outbreak in a Developmentally Disabled Adult Group Home Setting, Arizona](https://www.frontiersin.org/articles/10.3389/fpubh.2021.668214/full)
+
+[COMMUNITY ASSESSMENT OF COVID-19 ELKHART COUNTY, IN](https://health.elkhartcounty.com/documents/752/COVID-19_Elkhart_IN_Final_Report_STLT_ADS_Cleared_JIC_Lead_Cleared_CLEAN_OCT_09_2020.pdf)
+
 
 
 
