@@ -2,6 +2,7 @@
 
 (https://microbetrace.cdc.gov/MicrobeTrace/)
 
+NOTE: When you click on the link above and accept the EULA, MicrobeTrace will be automatically installed on your PC.
 
 MicrobeTrace is a web-browser based application that renders existing data from high-risk contact networks. The network visualization can be customized according to supplemental data sources and mathematical inferences like the most probable transmission pathways. MicrobeTrace is a highly responsive, visual sequence analytics tool which can reduce the gap between data production and analytics and help you to discover, understand, and display relationships between patients (nodes). MicrobeTrace can be deployed on laptops to locations without any Internet access, thereby reducing both the startup cost and analysis time and effort.
 
