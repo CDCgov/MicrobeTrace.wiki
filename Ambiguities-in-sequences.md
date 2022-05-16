@@ -5,9 +5,9 @@ By default, MicrobeTrace averages ambiguities i.e. it counts any resolutions tha
 
 ![](https://user-images.githubusercontent.com/33426295/129962332-7daaba38-e1d3-4142-90c7-f5306252458a.JPG)
 
--average (count any resolutions that match as a perfect match)
+-resolve (count any resolutions that match as a perfect match)
 
--resolve (average all possible resolutions)
+-average (average all possible resolutions)
 
  -skip (skip all positions with ambiguities)
 
