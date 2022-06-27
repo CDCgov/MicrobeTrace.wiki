@@ -18,7 +18,7 @@ Download and read the user manuals below- now available in multiple languages!!
 
 **ENGLISH** (https://github.com/CDCgov/MicrobeTrace/files/7400342/21_325559-A_MicrobeTrace-508_100121.pdf) 
 
-**SPANISH** (https://github.com/CDCgov/MicrobeTrace/blob/master/docs/MicrobeTrace_manual_May_2021_Espanol_508.docx)
+**SPANISH** (https://github.com/CDCgov/MicrobeTrace/raw/master/docs/MicrobeTrace_manual_May_2021_Espanol_508.docx)
 
 **FRENCH**
 
