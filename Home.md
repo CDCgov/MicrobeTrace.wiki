@@ -14,7 +14,18 @@ or read through the rest of the page for training resources before you try the t
 
 ### If you'd rather just reach us to ask questions or would like a live demonstration of the tool, email us at : microbetrace@cdc.gov
 
-For additional information, [download and read the User Manual](https://github.com/CDCgov/MicrobeTrace/files/7400342/21_325559-A_MicrobeTrace-508_100121.pdf) ---**NEW!!! WE NOW HAVE A SPANISH VERSION OF THE MANUAL**(https://github.com/CDCgov/MicrobeTrace/blob/master/docs/MicrobeTrace_manual_May_2021_Espanol_508.docx)!!--- and [watch the MicrobeTrace Webinar](https://www.youtube.com/watch?v=5E-_Kb7yvHU).
+Download and read the user manuals below- now available in multiple languages!!
+
+**ENGLISH** (https://github.com/CDCgov/MicrobeTrace/files/7400342/21_325559-A_MicrobeTrace-508_100121.pdf) 
+
+**SPANISH**
+
+**FRENCH**
+
+
+If you prefer watching a demo, click below for the training webinar
+
+[https://www.youtube.com/watch?v=5E-_Kb7yvHU](https://www.youtube.com/watch?v=5E-_Kb7yvHU))
 
 ## Before Use
 
