@@ -20,7 +20,7 @@ Download and read the user manuals below- now available in multiple languages!!
 
 **SPANISH** (https://github.com/CDCgov/MicrobeTrace/raw/master/docs/MicrobeTrace_manual_May_2021_Espanol_508.docx)
 
-**FRENCH**
+**FRENCH** (https://github.com/CDCgov/MicrobeTrace/raw/master/docs/MicrobeTrace_manual_May_2021_FRENCH(FRANCE).docx)
 
 
 If you prefer watching a demo, click below for the training webinar
