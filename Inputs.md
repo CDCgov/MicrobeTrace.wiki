@@ -1,12 +1,22 @@
 ![image](https://user-images.githubusercontent.com/33426295/150436851-c33d5a74-1de6-43e1-aab6-3558f14a8be2.png)
 
 
-There are essentially four types of inputs:
+MicrobeTrace canaccept multiple types of input files:
 
-* [FASTA Files](https://github.com/CDCgov/MicrobeTrace/wiki/FASTA-Files),
-* [Edge CSVs](https://github.com/CDCgov/MicrobeTrace/wiki/Edge-CSVs),
-* [Node CSVs](https://github.com/CDCgov/MicrobeTrace/wiki/Node-CSVs), and
+Molecular data 
+* [FASTA Files](https://github.com/CDCgov/MicrobeTrace/wiki/FASTA-Files)
+* NWK trees
 * [Distance Matrices]()
+
+Contact tracing data
+* [Edge CSVs](https://github.com/CDCgov/MicrobeTrace/wiki/Edge-CSVs)
+
+Demographic data
+* [Node CSVs](https://github.com/CDCgov/MicrobeTrace/wiki/Node-CSVs)
+
+Misc. file types
+* JSON files
+* URL ingests 
 
 [Samples of all of these formats are available here.](https://github.com/CDCgov/MicrobeTrace/raw/master/demo/MicrobetraceDemoData.zip)
 
