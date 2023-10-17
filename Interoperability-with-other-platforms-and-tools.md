@@ -1,12 +1,23 @@
-Interoperability is key in the new era of genomic epidemiology
+## Interoperability is key in the new era of genomic epidemiology
 
-We are in the process of integrationg MicrobeTrace with other tools/platforms.
+We are in the process of integrating MicrobeTrace with other tools/platforms.
 
-MicrobeTrace is available as a button in two CDC based platforms
+MicrobeTrace is available as a button in the following platforms
 
-* GHOST (For Hepatitis data processing and analysis)
+* GHOST (CDC only) For Hepatitis data processing and analysis)
+
+
+![GHOST_MT](https://github.com/CDCgov/MicrobeTrace/assets/33426295/216e52a8-dbf2-4686-9516-5f3cfadbf874)
+
 * SEDRIC which is part of the DCIPHER platform (for foodborne pathogen data analysis)
+
+![MT_in_DCIPHER_SEDRIC](https://github.com/CDCgov/MicrobeTrace/assets/33426295/d39357e9-6a1a-4a7a-8d7c-84f070e799f7)
+
+
 * USHeR ( [Ultra Fast Sample Placement on Existing Tree](https://genome.ucsc.edu/cgi-bin/hgPhyloPlace), for quick typing of SARS CoV-2 sequences
+
+![USHER_MT](https://github.com/CDCgov/MicrobeTrace/assets/33426295/9967a189-88a0-4733-804d-f0516e4bc86f)
+
 
 Coming soon, integration with [Nextstrain](https://nextstrain.org/), watch this space!
 
