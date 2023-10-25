@@ -13,7 +13,10 @@
 * Evan Moscoso (development),
 * Roxana Cintron (data analytics, testing, collaborations)
 * Anupama Shankar (testing, technical documentation, training and outreach) 
-* Reagan Kelly (development)
+* Reagan Kelly (bioinformatics and development)
+* David Cowan (development)
+* Daniel Novikov (bioinformatics R&D)
+* Omar Al Naimi (Bioinformatics activity lead)
 * **Bill Switzer** **(team lead)**
 
 We thank the developers of HIV-TRACE (including Joel Wertheim, Sergei Kosakovsky Pond, and Steven Weaver) for their pioneering work in HIV transmission research and software development. 
