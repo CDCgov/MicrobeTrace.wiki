@@ -29,13 +29,17 @@
 
 [Phylogenomic analysis of Neisseria gonorrhoeae transmission to assess sexual mixing and HIV transmission risk in England: a cross-sectional, observational, whole-genome sequencing study](https://pubmed.ncbi.nlm.nih.gov/31978353/)
 
-[Tuberculosis Outbreak Associated With Delayed Diagnosis and Long Infectious Periods in Rural Arkansas, 2010-2018](https://pubmed.ncbi.nlm.nih.gov/33729050/)
+[Tuberculosis Outbreak Associated With Delayed Diagnosis and Long Infectious Periods in Rural Arkansas, 2010-2018]
+(https://pubmed.ncbi.nlm.nih.gov/33729050/)
 
 [Evaluation of an ensemble-based distance statistic for clustering MLST datasets using epidemiologically defined clusters of cyclosporiasis](https://pubmed.ncbi.nlm.nih.gov/32741426/)
 
 [Investigation of US Cyclospora cayetanensis outbreaks in 2019 and evaluation of an improved Cyclospora genotyping system against 2019 cyclosporiasis outbreak clusters](https://pubmed.ncbi.nlm.nih.gov/34511150/)
 
 [Genotyping Cyclospora cayetanensis from multiple outbreak clusters with an emphasis on a cluster linked to bagged salad mix - United States, 2020](https://pubmed.ncbi.nlm.nih.gov/34606577/)
+
+## Incorporation of MicrobeTrace into TB workflows
+[https://www.youtube.com/watch?v=c1JL3Gkshig](https://www.youtube.com/watch?v=c1JL3Gkshig)
 
 ## SARS-CoV-2 and COVID-19
 [Multidisciplinary Community-Based Investigation of a COVID-19 Outbreak Among Marshallese and Hispanic/Latino Communities — Benton and Washington Counties, Arkansas, March–June 2020](https://www.cdc.gov/mmwr/volumes/69/wr/mm6948a2.htm)
