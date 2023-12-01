@@ -18,7 +18,6 @@
 
 [HIV-1 Outbreak Investigation Among Persons Who Inject Drugs in Massachusetts Enhanced by HIV Sequence Data ](https://pubmed.ncbi.nlm.nih.gov/32877558/)
 
-## Integration with other pipelines
 ### Viral hepatitis
 [GHOST: global hepatitis outbreak and surveillance technology](https://pubmed.ncbi.nlm.nih.gov/29244005/)
 
