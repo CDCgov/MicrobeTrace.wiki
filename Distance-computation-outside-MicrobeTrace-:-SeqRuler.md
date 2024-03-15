@@ -6,10 +6,14 @@ This tool helps compute distances quickly to give you an edge list which can be 
 
 The tool has multiple options to process ambiguities.
 * Select **Load Fasta** (sequences **MUST **be aligned), enter the threshold value of your choice. Edges with distances above the cut-off value will not be included in the final output
-* 	Specify the file name and location of your output edge list (output will be in the form of a .csv file)
-* 	Select **Run TN93** OR **Run SNP**
+* Specify the file name and location of your output edge list (output will be in the form of a .csv file)
+* Select **Run TN93** OR **Run SNP**
+* Select how you would like to process the ambiguities if using TN93
+* Select number of cores to use
 
-![](https://api.zenhub.com/attachedFiles/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBd3ZsQXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--6cea6627f5e80e671b3fb6c0938d159f0c52045d/image.png)
+![image](https://github.com/CDCgov/MicrobeTrace/assets/33426295/cc3bbe5e-c240-4114-83f6-f4b1cf9681d6)
+
+
 Once it is complete, you can open the edge list file. Below is an example.
 
 ![](https://user-images.githubusercontent.com/33426295/129960623-47c0b4ba-0981-4da9-9169-9586b8f2c2e4.JPG)
