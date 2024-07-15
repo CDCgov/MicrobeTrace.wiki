@@ -4,9 +4,9 @@
 
 NOTE: When you click on the link above and accept the EULA, MicrobeTrace will be automatically installed on your PC.
 
-MicrobeTrace is an intuitive, free web-browser based application that renders existing data from genomic data and/or high-risk contact networks. The network visualization can be customized according to supplemental data sources like demographic data, gespatial data and mathematical inferences like the most probable transmission pathways. MicrobeTrace is a highly responsive, visual sequence analytics tool which overlay genomic and epi data using simple point and click interfaces , reducing the gap between data production and analytics and help you to discover, understand, and display relationships between patients, pathogen sequences or places (nodes). MicrobeTrace can be deployed on laptops to locations without any Internet access, thereby reducing both the startup cost and analysis time and effort. Click on the promo video link below to get a quick glimpse of what the tool can do!
+MicrobeTrace is an intuitive, free web-browser based application that renders existing data from genomic data and/or high-risk contact networks. The network visualization can be customized according to supplemental data sources like demographic data, gespatial data and mathematical inferences like the most probable transmission pathways. MicrobeTrace is a highly responsive, visual sequence analytics tool which overlay genomic and epi data using simple point and click interfaces , reducing the gap between data production and analytics and help you to discover, understand, and display relationships between patients, pathogen sequences or places (nodes). MicrobeTrace can be deployed on laptops to locations without any Internet access, thereby reducing both the startup cost and analysis time and effort. Click on the video link below to get a 2 minute glimpse of what the tool can do!
 
-[MicrobeTrace promo video](https://youtu.be/0GUI5w-oTK0?si=Nqu-W74xUrj4VkSx)
+[MicrobeTrace- a quick tour](https://youtu.be/0GUI5w-oTK0?si=Nqu-W74xUrj4VkSx)
 
 ### **Ready to explore MicrobeTrace?**
 ### Follow this link, 
