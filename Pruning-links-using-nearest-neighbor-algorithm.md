@@ -1,0 +1,1 @@
+## The nearest neighbor algorithm models a minimum spanning tree in the context of a network.
