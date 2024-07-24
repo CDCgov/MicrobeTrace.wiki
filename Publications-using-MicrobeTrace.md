@@ -23,6 +23,9 @@
 
 [Next-generation sequencing studies on the E1-HVR1 region of hepatitis C virus (HCV) from non-high-risk HCV patients living in Punjab and Khyber Pakhtunkhwa, Pakistan](https://pubmed.ncbi.nlm.nih.gov/34448937/)
 
+## Viral Special pathogens
+[HantaNet: A New MicrobeTrace Application for Hantavirus Classification, Genomic Surveillance, Epidemiology and Outbreak Investigations](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10675615/)
+
 ## Bacterial and parasitic diseases
 [Exploring and comparing the structure of sexual networks affected by Neisseria gonorrhoeae](https://pubmed.ncbi.nlm.nih.gov/34310528/)
 
