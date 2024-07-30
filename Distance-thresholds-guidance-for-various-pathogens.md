@@ -1,5 +1,5 @@
 ## 
-The distance threshold (either SNPs or TN93)cut-off in MicrobeTrace is an important factor in determining the composition of the molecular network. This value should be based on _apriori _knowledge of the pathogen, its mutation rate, as well as the question being asked about the outbreak. The table below is a compilation of suggested starting thresholds for various pathogens based on SME knowledge. These are only guidelines and users should establish the correct threshold based on your specific use-case.
+The distance threshold (either SNPs or TN93)cut-off in MicrobeTrace is an important factor in determining the composition of the molecular network. This value should be based on apriori knowledge of the pathogen, its mutation rate, as well as the question being asked about the outbreak. The table below is a compilation of suggested starting thresholds for various pathogens based on SME knowledge. These are only guidelines and users should establish the correct threshold based on your specific use-case.
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
@@ -124,5 +124,15 @@ Group A streptococcus | SNP | 20
 </body>
 
 </html>
+
+### References
+* MPOX- Pers. Comm : SME deployed to CDC's Mpox response
+* SARS CoV-2 Pers. Comm: Assistance with various state PHLs during pandemic response
+* N. Gonorrhoea [Exploring and Comparing the Structure of Sexual Networks Affected by Neisseria gonorrhoeae Using Sexual Partner Services Investigation and Genomic Data - PubMed (nih.gov)](https://pubmed.ncbi.nlm.nih.gov/34310528/)
+* https://pubmed.ncbi.nlm.nih.gov/34310528/
+* N. meningitidis- Pers. Comm. with SME (VA DOH)
+* HAV Pers. Comm. FL DOH
+* HCV- Pers. Comm. CDC/NCHHSTP/DVH
+
 
 
