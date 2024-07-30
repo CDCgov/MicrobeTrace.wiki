@@ -133,6 +133,7 @@ Group A streptococcus | SNP | 20
 * N. meningitidis- Pers. Comm. with SME (VA DOH)
 * HAV Pers. Comm. FL DOH
 * HCV- Pers. Comm. CDC/NCHHSTP/DVH
+* TB - [https://journals.asm.org/doi/10.1128/spectrum.00418-24](https://journals.asm.org/doi/10.1128/spectrum.00418-24)
 
 
 
