@@ -118,6 +118,7 @@ HAV | SNP | 0
 Acinetobacter (CRAB) | SNP | 2
 N. meningitidis | SNP | 35
 Group A streptococcus | SNP | 20
+TB | SNP | 5 or 15 |
 
 
 
