@@ -1,22 +1,21 @@
 ![image](https://user-images.githubusercontent.com/33426295/150403131-0468f0be-2539-4f2d-88ee-0fb7d4fd411c.png)
 
-(https://microbetrace.cdc.gov/MicrobeTrace/)
+
+## MicrobeTrace is an intuitive, powerful, free web-browser based application that uses a combination of genomic and/or epidemiological data to display customizable networks and other visuals. 
+The visualization can be customized using supplemental data sources like demographic data, geospatial data and mathematical inferences like the most probable transmission pathways. MicrobeTrace is a highly responsive, visual sequence analytics tool which overlay genomic and epi data using simple point and click interfaces , reducing the gap between data production and analytics and help you to discover, understand, and display relationships between patients, pathogen sequences or places (nodes). MicrobeTrace can be deployed on laptops to locations without any Internet access, thereby reducing both the startup cost and analysis time and effort. Click on the video link below to get a 2 minute glimpse of what the tool can do!
+
+[MicrobeTrace- a quick tour](https://youtu.be/0GUI5w-oTK0?si=Nqu-W74xUrj4VkSx)
 
 Original publication describing the tool
 [MicrobeTrace: Retooling molecular epidemiology for rapid public health response](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1009300)
 
-NOTE: When you click on the link above and accept the EULA, MicrobeTrace will be automatically installed on your PC.
-MicrobeTrace is an intuitive, free web-browser based application that renders existing data from genomic data and/or high-risk contact networks. 
-
-The network visualization can be customized according to supplemental data sources like demographic data, gespatial data and mathematical inferences like the most probable transmission pathways. MicrobeTrace is a highly responsive, visual sequence analytics tool which overlay genomic and epi data using simple point and click interfaces , reducing the gap between data production and analytics and help you to discover, understand, and display relationships between patients, pathogen sequences or places (nodes). MicrobeTrace can be deployed on laptops to locations without any Internet access, thereby reducing both the startup cost and analysis time and effort. Click on the video link below to get a 2 minute glimpse of what the tool can do!
-
-[MicrobeTrace- a quick tour](https://youtu.be/0GUI5w-oTK0?si=Nqu-W74xUrj4VkSx)
 
 ### **Ready to explore MicrobeTrace?**
 ### Follow this link, 
 ### [https://microbetrace.cdc.gov/MicrobeTrace/](https://microbetrace.cdc.gov/MicrobeTrace/)
+NOTE: When you click on the link above and accept the EULA, MicrobeTrace will be automatically installed on your PC.
 
-or read through the rest of the page for training resources before you try the tool.
+Read through the rest of the page for training resources before you try the tool.
 
 ### If you'd rather just reach us to ask questions or would like a live demonstration of the tool, email us at : microbetrace@cdc.gov
 
@@ -34,7 +33,7 @@ If you prefer watching a demo, click below for the training webinar
 [https://www.youtube.com/watch?v=5E-_Kb7yvHU](https://www.youtube.com/watch?v=5E-_Kb7yvHU))
 
 ## Before Use
-
+* Watch the [quick user guide](https://www.youtube.com/watch?v=cbSSMAhLfCA)
 * Watch [MicrobeTrace - Overview ](https://www.youtube.com/watch?v=O52eeyUbpIo)
 * Watch [MicrobeTrace - Design and development](https://www.youtube.com/watch?v=YD5wdl51vzI)
 * [System Requirements](https://github.com/CDCgov/MicrobeTrace/wiki/System-Requirements)
