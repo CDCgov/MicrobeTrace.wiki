@@ -18,6 +18,11 @@
 
 [HIV-1 Outbreak Investigation Among Persons Who Inject Drugs in Massachusetts Enhanced by HIV Sequence Data ](https://pubmed.ncbi.nlm.nih.gov/32877558/)
 
+[Characterising HIV-1 transmission in Victoria, Australia: a molecular epidemiological study](https://pubmed.ncbi.nlm.nih.gov/38953059/)
+
+[Phylogenetic Network Analyses Reveal the Influence of Transmission Clustering on the Spread of HIV Drug Resistance in Quebec from 2002 to 2022](https://www.mdpi.com/1999-4915/16/8/1230)
+
+
 ### Viral hepatitis
 [GHOST: global hepatitis outbreak and surveillance technology](https://pubmed.ncbi.nlm.nih.gov/29244005/)
 
