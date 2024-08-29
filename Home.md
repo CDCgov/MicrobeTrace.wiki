@@ -27,7 +27,7 @@ Download and read the user manuals below- now available in multiple languages!!
 
 **FRENCH** (https://github.com/CDCgov/MicrobeTrace/raw/master/docs/MicrobeTrace_manual_May_2021_FRENCH(FRANCE).docx)
 
-**Mandarin Chinese** (https://github.com/CDCgov/MicrobeTrace/raw/master/docs/21_325559-A_MicrobeTrace_final_Chinese.pdf)
+**MANDARIN** (https://github.com/CDCgov/MicrobeTrace/raw/master/docs/21_325559-A_MicrobeTrace_final_Chinese.pdf)
 
 
 If you prefer watching a demo, click below for the training webinar
