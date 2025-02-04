@@ -6,10 +6,10 @@ Bubbles is a force-directed diagram of all the nodes in a MicrobeTrace session, 
 
 The image below displays node settings which can be mapped to a variable of your choice from the drop down menu.
 
-![Settings to map nodes in Bubble View to variables of your choice.](https://i.ibb.co/kMD5gtQ/Bubble-view-choose-Variables.jpg)
+![image](https://github.com/user-attachments/assets/8d9e71e3-6c64-4a42-9478-e060c4fe187a)
 
-Below is an example where nodes are colored by zip code.They are clustered by risk factor (X-axis) and county (Y-axis)
+Below is an example where nodes are colored by profession. They are clustered by zip code (X-axis) and lineage (Y-axis)
 
-![Nodes in Bubble View colored by zip code, X-axis risk factor and Y-axis is county](https://i.ibb.co/XLrnsdj/Bubble-view-colred-riskfactor-zipcode.jpg)
+![image](https://github.com/user-attachments/assets/273b8714-2f81-4987-97a5-6c0b71cea211)
 
 Bubbles is based on [this visualization](https://aaboyles.github.io/Bubbles/). 
