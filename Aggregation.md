@@ -4,27 +4,28 @@ The Aggregation view is similar to the table view (in that it shows a sortable t
 
 ## Example
 
-To give a more concrete example, consider a node dataset which includes a "Gender" variable. If we open the aggregation view and select the "Node Gender" from the dropdown, we'll see a table which resembles the following:
+To give a more concrete example, consider a node dataset which includes a "Co-infection with flu" variable. If we open the aggregation view and select the "Co-infection with flu" from the dropdown, we'll see a table which resembles the following:
 
-| Node Gender | Number | Percentage |
+| Co-infection with flu | Number | Percentage |
 | ----------- | ------ | ---------- |
-| Female      |    485 |      48.5% |
-| Male        |    490 |      49.0% |
-| Other       |     25 |       2.5% |
+| Yes|    485 |      48.5% |
+| No|    490 |      49.0% |
+| Untested       |     25 |       2.5% |
 
 *Please note that these numbers are purely for example purposes*
 
-So, of the 1000 nodes in the dataset, 485 represent females, 490 represent males, and 25 represent people who didn't identify as either.
+So, of the 1000 nodes in the dataset, 485 have co-infection with flu, 490 do not, and 25 represent those who were not tested.
 
 ## Multiple Aggregations
 
 The Aggregate view enables you to view multiple such aggregations simultaneously. To do so, simple click "Add Variable" and select the variable you wish to see in the second table. 
 
-![Settings for aggregation view](https://i.ibb.co/9Zfgtb7/Aggregate-settings.jpg)
+![image](https://github.com/user-attachments/assets/aefadb67-9627-4940-a719-ec71a04aeeed)
 
 The tables can be sorted by dragging the up-and-down-arrow beside the variable drop down.
 
-![Aggregate view with three variables](https://i.ibb.co/Smz1Df2/Aggregate-3-variables.jpg)
+![image](https://github.com/user-attachments/assets/24eadffa-1b54-4d72-85b8-8ac002ffeb14)
+
 
 ## Exporting
 
