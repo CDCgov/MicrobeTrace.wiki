@@ -6,6 +6,8 @@ The visualization can be customized using supplemental data sources like demogra
 
 [MicrobeTrace- a quick tour](https://youtu.be/0GUI5w-oTK0?si=Nqu-W74xUrj4VkSx)
 
+[Read the flyer for a quick glimpse ](https://github.com/CDCgov/MicrobeTrace/blob/master/docs/MicrobeTraceFlyer2024_Final.pdf)
+
 Original publication describing the tool
 [MicrobeTrace: Retooling molecular epidemiology for rapid public health response](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1009300)
 
