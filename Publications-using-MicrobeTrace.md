@@ -36,6 +36,8 @@
 
 [Phylogenomic analysis of Neisseria gonorrhoeae transmission to assess sexual mixing and HIV transmission risk in England: a cross-sectional, observational, whole-genome sequencing study](https://pubmed.ncbi.nlm.nih.gov/31978353/)
 
+[Phylogenomic analysis of Neisseria gonorrhoeae transmission to assess sexual mixing and HIV transmission risk in England: a cross-sectional, observational, whole-genome sequencing study](https://pubmed.ncbi.nlm.nih.gov/31978353/)
+
 [Tuberculosis Outbreak Associated With Delayed Diagnosis and Long Infectious Periods in Rural Arkansas, 2010-2018]
 (https://pubmed.ncbi.nlm.nih.gov/33729050/)
 
@@ -66,6 +68,9 @@
 [COMMUNITY ASSESSMENT OF COVID-19 ELKHART COUNTY, IN](https://health.elkhartcounty.com/documents/752/COVID-19_Elkhart_IN_Final_Report_STLT_ADS_Cleared_JIC_Lead_Cleared_CLEAN_OCT_09_2020.pdf)
 
 [Predicting 4th wave of the COVID-19 Outbreak in Vietnam](https://soha.vn/nhom-nghien-cuu-thuoc-dh-sydney-2-kich-ban-cho-lan-song-dich-thu-4-tai-viet-nam-du-doan-thoi-diem-dich-ket-thuc-20210522164404376.htm)
+
+[Phylogenetic and Demographic Characterization of Directed HIV-1 Transmission](https://pubmed.ncbi.nlm.nih.gov/32197553/)
+
 
 
 
