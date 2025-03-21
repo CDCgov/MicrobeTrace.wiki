@@ -24,6 +24,8 @@
 
 
 ### Viral hepatitis
+[Genomic epidemiology of resurgent hepatitis A in Florida, 2018–2022](https://pubmed.ncbi.nlm.nih.gov/40066809/)
+
 [GHOST: global hepatitis outbreak and surveillance technology](https://pubmed.ncbi.nlm.nih.gov/29244005/)
 
 [Next-generation sequencing studies on the E1-HVR1 region of hepatitis C virus (HCV) from non-high-risk HCV patients living in Punjab and Khyber Pakhtunkhwa, Pakistan](https://pubmed.ncbi.nlm.nih.gov/34448937/)
