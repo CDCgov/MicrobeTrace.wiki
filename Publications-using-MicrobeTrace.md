@@ -1,5 +1,7 @@
 ## HIV-1
 
+[Notes from the Field: HIV Diagnoses Among Persons Who Inject Drugs — Northeastern Massachusetts, 2015–2018](https://www.cdc.gov/mmwr/volumes/68/wr/mm6810a6.htm?s_cid=mm6810a6_w)
+
 [Phylogenetic and Demographic Characterization of Directed HIV-1 Transmission Using Deep Sequences from High-Risk and General Population Cohorts/Groups in Uganda](https://www.mdpi.com/1999-4915/12/3/331)
 
 [Molecular Epidemiology of the HIV-1 Subtype B Sub-Epidemic in Bulgaria](https://pubmed.ncbi.nlm.nih.gov/32295123/)
