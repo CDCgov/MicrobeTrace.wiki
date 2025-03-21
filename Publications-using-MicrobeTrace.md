@@ -29,8 +29,7 @@
 
 ### Viral hepatitis
 
-[A22 Phylogenetic clustering of hepatitis C virus infection among people who inject drugs in Baltimore](https://academic.oup.com/ve/article/5/Supplement_1/vez002.021/5552860?login=true)
-
+[Looking back into the Hepatitis C Virus epidemic dynamics from Unnao, India through phylogenetic approach](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0317705)
 [Genomic epidemiology of resurgent hepatitis A in Florida, 2018–2022](https://pubmed.ncbi.nlm.nih.gov/40066809/)
 
 [GHOST: global hepatitis outbreak and surveillance technology](https://pubmed.ncbi.nlm.nih.gov/29244005/)
@@ -58,7 +57,9 @@
 ## Incorporation of MicrobeTrace into TB workflows
 [https://www.youtube.com/watch?v=c1JL3Gkshig](https://www.youtube.com/watch?v=c1JL3Gkshig)
 
-## SARS-CoV-2 and COVID-19
+## SARS-CoV-2, Influenza virus and other respiratory viruses
+
+[Dimensionality reduction distills complex evolutionary relationships in seasonal influenza and SARS-CoV-2](https://academic.oup.com/ve/article/10/1/veae087/7900085?login=true)
 [Multidisciplinary Community-Based Investigation of a COVID-19 Outbreak Among Marshallese and Hispanic/Latino Communities — Benton and Washington Counties, Arkansas, March–June 2020](https://www.cdc.gov/mmwr/volumes/69/wr/mm6948a2.htm)
 
 [Participation in Fraternity and Sorority Activities and the Spread of COVID-19 Among Residential University Communities - Arkansas, August 21-September 5, 2020.](https://pubmed.ncbi.nlm.nih.gov/33411698/) 
@@ -81,7 +82,14 @@
 
 ## Other viruses
 
-[Twenty years of West Nile virus spread and evolution in the Americas visualized by Nextstrain](https://journals.plos.org/plospathogens/article?id=10.1371/journal.ppat.1008042)
+
+## Miscellaneous topics
+
+[Investigating and forecasting infectious disease dynamics using epidemiological and molecular surveillance data](https://www.sciencedirect.com/science/article/abs/pii/S1571064524001350?via%3Dihub)
+
+[Novel insights on unraveling dynamics of transmission clusters in outbreaks using phylogeny-based methods](https://www.sciencedirect.com/science/article/pii/S1567134824001126?via%3Dihub)
+
+[Breast Cancer-the-State-of-the Art in the World and Islamic Development Banks Members Countries (IsDB-MCs)](https://link.springer.com/chapter/10.1007/978-981-97-8518-6_5)
 
 
 
