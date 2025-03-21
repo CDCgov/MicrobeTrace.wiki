@@ -26,6 +26,9 @@
 
 
 ### Viral hepatitis
+
+[A22 Phylogenetic clustering of hepatitis C virus infection among people who inject drugs in Baltimore](https://academic.oup.com/ve/article/5/Supplement_1/vez002.021/5552860?login=true)
+
 [Genomic epidemiology of resurgent hepatitis A in Florida, 2018–2022](https://pubmed.ncbi.nlm.nih.gov/40066809/)
 
 [GHOST: global hepatitis outbreak and surveillance technology](https://pubmed.ncbi.nlm.nih.gov/29244005/)
