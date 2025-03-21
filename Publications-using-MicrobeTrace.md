@@ -1,5 +1,7 @@
 ## HIV-1
 
+[Phylogenetic and Demographic Characterization of Directed HIV-1 Transmission Using Deep Sequences from High-Risk and General Population Cohorts/Groups in Uganda](https://www.mdpi.com/1999-4915/12/3/331)
+
 [Molecular Epidemiology of the HIV-1 Subtype B Sub-Epidemic in Bulgaria](https://pubmed.ncbi.nlm.nih.gov/32295123/)
 
 [Molecular Epidemiological Analysis of the Origin and Transmission Dynamics of the HIV-1 CRF01_AE Sub-Epidemic in Bulgaria](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7829743/)
@@ -38,7 +40,6 @@
 
 [Phylogenomic analysis of Neisseria gonorrhoeae transmission to assess sexual mixing and HIV transmission risk in England: a cross-sectional, observational, whole-genome sequencing study](https://pubmed.ncbi.nlm.nih.gov/31978353/)
 
-[Phylogenomic analysis of Neisseria gonorrhoeae transmission to assess sexual mixing and HIV transmission risk in England: a cross-sectional, observational, whole-genome sequencing study](https://pubmed.ncbi.nlm.nih.gov/31978353/)
 
 [Tuberculosis Outbreak Associated With Delayed Diagnosis and Long Infectious Periods in Rural Arkansas, 2010-2018]
 (https://pubmed.ncbi.nlm.nih.gov/33729050/)
@@ -72,6 +73,10 @@
 [Predicting 4th wave of the COVID-19 Outbreak in Vietnam](https://soha.vn/nhom-nghien-cuu-thuoc-dh-sydney-2-kich-ban-cho-lan-song-dich-thu-4-tai-viet-nam-du-doan-thoi-diem-dich-ket-thuc-20210522164404376.htm)
 
 [Phylogenetic and Demographic Characterization of Directed HIV-1 Transmission](https://pubmed.ncbi.nlm.nih.gov/32197553/)
+
+## Other viruses
+
+[Twenty years of West Nile virus spread and evolution in the Americas visualized by Nextstrain](https://journals.plos.org/plospathogens/article?id=10.1371/journal.ppat.1008042)
 
 
 
