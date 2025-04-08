@@ -1,4 +1,19 @@
-Nextstrain trees can be downloaded in Newick format and used as input into MicrobeTrace.
+Nextstrain users can now directly view Nextstrain tree data in MicrobeTrace with the click of a button. 
+
+* Navigate to the pathogen of your choice on [nextstrain.org](nextstrain.org) and display the tree you want. 
+* Scroll to the bottom with the download options.
+* You will see View this dataset on other platforms; click MicrobeTrace.
+* The data instantly opens in MicrobeTrace as a 2D network.
+* CAVEAT: the tree has to have less than 500 taxa.
+
+![Image](https://github.com/user-attachments/assets/c200f64d-f322-4790-a7b2-5e2528aeb0c8)
+
+
+CDC users who have their own Nextstrain build on Scicomp will be able to use this feature with their data, since Scicomp has the latest version of Auspice which incorporates the View in MicrobeTrace button.
+
+
+
+Alternatively, Nextstrain trees can be downloaded in Newick format and used as input into MicrobeTrace.
 
 When you select for tree branch lengths to be displayed as **Divergence**, Nextstrain trees show the number of mutations on the x-axis under the tree.
 
