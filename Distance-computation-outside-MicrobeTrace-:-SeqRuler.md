@@ -1,7 +1,9 @@
+![image](https://github.com/CDCgov/MicrobeTrace/assets/33426295/04b3cf8f-04c5-4975-a442-8f8e2ed0e723)
+
 ## Website
 https://github.com/cdcgov/seqruler?tab=readme-ov-file
 
-This is a tool with a simple GUI to calculate TN93 or SNP distances between sequences in your dataset if you have a large dataset where sequences are either too many or too long (e.g. SARS-CoV-2). 
+This is a tool with a simple GUI to calculate TN93 or SNP distances between sequences in your dataset if you have a large dataset where sequences are either too numerous or too long (e.g. SARS-CoV-2). 
 This tool helps compute distances quickly to give you an edge list which can be used as input into MicrobeTrace to visualize genetic distance networks. 
 
 The tool has multiple options to process ambiguities.
