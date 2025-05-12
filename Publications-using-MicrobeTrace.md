@@ -59,6 +59,9 @@
 
 ## SARS-CoV-2, Influenza virus and other respiratory viruses
 
+[Investigation of SARS-CoV-2 Infection among Companion Animals in Households with Confirmed Human COVID-19 Cases. Pathogens 2024](https://doi.org/10.3390/pathogens13060466)
+
+
 [Dimensionality reduction distills complex evolutionary relationships in seasonal influenza and SARS-CoV-2](https://academic.oup.com/ve/article/10/1/veae087/7900085?login=true)
 [Multidisciplinary Community-Based Investigation of a COVID-19 Outbreak Among Marshallese and Hispanic/Latino Communities — Benton and Washington Counties, Arkansas, March–June 2020](https://www.cdc.gov/mmwr/volumes/69/wr/mm6948a2.htm)
 
