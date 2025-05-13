@@ -1,5 +1,14 @@
 ## 
-The distance threshold (either SNPs or TN93)cut-off in MicrobeTrace is an important factor in determining the composition of the molecular network. This value should be based on apriori knowledge of the pathogen, its mutation rate, as well as the question being asked about the outbreak. The table below is a compilation of suggested starting thresholds for various pathogens based on SME knowledge. These are only guidelines and users should establish the correct threshold based on your specific use-case.
+The distance threshold (either SNPs or TN93) cut-off in MicrobeTrace is an important factor in determining the composition of the molecular network. This value should be based on apriori knowledge of the pathogen, its mutation rate, as well as the question being asked about the outbreak. When you first load your files into MicrobeTrace use the settings (gear) button to select the distance metric (SNPs or TN93) and to enter the initial cut-off value for your pathogen (Link Threshold field).
+
+![Image](https://github.com/user-attachments/assets/0831a057-cf15-4991-82e1-57c09a13898f)
+
+Once the network is rendered, you can adjust the distance threshold values, making them less or more stringent to look at the effect on your network. The more stringent the threshold, fewer the links. This is done using Global Settings menu; accessed by selecting Settings on the main menu bar in the upper left window. This menu option has three tabs: the Filtering tab, used to modify cut-off values and other features of the network, the Styling tab used to color nodes, links and background, and the Timeline tab, which gives you a time player to track cluster growth over time.
+
+Select Filtering tab, increase or decrease your threshold value using the arrows, and use the mini histogram as a guide. (hovering over bars in the histogram tells you the distance threshold at that point)
+
+![Image](https://github.com/user-attachments/assets/82503f3a-2948-4f1d-912f-3c34bb48c195)
+
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
@@ -100,11 +109,8 @@ td
 	border-bottom:1.0pt solid windowtext;
 	border-left:none;}
 -->
-</style>
-</head>
 
-<body link="#0563C1" vlink="#954F72">
-
+The table below is a compilation of suggested starting thresholds for various pathogens based on SME knowledge. These are only guidelines and users should establish the correct threshold based on your specific use-case.
 
 Pathogen | Distance metric | Cut-off
 -- | -- | --
