@@ -8,15 +8,14 @@ For example, let's discuss HIV. 95% of HIV cases in the US are HIV-1 subtype, fo
 
 ## MicrobeTrace is not intended to be an aligner
 
-In spite of the fact that MicrobeTrace is capable of performing rudimentary alignments on sequences, this has never been its principal application. Accordingly, the best results from MicrobeTrace are likeliest to follow from using it with sequences which have been aligned by a capable bioinformaticist in [another program](https://en.wikipedia.org/wiki/List_of_sequence_alignment_software). However, we have attempted to make the aligner straightforward to use and test.
+In spite of the fact that MicrobeTrace is capable of performing rudimentary alignments on sequences, this has never been its principal application. Accordingly, the best results are likeliest to follow from using it with sequences which have been aligned by a capable bioinformatician in [another program](https://en.wikipedia.org/wiki/List_of_sequence_alignment_software). 
+However, we have developed a visually appealing and highly customizable alignment view for the user to view their sequences and easily check and navigate the alignment using the logo and mini map features as well as a number of view options via the settings menu.
 
 The first thing to be aware of is the the included aligner uses HXB2 as its reference by default. If you are using MicrobeTrace to analyze sequences from other pathogens or organisms, **YOU MUST PROVIDE YOUR OWN REFERENCE SEQUENCE**. We cannot emphasize this strongly enough. Aligning non-HIV sequences to HXB2 will produce nonsense, and MicrobeTrace cannot tell the difference between HIV and non-HIV sequences to warn you.
 See image below to see reference selection options and preview
 
-![ Settings before loading a FASTA file](https://i.ibb.co/PFKDngY/Seq-file-Smith-Watermanpreview.jpg)
+![image](https://github.com/user-attachments/assets/f3050f29-072e-4ef2-ae73-6b7dd0c1dedf)
 
-
-Second, the MicrobeTrace aligner has been tuned to the peculiarities of HIV. These may be acceptable for your use case, but you should try modifying the settings to see.
 
 ## Interpreting sequence diagrams
 
