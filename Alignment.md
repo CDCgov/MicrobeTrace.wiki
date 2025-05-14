@@ -1,10 +1,7 @@
 ![image](https://user-images.githubusercontent.com/33426295/150403131-0468f0be-2539-4f2d-88ee-0fb7d4fd411c.png)
 
-_Alignment_ refers to the process of matching each base (or gap) of a sequence (i.e. one collected from laboratory samples) to a base (or gap) of another known sequence (called a _reference_).
-
 ## How Alignment Works
-
-For example, let's discuss HIV. 95% of HIV cases in the US are HIV-1 subtype, for which there is a canonical reference sequence. This sequence is called **HXB2**.
+_Alignment_ refers to the process of matching each base (or gap) of a sequence (i.e. one collected from laboratory samples) to a base (or gap) of another known sequence (called a _reference_).For example, 95% of HIV cases in the US are HIV-1 subtype B, for which there is a canonical reference sequence. This sequence is called **HXB2**.
 
 ## MicrobeTrace is not intended to be an aligner
 
