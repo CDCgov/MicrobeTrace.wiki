@@ -11,7 +11,10 @@ The default view of the data loaded by MicrobeTrace is the Network view. Immedia
 
 ## Network Configuration
 You can modify multiple visual characteristics of the displayed network. First we will describe the Global Settings menu, and then describe settings specific to nodes, links and networks.
-The Global Settings menu is accessed by selecting Settings on the main menu bar in the upper left window. This menu option has two tabs: the Filtering tab, used to modify cut-off values and other features of the network, and the Styling tab used to color nodes, links and background.
+The Global Settings menu is accessed by selecting Settings on the main menu bar in the upper left window. This menu option has three tabs: 
+1. Filtering tab: Used to modify cut-off values, view a minimum spanning network by using the nearest neighbor algorithm, set minimum cluster size and other features of the network.
+2.Styling tab: Used to color nodes, links and background, to save style attributes as a "style file" that can be applied to other datasets with the same variables
+3. Timeline: Use any date field in your data (example- diagnosis date) to track the growth of the network over time using a time player. This gives valuable temporal visuals of the outbreak data.
  
 ## Filtering
 This tab lets you set thresholds, prune links, show or hide singletons (nodes that are not connected to any others), and show or hide the network statistics that are automatically generated during the analysis and shown in the box in the lower right of the window.
@@ -32,13 +35,13 @@ You can select Shapes and Sizes to map shapes to the nodes and change sizes of t
 ### Colors
 Selecting the Colors button takes you to the styling tab of the Global Settings menu where you can use drop down menus to map the color of nodes or links to demographic data. You can also change background color. 
 
-Below is an image of a 2 D network with settings buttons circled. 
+Below is an image of the settings options: 
 
-![2D network with settings buttons circled](https://i.ibb.co/xMbmLf2/2-D-network-4icons.jpg)
+![image](https://github.com/user-attachments/assets/f787e5d8-fedc-4190-aa51-2850132ee73b)
 
-Below is a 2D network with node label set to ID, and nodes colored by risk factor. See key on top right corner.
+Below is a 2D network with nodes colored by whether or not they are co-infected with flu.Nodes are shaped by node type, and sized by degree. See key on top right corner.
 
-![](https://i.ibb.co/njm2KJc/2-D-colors-colorednodes-IDlabels.jpg)
+![image](https://github.com/user-attachments/assets/6e8fbeb2-48b0-4aa2-b8c6-b02856f2e383)
 
 
 
