@@ -18,11 +18,15 @@ See image below to see reference selection options and preview
 
 A sequence diagram is a simple visualization designed to show you, at a glance, if your alignment is satisfactory. In general, it is a table of colored cells in which each row represents a sequence, and each column represents a nucleotide location in the sequence. So, for example:
 
-![](https://i.imgur.com/UukV173.png)
+![image](https://github.com/user-attachments/assets/3129feb8-286a-46a5-9b0d-a0f219c31ccb)
 
 (Note: this was taken directly from MicrobeTrace using the Aligner "Preview" button.)
 
-Here we can see that columns of reasonably consistent colors represent nucleotides that are well-aligned relative to each other.
+Here we can see that columns of reasonably consistent colors represent nucleotides that are well-aligned relative to each other. This view is customizable using the settings button. 
+
+
+![image](https://github.com/user-attachments/assets/4064b33c-a580-4fb8-81c3-a4e9e74f6d06)
+
 
 ## Turning the knobs
 
