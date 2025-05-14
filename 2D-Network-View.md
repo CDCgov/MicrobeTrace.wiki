@@ -15,6 +15,9 @@ The Global Settings menu is accessed by selecting Settings on the main menu bar 
 1. Filtering tab: Used to modify cut-off values, view a minimum spanning network by using the nearest neighbor algorithm, set minimum cluster size and other features of the network.
 2.Styling tab: Used to color nodes, links and background, to save style attributes as a "style file" that can be applied to other datasets with the same variables
 3. Timeline: Use any date field in your data (example- diagnosis date) to track the growth of the network over time using a time player. This gives valuable temporal visuals of the outbreak data.
+
+![image](https://github.com/user-attachments/assets/a88cd7c9-e3ca-4470-a1a0-633e282c3013)
+
  
 ## Filtering
 This tab lets you set thresholds, prune links, show or hide singletons (nodes that are not connected to any others), and show or hide the network statistics that are automatically generated during the analysis and shown in the box in the lower right of the window.
@@ -25,13 +28,13 @@ Genetic links or edges are typically generated using a defined nucleotide distan
 You can also choose other variables to filter links; the number of single nucleotide polymorphisms (SNPs), for example, if that information was included in your data.
 
 ## Node and Link Settings
-Select the Toggle Network Settings icon mentioned earlier to display a context menu. You can choose from three tabs: “Nodes”, “Links”, or “Network” to adjust the settings of the various network components.  Using your mouse, hover over each property name to see what it represents.
+Select the Toggle Network Settings icon mentioned earlier to display a context menu. You can choose from three tabs: “Nodes”, “Links”, "Network" and "Grouping" to adjust the settings of the various network components.  Using your mouse, hover over each property name to see what it represents.
 
 ## Node Properties 
 ### Labels and tooltips 
 You can change labels and tooltips of the node by selecting from drop down menus for each parameter. You can use the slider bar to change label size.
 ### Shape and size 
-You can select Shapes and Sizes to map shapes to the nodes and change sizes of the nodes to demographic characteristics picked from the drop down menu. In Fig. 25, shapes have been mapped to risk factor, and a key for the shapes used for each risk factor in the data is displayed in the top right corner of the window.
+You can select Shapes and Sizes to map shapes to the nodes and change sizes of the nodes to demographic characteristics picked from the drop down menu. 
 ### Colors
 Selecting the Colors button takes you to the styling tab of the Global Settings menu where you can use drop down menus to map the color of nodes or links to demographic data. You can also change background color. 
 
@@ -42,6 +45,23 @@ Below is an image of the settings options:
 Below is a 2D network with nodes colored by whether or not they are co-infected with flu.Nodes are shaped by node type, and sized by degree. See key on top right corner.
 
 ![image](https://github.com/user-attachments/assets/6e8fbeb2-48b0-4aa2-b8c6-b02856f2e383)
+
+## Link properties
+You can color links by a variable, adjust transparency, or set link width by a numerical variable such as distance
+
+![image](https://github.com/user-attachments/assets/87ac40ea-440e-480d-ab41-3c60c20103cb)
+
+## Network properties
+You can highlight nearest neighbors or display gridlines
+
+![image](https://github.com/user-attachments/assets/b59d4bd9-af37-47c8-ae7f-04fd61238bb7)
+
+## Grouping
+You can group nodes by any variable in your dataset e.g. subtype, lineage etc. You can label and color the groups.
+
+![image](https://github.com/user-attachments/assets/1dc6e2dd-c46f-4e23-8030-28fc7ff0340c)
+
+
 
 
 
