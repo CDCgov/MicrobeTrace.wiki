@@ -1,8 +1,6 @@
 ![image](https://user-images.githubusercontent.com/33426295/150403131-0468f0be-2539-4f2d-88ee-0fb7d4fd411c.png)
 
-The Bubble View allows the user to visualize demographic distributions within the network while not displaying the actual links or connections. This is true for populations suffering from stigmatized illnesses: advocates want to avoid visual representations of possible/probable transmissions.) For these situations, we built Bubbles.
-
-Bubble View lays out the nodes in a MicrobeTrace session, with none of the links. Unlike the network, you can't move individual nodes around with the mouse. However, you can move them around the screen to cluster with similar nodes according to variables in your dataset.
+The Bubble View allows the user to visualize demographic distributions within the network without displaying the actual links or connections. This is useful for populations suffering from stigmatized illnesses: advocates want to avoid visual representations of possible/probable transmissions). Bubble View is useful for these and other situations where displaying links is not desirable.
 
 The image below displays settings where X-axis and Y-axis can be mapped to variables of your choice from the drop down menu. Here the nodes are grouped by subtype on y-axis and transmission risk on the X-axis
 
