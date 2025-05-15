@@ -20,32 +20,22 @@ A sequence diagram is a simple visualization designed to show you, at a glance, 
 
 ![image](https://github.com/user-attachments/assets/3129feb8-286a-46a5-9b0d-a0f219c31ccb)
 
-(Note: this was taken directly from MicrobeTrace using the Aligner "Preview" button.)
 
-Here we can see that columns of reasonably consistent colors represent nucleotides that are well-aligned relative to each other. This view is customizable using the settings button. 
 
+Here we can see that columns of reasonably consistent colors represent nucleotides that are well-aligned relative to each other. This view is customizable using the settings button. The mini map allows you to click on a section of the alignment, and it automatically scrolls to that portion. The logo above the alignment allows you to see the composition of nucleotides at any given position across all sequences. Hover over a position to see percentage split up. You can toggle between** Logo view **and **Bar Plot** using settings button. The Ruler interval can also be changed.
 
 ![image](https://github.com/user-attachments/assets/4064b33c-a580-4fb8-81c3-a4e9e74f6d06)
 
 
-## Turning the knobs
+## Example of poorly aligned sequences
 
-One reason we're so cautious about alignments is that it is the only place in the MicrobeTrace workflow where a mis-calibrated option can lead to erroneous conclusions in every other vestige of the application. For example, here is a set of sequences which has been aligned using exceedingly poor configurations:
 
 ![A horrible alignment](https://i.imgur.com/0CHxIA2.png)
 
-While you can see that the sequences sort-of line up, the computer cannot. What it sees is that at any given point, the sequences don't match, and it penalizes them accordingly. This alignment is so harmful to the analytic product, it is likely that the analysis would be more accurate with no alignment at all.
+This will display a spurious network.
 
-![A bad alignment](https://i.imgur.com/F3Mv6AW.png)
+## Customize the view using the settings button
+This allows you to change sizes of displayed nucleotides/amino acids, colors, width, and whether or not you would like to display all bases or represent conserved positions as dots. Explore each section shown below.
 
-Here we have a much better alignment. This is a typical default configuration for this algorithm (though not MicrobeTrace's default). However, we can still see some bases being dropped in unsequenced regions and, more alarmingly, some sequences near the bottom showing slight shifts, which are very bad. However, the net effects may be within the bounds of analytic accuracy. Your mileage may vary.
+![image](https://github.com/user-attachments/assets/57d68846-e1e7-4f24-930c-eb45a578c3d2)
 
-![A good alignment](https://i.imgur.com/UukV173.png)
-
-Finally, this is a good alignment. We can discern clear columns, and it does not look like any row in the diagram is systematically shifted one direction or the other, relative to its neighbors. This is the alignment using MicrobeTrace's default settings.
-
-Please note that while the default settings created the best alignment, this is the from the use case for which MicrobeTrace's aligner was specifically designed. Again, your mileage may vary. I strongly encourage you to change the default settings and test them using the "Preview" feature.
-
-Below is an image of how a FASTA file looks in the sequence view. This view can be used to double check the integrity of your alignment.
-
-![Sequence view- shows alignment as well as options for settings changes](https://i.ibb.co/5nQVRTr/Sequences-settings-view.jpg)
