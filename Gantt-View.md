@@ -3,11 +3,14 @@
 
 This view is used with data that includes time spans or time increments in the form of start date and end date columns, such as infectious periods, lengths of time in a hospital or other institution, or for resource management. The Gantt chart plots the time span on the X-axis against node (individual) IDs on the Y-axis. The chart enables you to look at one or more time spans for an individual and look for overlaps if desired. 
 
-The Gantt chart is initially blank but selecting the Toggle Gantt Settings button ![settings button](https://user-images.githubusercontent.com/33426295/91479316-3d8ebd00-e86f-11ea-8222-94d5edf0c825.png)opens a menu to add dates that are included in the node list (Fig. 83). Select Add Date and select a start and end date from the drop
-down menu. If the data has multiple columns for start and end date, you can select Add Date again to add more dates. You can also set colors for each time span.
+The Gantt chart is initially blank 
+![image](https://github.com/user-attachments/assets/bc109ab2-ce29-429b-b442-22c80fc853bc)
 
-![date selection using settings menu](https://user-images.githubusercontent.com/33426295/91479441-6d3dc500-e86f-11ea-8020-9c8b9454ec0d.png)
+Select the Toggle Gantt Settings button ![settings button](https://user-images.githubusercontent.com/33426295/91479316-3d8ebd00-e86f-11ea-8222-94d5edf0c825.png) which opens a menu to add dates that are included in the node list. Select Add Date and select a start and end date from the drop
+down menu. If the data has multiple date columns, you can select Add Date again to add more dates. You can also set colors for each time span. In the example below, We display one date range (**Symptom Start **to **Symptom End**),and also a single date filed - **Collection date** (which has no end date)
+
+![image](https://github.com/user-attachments/assets/f7980cfc-4d2c-4b60-9038-1f200dc1238f)
 
 Changes will be immediately reflected in the displayed Gantt chart (example below)
 
-![Gantt chart with two date series ](https://user-images.githubusercontent.com/33426295/91480603-39fc3580-e871-11ea-813d-ee3b91aeb3cd.png)
+![image](https://github.com/user-attachments/assets/90c98240-4a01-475c-a51a-9b7a9921ccf9)
