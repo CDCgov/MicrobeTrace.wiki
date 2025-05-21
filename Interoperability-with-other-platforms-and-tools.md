@@ -18,7 +18,10 @@ MicrobeTrace is available as a button in the following platforms
 
 ![USHER_MT](https://github.com/CDCgov/MicrobeTrace/assets/33426295/9967a189-88a0-4733-804d-f0516e4bc86f)
 
+* [Nextstrain](https://nextstrain.org/)
 
-Coming soon, integration with [Nextstrain](https://nextstrain.org/), watch this space!
+![NextstrainMT_Integration](https://github.com/user-attachments/assets/5198f0f5-1157-47cd-bb29-6720f252dee2)
+
+
 
 Users of these platforms can view their data in MicrobeTrace with the click of a button.
