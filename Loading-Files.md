@@ -11,4 +11,8 @@ If you have sequence information (either a FASTA file or a Node CSV with a `sequ
 
 In order to load a JSON file, you will need to select **File- Open** from the main menu and navigate to the folder where your JSON file is stored
 
-Once you've loaded any data (in any format), the "Launch" button will appear. Click it to begin computing your [network](https://github.com/CDCgov/MicrobeTrace/wiki/Network-View).
+Once you've loaded any data (in any format), the "Launch" button will appear. Click it to compute your network
+
+The image below shows three files loaded- a distance edgelist to build a genetic network (distance metric set to SNPs), another link list with contact tracing links, to build an overlaid epi network, and finally  a nodelist with demographic data
+
+![image](https://github.com/user-attachments/assets/c61eed12-dd3c-4ae9-8535-fad5e63825d8)
