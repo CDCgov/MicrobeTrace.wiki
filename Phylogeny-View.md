@@ -32,7 +32,16 @@ The figure below shows a different layout- a circular dendrogram.
 
 ![image](https://github.com/user-attachments/assets/36a79a27-a322-42b0-9b1a-a81324d5e1ac)
 
-You can customize leaf settings
+You can customize leaf settings like label display, size, and other attributes using the leaf tab as shown below.
+
+![Phylogenetic_Tree_Leaves-Labels](https://github.com/user-attachments/assets/705cd461-311c-4888-8044-a0f0f5b9e6be)
+
+Similarly, you can customize branch settings as well.
+
+![image](https://github.com/user-attachments/assets/6471c49f-e6fb-43bb-bb98-d3d14a56caac) ![image](https://github.com/user-attachments/assets/5e8c1bf0-fd6d-42e7-889f-cd5fb776d984)
+
+
+
 
 
 
