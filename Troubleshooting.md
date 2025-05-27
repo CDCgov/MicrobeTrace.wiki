@@ -18,4 +18,4 @@ Once you reach out to us, we may occasionally set up a call so we can understand
 
 ### Emailing Data
 
-DO NOT E-MAIL PERSONALLY IDENTIFIABLE INFORMATION TO US. Doing so will result in your email being deleted and all relevant information security offices notified. It's a huge nuisance for us and liability for you--save us all the trouble and don't do it.
+Please do not email PERSONALLY IDENTIFIABLE INFORMATION TO US. Doing so will result in your email being deleted and all relevant information security offices notified. 
