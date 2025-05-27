@@ -1,4 +1,4 @@
-[![MicrobeTrace](https://raw.githubusercontent.com/CDCgov/MicrobeTrace/master/img/android-chrome-192x192.png "MicrobeTrace")](https://microbetrace.cdc.gov/MicrobeTrace/)
+
 
 MicrobeTrace is equipped with a flexible search platform. To use it, load some data ([click here if you want to try it with demo data](https://devmicrobetrace.herokuapp.com/#demo)). Then hit Ctrl-f or click the search bar in the top-right of the window. Type a character, and you'll see some nodes in the network light up. When search matches with a node, it sets that node as selected, which you can see in the 2D network and Table views (among others).
 
