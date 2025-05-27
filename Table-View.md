@@ -11,27 +11,24 @@ When viewing a table, you can search for a patient, sort the columns displayed, 
 
 1. You can change the way data is displayed in a table.
 2. Click at the top left of the table. The system displays the Table Options pop up window.
-3. To change the size of the text displayed in a table, slide the Text Size slider to the left to make the text size smaller or to the right to make the size larger.
-4. To add or remove columns to display for nodes on the table, click the Node section. The system expands the Node section.
-5. To add or remove columns to display for links on the table, click the Link section. The system expands the Link section.
-6. After selecting the desired table options, click Close or click the X at the top right corner of the window to close it. The system closes the window and displays the table according to the selected options.
 
-## Table Viewing Options
+![image](https://github.com/user-attachments/assets/bee96fb4-ea66-4462-a6c3-e8ffb9034cbc)
 
-You can choose to view your table in Nodes view Or Links View.
+3. Change the size of the text displayed in a table, using the options provided.
+You can choose table options for either nodes, links or clusters using the **Dataset **option
 
-## Sorting Table Data
+![TableView_Dataset](https://github.com/user-attachments/assets/d4ce0a15-78af-45e2-9fee-cfefd687fffb)
 
-When in table view, the default sort for the entries is by ID. However you can change the sort by clicking on another column heading. The column used for a sort displays Table_12 when sorted in descending order. To reverse the sort, click the column heading again.
+4. To add or remove columns to display , select fields from the dropdown by checking or unchecking the boxes:
+
+![image](https://github.com/user-attachments/assets/4df738cc-0836-4cb6-bb99-bac1cdec3b09)
+
+## Sorting and filtering Table Data
+Data can be sorted by any column using the arrows next to column headings. You can filter by any variable by typing the filter term in the box below the column heading. In the figure below, data is sorted by **Degree**, and filtered by the **Co-infection with Flu** column
+
+![image](https://github.com/user-attachments/assets/fd1665fb-730e-49f2-85b7-c7a4960bb28a)
+
 
 ## Performing a Search
-
-When in table view, you can perform a search using data in entries as search criteria. 
-
-You do not have to know the entire id to search for it. You can perform a partial search by entering any string in the entry. The system displays all entries that contain the entered criteria. 
-
-1. Enter search criteria in the Search box. As you type, the system displays the entries that match your search criteria.
-2. To change the size of the text displayed in a table, slide the Text Size slider to the left to make the text size smaller or to the right to make the size larger.
-3. To add or remove columns to display for nodes on the table, click the Node section. The system expands the Node section.
-4. To add or remove columns to display for links on the table, click the Link section. The system expands the Link section.
-5. After selecting the desired table options, click Close or click the X at the top right corner of the window to close. The system closes the window.
+The Table View has a search field at the top right corner of the view.
+Please refer to the [Search ](https://github.com/CDCgov/MicrobeTrace/wiki/Searching) section for detailed instructions.
