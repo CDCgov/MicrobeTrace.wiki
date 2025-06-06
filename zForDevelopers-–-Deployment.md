@@ -1,62 +1,74 @@
 [![MicrobeTrace](https://raw.githubusercontent.com/CDCgov/MicrobeTrace/master/img/android-chrome-192x192.png "MicrobeTrace")](https://microbetrace.cdc.gov/MicrobeTrace/)
 
-**Please note that this page is for developers and system administrators, and likely does not contain any information relevant to users of MicrobeTrace.**
+# Deployment Guide
 
-MicrobeTrace is designed to be an easy-to-deploy, client-side application. To set it up, simply clone the repository (or download the files) into a served directory, and you're done!
+**Note: This information is intended for developers and system administrators.**
 
-That said, MicrobeTrace also includes its own server. This server provides you with the added advantage of being able to serve MicrobeTrace's assets using gzip or brotli compression, substantially reducing the amount of bandwidth required to load MicrobeTrace. To set MicrobeTrace to leverage this, do the following:
+MicrobeTrace is now built with Angular. The application compiles to static files that can be served by any web server.
 
-```{bash}
-# 1. Clone MicrobeTrace
+## Quick Start
 
-git clone https://github.com/CDCgov/MicrobeTrace.git && cd MicrobeTrace
+1. **Clone the repository**
 
-# 2. Download Dependencies
+   ```bash
+   git clone https://github.com/CDCgov/MicrobeTrace.git
+   cd MicrobeTrace
+   ```
 
-npm install
+2. **Install dependencies**
 
-# 3. Create compressed versions of relevant files.
+   ```bash
+   npm install
+   ```
 
-npm run compress
+3. **Build the application**
 
-# 4. Start the server
+   ```bash
+   npm run build -- --configuration production
+   ```
 
+   The compiled files will appear in `dist/MicrobeTrace/`.
+
+4. **Serve the static files**
+
+   Host the contents of `dist/MicrobeTrace` with your preferred web server (Nginx, Apache, S3, etc.). If you only need a quick local server you can use:
+
+   ```bash
+   npx http-server dist/MicrobeTrace
+   ```
+
+   Then browse to `http://localhost:8080/` (or the port shown in the output).
+
+## GitHub Pages Deployment
+
+MicrobeTrace can be published directly to GitHub Pages using the provided `deploy` script:
+
+```bash
+npm run deploy
+```
+
+This command builds the app and pushes the contents of `dist/MicrobeTrace` to the `gh-pages` branch of the repository.
+
+## Building a WAR package
+
+If you need to deploy to a Java application server such as Tomcat, you can create a WAR file using the scripts in the `scripts/` directory:
+
+```bash
+# Linux/macOS
+./scripts/build-war.sh
+
+# Windows
+scripts\build-war.cmd
+```
+
+The resulting WAR file will be saved in the `dist/` directory.
+
+## Local Development
+
+For development and testing you can run the Angular dev server:
+
+```bash
 npm start
 ```
 
-You should now be able to access your MicrobeTrace instance by visiting http://localhost:5000/ You can subsequently configure a [reverse proxy](https://docs.nginx.com/nginx/admin-guide/web-server/reverse-proxy/) to integrate the MicrobeTrace server into your existing server stack.
-
-Note for Windows users: dist folder files [common.js, index.js, main.css] uses symbolic links or symlinks as a shortcut to the actual file. You will have to manually move the contents of the src/[common.js, index.js, main.css] 
-to dist/[common.js, index.js, main.css] to get MicrobeTrace to work properly.
-
-## Deploying to Heroku
-
-The [development instance of MicrobeTrace](https://devmicrobetrace.herokuapp.com/) is currently served from [Heroku](https://heroku.com/), following the `dev` branch of the repository. If you'd like to mirror this architecture for your own instance of MicrobeTrace, simply:
-
-1. [Fork this Repository](https://github.com/CDCgov/MicrobeTrace).
-2. [Create a new Heroku App](https://dashboard.heroku.com/new-app).
-3. Point the Heroku app to your fork of the MicrobeTrace Repo.
-4. Set Heroku to update automatically whenever `whateveryourbranchis` is updated.
-
-And you're done. Good job!
-
-## Deploying to S3
-
-Deploying to S3 is a pain in the neck if you don't have the AWSCLI installed, so do us all a favor and [get that set up first](https://docs.aws.amazon.com/cli/latest/userguide/installing.html). Also, create a bucket from which to [serve the files](https://docs.aws.amazon.com/AmazonS3/latest/dev/WebsiteHosting.html). Then, from the MicrobeTrace directory,
-
-```{bash}
-aws s3 cp s3://<your-bucket>/ * -R
-```
-
-As soon as the upload is complete, your MicrobeTrace instance should be available at `http://<your-bucket>.s3-website-<AWS-region>.amazonaws.com`
-
-Note that this won't update like a heroku deployment will ([there is not enough room on this wikipage](https://en.wikiquote.org/wiki/Pierre_de_Fermat) to explain how to set up that architecture).
-
-## Deploying with Docker
-
-MicrobeTrace includes a Dockerfile. To deploy into a docker environment, you should be able to simply clone the repo (see above) and run the following commands:
-
-```sh
-docker build -t microbetrace .
-docker run -p 5000:5000 -d microbetrace
-```
+The application will be available at `http://localhost:4200/` and will reload as you make changes.
