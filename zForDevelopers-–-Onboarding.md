@@ -54,7 +54,7 @@ The compiled files are written to the `dist/` directory. You can deploy these st
 
 ## How we git
 
-The `master` branch reflects what is deployed in production. Day‑to‑day work happens in `dev` or feature branches. Use whatever branching strategy you prefer, but keep `master` stable.
+The `angularUpdate` branch reflects what is deployed in production.
 
 ## Useful Documentation
 
