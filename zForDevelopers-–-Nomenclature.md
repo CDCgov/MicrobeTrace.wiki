@@ -2,18 +2,25 @@
 
 **Please note that this page is for developers and likely does not contain any information relevant to users of MicrobeTrace.**
 
-In general, MicrobeTrace tries to adhere to the following style guide:
+MicrobeTrace is now built with [[Angular](https://angular.io/)](https://angular.io/) and [[TypeScript](https://www.typescriptlang.org/)](https://www.typescriptlang.org/). The following conventions describe how names are structured across templates, styles, and code.
 
-* everything should have context-revealing names.
+In general, everything should have context‑revealing names.
 
-### In HTML
+## HTML & Angular Templates
 
-MicrobeTrace uses [Bootstrap](https://getbootstrap.com/docs/4.1/getting-started/introduction/) for most layouts and elements, so the majority of classes and names come from that. However, we also want to use names that are broadly consistent with Bootstrap's style so:
+MicrobeTrace uses [[Bootstrap 4.6](https://getbootstrap.com/)](https://getbootstrap.com/) along with Angular templates. Naming for HTML elements aims to remain consistent with Bootstrap conventions.
 
-* `id`s and `class`es should be all-lower-case, hyphen-delimited (i.e. [kebab case](https://lodash.com/docs#kebabCase))
+* `id` and `class` attributes use all‑lower‑case, hyphen‑delimited names (kebab‑case).
+* Angular component selectors should also be kebab‑case.
+* Avoid underscores or spaces within CSS classes and IDs.
 
-### In Javascript
+## TypeScript
 
-* `function`s and `var`iables (either globally- or locally- scoped) will be [camelCase](https://lodash.com/docs#camelCase)
-* `Object` keys should also be camelCase, unless the keys map directly to some HTML or CSS element (see, for example, `session.style.widgets`)
-* `event`s (that are unique to MicrobeTrace) should be kebab-case
+* Functions, variables and object property names use [[camelCase](https://lodash.com/docs#camelCase)](https://lodash.com/docs#camelCase).
+* Classes (including Angular components and services) use [[PascalCase](https://en.wikipedia.org/wiki/Pascal_case)](https://en.wikipedia.org/wiki/Pascal_case).
+* Constants intended for global use may be written in `UPPER_SNAKE_CASE`.
+
+## Events
+
+* Custom DOM events emitted by MicrobeTrace use kebab‑case (e.g., `node-selected`).
+* Angular `EventEmitter` outputs follow camelCase to match Angular style.
