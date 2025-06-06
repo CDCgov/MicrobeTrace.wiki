@@ -1,7 +1,5 @@
 [![MicrobeTrace](https://raw.githubusercontent.com/CDCgov/MicrobeTrace/master/img/android-chrome-192x192.png "MicrobeTrace")](https://microbetrace.cdc.gov/MicrobeTrace/)
 
-Here is the fully cleaned and properly formatted Markdown file for the **Security Considerations** section:
-
 # Security Considerations
 
 MicrobeTrace follows a [[secure architecture](https://github.com/CDCgov/MicrobeTrace/wiki/Security)](https://github.com/CDCgov/MicrobeTrace/wiki/Security). Past security issues have been disclosed under the following CVEs and were patched prior to publication:
