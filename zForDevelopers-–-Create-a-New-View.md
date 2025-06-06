@@ -21,7 +21,7 @@ Typical components that can be used as a template are:
 1. Define a constant named `componentTypeName` at the bottom of your new `.component.ts` file:
    ```ts
    export const componentTypeName = 'My New View';
-````
+```
 
 2. Import the component in `src/app/app.module.ts` and add it to the `declarations` array.
 3. Open `src/app/golden-layout-host.component.ts` and register the component in the constructor using `GoldenLayoutComponentService`:
