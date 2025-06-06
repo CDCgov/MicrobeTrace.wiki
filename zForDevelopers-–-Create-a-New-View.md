@@ -1,8 +1,5 @@
 [![MicrobeTrace](https://raw.githubusercontent.com/CDCgov/MicrobeTrace/master/img/android-chrome-192x192.png "MicrobeTrace")](https://microbetrace.cdc.gov/MicrobeTrace/)
 
-Here is your cleaned-up Markdown document, preserving all formatting and removing any diff markers:
-
-````md
 # Create a New View
 
 This guide explains how to add a custom visualization to the Angular version of **MicrobeTrace**.  
@@ -54,7 +51,4 @@ Views commonly listen for changes by subscribing to observables in `CommonStoreS
 
 Run the Angular development server (`npm start`) and ensure the new component loads correctly. Once complete, commit your changes and open a pull request.
 
-```
 
-Let me know if you'd like this exported to a `.md` file.
-```
