@@ -1,7 +1,7 @@
 ![image](https://user-images.githubusercontent.com/33426295/150436851-c33d5a74-1de6-43e1-aab6-3558f14a8be2.png)
 
 
-If you started with a FASTA file, MicrobeTrace offers a heatmap visualization.
+If you started with a FASTA file or a distance matrix, MicrobeTrace offers a heatmap visualization.
 
 To see it, click on "View" the Menu bar (at the top of the screen), and then "Heatmap". This will open a new window. Note that rendering the heatmap may take a moment, during which the window will appear blank. Once the computation is completed, the heatmap will appear.
 
