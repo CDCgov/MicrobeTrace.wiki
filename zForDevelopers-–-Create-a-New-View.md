@@ -12,9 +12,10 @@ A *view* in MicrobeTrace is an Angular component displayed in the Golden Layout 
 3. Rename the class and selector inside the copied files.
 
 Typical components that can be used as a template are:
-- `TwoDComponent` for network‑style visuals
-- `HeatmapComponent` or `BubbleComponent` for Plotly‑based charts
-- `GanttComponent` for D3‑driven layouts
+- `TwoDComponent` and `BubbleComponent` for network‑style visuals using cytoscape with custom node positioning algorithms.
+- `GanttComponent`, `TimelineComponent` (EpiCurve View), and `AlignmentViewComponent` for custom SVG/Canvas based visuals
+- `TableComponent`, `AggregateComponent`, `CrosstabComponent`, and `WaterfallComponent` for table based components.
+- `HeatmapComponent` for Plotly‑based charts
 
 ## 2. Register the Component with the App
 
