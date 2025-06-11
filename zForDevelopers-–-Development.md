@@ -34,7 +34,7 @@ Next, issue the following command to your command prompt:
 
     npm start
 
-This will launch the server, but not your browser. Open your preferred browser and go to http://localhost:5000/ to see MicrobeTrace. Now, time for that text editor!
+This will launch the server, but not your browser. Open your preferred browser and go to http://localhost:4200/ to see MicrobeTrace. Now, time for that text editor!
 
 ## Design
 
