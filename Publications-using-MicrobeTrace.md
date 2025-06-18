@@ -84,7 +84,7 @@
 [Phylogenetic and Demographic Characterization of Directed HIV-1 Transmission](https://pubmed.ncbi.nlm.nih.gov/32197553/)
 
 ## Other viruses
-
+[Clade II Mpox Infections Among Cruise Ship Passengers and Crew Members — United States, 2024; MMWR June 2025](https://www.cdc.gov/mmwr/volumes/74/wr/mm7422a1.htm?s_cid=mm7422a1_e&ACSTrackingID=USCDC_921-DM147829&ACSTrackingLabel=This%20Week%20in%20MMWR%3A%20Vol.%2074%2C%20June%2018%2C%202025&deliveryName=USCDC_921-DM147829#F1_down)
 
 ## Miscellaneous topics
 
