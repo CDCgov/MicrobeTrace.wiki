@@ -26,6 +26,8 @@
 
 [Phylogenetic Network Analyses Reveal the Influence of Transmission Clustering on the Spread of HIV Drug Resistance in Quebec from 2002 to 2022](https://www.mdpi.com/1999-4915/16/8/1230)
 
+[Molecular Epidemiology of HIV-1 Subtype B Infection across Florida Reveals Few Large Superclusters with Metropolitan Origin](https://pubmed.ncbi.nlm.nih.gov/36222706/)
+
 
 ### Viral hepatitis
 
