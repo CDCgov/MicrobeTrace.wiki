@@ -28,6 +28,8 @@
 
 [Molecular Epidemiology of HIV-1 Subtype B Infection across Florida Reveals Few Large Superclusters with Metropolitan Origin](https://pubmed.ncbi.nlm.nih.gov/36222706/)
 
+[Phylodynamics analysis of HIV epidemic history in Belarus in 1987–2022](https://www.frontiersin.org/journals/epidemiology/articles/10.3389/fepid.2025.1601976/full)
+
 
 ### Viral hepatitis
 
