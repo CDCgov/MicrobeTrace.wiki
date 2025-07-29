@@ -30,6 +30,8 @@
 
 [Phylodynamics analysis of HIV epidemic history in Belarus in 1987–2022](https://www.frontiersin.org/journals/epidemiology/articles/10.3389/fepid.2025.1601976/full)
 
+[The Molecular Epidemiology of HIV-1 in Russia, 1987–2023: Subtypes, Transmission Networks and Phylogenetic Story](https://www.mdpi.com/2076-0817/14/8/738#:~:text=From%201987%20to%202023%2C%20the,subtypes%20(23.9%25%20each).)
+
 
 ### Viral hepatitis
 
