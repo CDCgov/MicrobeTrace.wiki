@@ -46,6 +46,8 @@
 [HantaNet: A New MicrobeTrace Application for Hantavirus Classification, Genomic Surveillance, Epidemiology and Outbreak Investigations](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10675615/)
 
 ## Bacterial and parasitic diseases
+
+[Using Pandemic-Era Longitudinal Surveillance Data to Improve Investigations of Carbapenem-Resistant Acinetobacter baumannii Clusters](https://pmc.ncbi.nlm.nih.gov/articles/PMC12339482/)
 [Exploring and comparing the structure of sexual networks affected by Neisseria gonorrhoeae](https://pubmed.ncbi.nlm.nih.gov/34310528/)
 
 [Phylogenomic analysis of Neisseria gonorrhoeae transmission to assess sexual mixing and HIV transmission risk in England: a cross-sectional, observational, whole-genome sequencing study](https://pubmed.ncbi.nlm.nih.gov/31978353/)
