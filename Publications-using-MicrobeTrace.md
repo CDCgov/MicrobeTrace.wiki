@@ -35,6 +35,8 @@
 
 ### Viral hepatitis
 
+[Hepatitis C Outbreak Identification and Response in a High-Security Unit Within a California County Jail](https://www.liebertpub.com/doi/10.1177/10783458251380106)
+
 [Looking back into the Hepatitis C Virus epidemic dynamics from Unnao, India through phylogenetic approach](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0317705)
 [Genomic epidemiology of resurgent hepatitis A in Florida, 2018–2022](https://pubmed.ncbi.nlm.nih.gov/40066809/)
 
