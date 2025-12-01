@@ -1,6 +1,6 @@
 ## Interoperability is key in the new era of genomic epidemiology
 
-We are in the process of integrating MicrobeTrace with other tools/platforms.
+MicrobeTrace has been integrated with other tools/platforms.
 
 MicrobeTrace is available as a button in the following platforms
 
@@ -21,6 +21,10 @@ MicrobeTrace is available as a button in the following platforms
 * [Nextstrain](https://nextstrain.org/)
 
 ![NextstrainMT_Integration](https://github.com/user-attachments/assets/5198f0f5-1157-47cd-bb29-6720f252dee2)
+
+* [Terra Bio](https://terra.bio/terra-details/)
+
+While analyzing data in using Terra, you can use the KSNP3 workflow to generate Newick trees from your bacterial genomes which can then be visualized in MicrobeTrace [Watch this training video](https://www.youtube.com/watch?v=iRpNDun46R8)
 
 
 
