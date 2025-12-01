@@ -1,8 +1,7 @@
 ## Interoperability is key in the new era of genomic epidemiology
 
-MicrobeTrace has been integrated with other tools/platforms.
+MicrobeTrace has been integrated with other tools/platforms for maximum synergy. Users of these platforms can view their data in MicrobeTrace with the click of a button.
 
-MicrobeTrace is available as a button in the following platforms
 
 * GHOST (CDC only) For Hepatitis data processing and analysis)
 
@@ -24,8 +23,7 @@ MicrobeTrace is available as a button in the following platforms
 
 * [Terra Bio](https://terra.bio/terra-details/)
 
-While analyzing data in using Terra, you can use the KSNP3 workflow to generate Newick trees from your bacterial genomes which can then be visualized in MicrobeTrace [Watch this training video](https://www.youtube.com/watch?v=iRpNDun46R8)
+While analyzing data using Terra, you can use the KSNP3 workflow to generate Newick trees from your bacterial genomes which can then be visualized in MicrobeTrace [Watch this training video](https://www.youtube.com/watch?v=iRpNDun46R8)
 
 
 
-Users of these platforms can view their data in MicrobeTrace with the click of a button.
