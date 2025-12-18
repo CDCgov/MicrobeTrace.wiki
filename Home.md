@@ -69,16 +69,12 @@ Simulated Data:
 | View | Docs | Demo |
 | ---- | ---- | ---- |
 | 2D Network | [Read 🗎](https://github.com/CDCgov/MicrobeTrace/wiki/Network-View) | [Watch ▶️](https://www.youtube.com/watch?v=T5IHSveMBPY) |
-| 3D Network | [Read 🗎](https://github.com/CDCgov/MicrobeTrace/wiki/3D-Network) | [Watch ▶️](https://www.youtube.com/watch?v=BP8Ai0QXnGk) |
-| Histogram| [Read 🗎](https://github.com/CDCgov/MicrobeTrace/wiki/Histogram) | [Watch ▶️](https://www.youtube.com/watch?v=cs9pmL3LK_A) |
 | Table | [Read 🗎](https://github.com/CDCgov/MicrobeTrace/wiki/Table) | [Watch ▶️](https://www.youtube.com/watch?v=ohoIePqNfrA) |
 | Aggregation | [Read 🗎](https://github.com/CDCgov/MicrobeTrace/wiki/Aggregation) | [Watch ▶️](https://www.youtube.com/watch?v=MW9oT-8mV0I) |
 | Bubbles | [Read 🗎](https://github.com/CDCgov/MicrobeTrace/wiki/Bubbles) | [Watch ▶️](https://www.youtube.com/watch?v=rUx-DwGE9wU) |
 | Flow Diagram | [Read 🗎](https://github.com/CDCgov/MicrobeTrace/wiki/Flow-Diagram) | [Watch ▶️](https://www.youtube.com/watch?v=QZ79M8XEXag) |
-| Scatterplot | [Read 🗎](https://github.com/CDCgov/MicrobeTrace/wiki/Scatterplot) | | 
 | Waterfall | [Read 🗎](https://github.com/CDCgov/MicrobeTrace/wiki/Waterfall) | [Watch ▶️](https://www.youtube.com/watch?v=f_dp0hbC1dM) |
 | Map | [Read 🗎](https://github.com/CDCgov/MicrobeTrace/wiki/Map) | [Watch ▶️](https://m.youtube.com/watch?v=HqLkGqqt6cc) |
-| Globe | [Read 🗎](https://github.com/CDCgov/MicrobeTrace/wiki/Globe) |  |
 | Gantt | [Read 🗎](https://github.com/CDCgov/MicrobeTrace/wiki/Gantt) | [Watch ▶️](https://www.youtube.com/watch?v=ebs2k8EkQ-c) |
 | Timeline | [Read 🗎](https://github.com/CDCgov/MicrobeTrace/wiki/Timeline) | |
 | Heatmap | [Read 🗎](https://github.com/CDCgov/MicrobeTrace/wiki/Heatmap) | [Watch ▶️](https://www.youtube.com/watch?v=lqV9pebwVt8) |
