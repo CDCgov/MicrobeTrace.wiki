@@ -40,7 +40,7 @@ If you prefer watching a demo, click below for the training webinar
 * Watch [MicrobeTrace - Overview ](https://www.youtube.com/watch?v=O52eeyUbpIo)
 * Watch [MicrobeTrace - Design and development](https://www.youtube.com/watch?v=YD5wdl51vzI)
 * [System Requirements](https://github.com/CDCgov/MicrobeTrace/wiki/System-Requirements)
-* [Download Sample Data](https://github.com/CDCgov/MicrobeTrace/raw/master/demo/MicrobetraceDemoData.zip)
+* [Download Sample Data](https://github.com/CDCgov/MicrobeTrace/raw/master/DemoFilesForGithub.zip)
 
 ## [Inputs](https://github.com/CDCgov/MicrobeTrace/wiki/Inputs)
 
