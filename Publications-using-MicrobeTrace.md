@@ -100,6 +100,8 @@
 
 ## Miscellaneous topics
 
+[Nextstrain automates real-time phylodynamic analysis of open data for endemic and emerging pathogens](https://www.biorxiv.org/content/10.64898/2026.03.23.713807v1)
+
 [Investigating and forecasting infectious disease dynamics using epidemiological and molecular surveillance data](https://www.sciencedirect.com/science/article/abs/pii/S1571064524001350?via%3Dihub)
 
 [Novel insights on unraveling dynamics of transmission clusters in outbreaks using phylogeny-based methods](https://www.sciencedirect.com/science/article/pii/S1567134824001126?via%3Dihub)
