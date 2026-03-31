@@ -32,8 +32,14 @@
 
 [The Molecular Epidemiology of HIV-1 in Russia, 1987–2023: Subtypes, Transmission Networks and Phylogenetic Story](https://www.mdpi.com/2076-0817/14/8/738#:~:text=From%201987%20to%202023%2C%20the,subtypes%20(23.9%25%20each).)
 
+[Phylogenetic and Demographic Characterization of Directed HIV-1 Transmission](https://pubmed.ncbi.nlm.nih.gov/32197553/)
+
 
 ### Viral hepatitis
+
+[Using Phylogenetic Analysis to Detect National and International Dimensions of Hepatitis C Virus 1b Transmission Clusters - China, 1989-2021](https://pubmed.ncbi.nlm.nih.gov/40226525/)
+
+[Genomic epidemiology of resurgent hepatitis A in Florida, 2018–2022](https://academic.oup.com/jid/article/232/4/943/8069204)
 
 [Hepatitis C Outbreak Identification and Response in a High-Security Unit Within a California County Jail](https://www.liebertpub.com/doi/10.1177/10783458251380106)
 
@@ -90,8 +96,6 @@
 [COMMUNITY ASSESSMENT OF COVID-19 ELKHART COUNTY, IN](https://health.elkhartcounty.com/documents/752/COVID-19_Elkhart_IN_Final_Report_STLT_ADS_Cleared_JIC_Lead_Cleared_CLEAN_OCT_09_2020.pdf)
 
 [Predicting 4th wave of the COVID-19 Outbreak in Vietnam](https://soha.vn/nhom-nghien-cuu-thuoc-dh-sydney-2-kich-ban-cho-lan-song-dich-thu-4-tai-viet-nam-du-doan-thoi-diem-dich-ket-thuc-20210522164404376.htm)
-
-[Phylogenetic and Demographic Characterization of Directed HIV-1 Transmission](https://pubmed.ncbi.nlm.nih.gov/32197553/)
 
 ## Other viruses
 [Identification of familial clustering of SFV and HTLV in Amerindians](https://pubmed.ncbi.nlm.nih.gov/40489561/)
