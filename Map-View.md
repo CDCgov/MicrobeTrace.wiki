@@ -6,7 +6,7 @@ Use the various settings as described below.
 The settings dialog box has four tabs: **Data, Components, Nodes, and Links.**
 
 ## **Data**
-In this example, we would like to visualize node data by zipcode. ***NOTE*: The map display is hierarchical**, so if your data set has all the data columns listed below, and you select multiple properties, the map displayed will default to the highest available level of geographic precision. Please ensure you select only the variable that works best for your data set, and leave the others as None. 
+In this example, we would like to visualize node data by zip code. ***NOTE*: The map display is hierarchical**, so if your data set has all the data columns listed below, and you select multiple properties, the map displayed will default to the highest available level of geographic precision. Please ensure you select only the variable that works best for your data set, and leave the others as None. 
 
 ![image](https://github.com/user-attachments/assets/24264dc6-b54a-4a94-9631-c7002d02caa8)
 
@@ -18,7 +18,9 @@ Selecting Components will enable making changes to the actual network that will 
 
 ## **Nodes tab** 
 Select Nodes to change the appearance of nodes on the map. Nodes can be colored by any variable in your node file. Selecting Color Options opens up the Global Settings menu, and you can customize the Style settings, background, etc. as in other views. If you have colored nodes by a specific variable in the 2D network, those colors (and the key table will transfer over to the Map View as well.
-You can turn node collapsing on or off. If node collapsing is on, then all nodes sharing the same zio code will be collpased. Clicking on a collapsed node will show you teh component nodes aranged in a spiral (see image) 
+You can turn node collapsing on or off. If node collapsing is on, then all nodes sharing the same zip code will be collapsed. Clicking on a collapsed node will show you the component nodes arranged in a spiral (see image) 
+
+<img width="1637" height="1270" alt="Image" src="https://github.com/user-attachments/assets/0f673c9f-c089-4e10-b786-71d25c8a1870" />
 
 The transparency and jitter speed of the nodes can be changed using the respective slider bars. ***PLEASE NOTE**: In many datasets, there can be many nodes that share the same geographic co-ordinates causing a very high node density in the map such that these nodes appear as a single large dot. In order to separate nodes with the same geographic coordinates, use the jitter slider bar to increase the jitter level to separate or jitter the nodes so they are visible.  Use Tooltip to change which variables are displayed when the mouse pointer is placed (“hovers”) over a node. For example, if you choose ID from the Tooltip drop-down menu, the node ID will be displayed when the mouse pointer is over that node.
 
