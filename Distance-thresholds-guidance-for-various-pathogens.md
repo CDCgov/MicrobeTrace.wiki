@@ -126,6 +126,18 @@ N. meningitidis | SNP | 35
 Group A streptococcus | SNP | 20
 TB | SNP | 5 or 15 |
 
+## **Guidance from Pulsenet for enteric pathogens**
+
+cgMLST or wgMLST are the primary cluster detection methods used in PulseNet. Allele differences within a cluster may be larger or smaller depending on the organism and the more clonal species/serotypes may have smaller allele differences whereas zoonotic or person-to-person outbreaks may have larger allele differences. Basic rules by organism are as follows:
+
+* Campylobacter, Escherichia, and Salmonella: identify local clusters of 3 or more human cases with no more than 10 cgMLST allele differences (exception: 5 allele differences for serotypes Typhi, Newport and Javiana, and 3 allele differences for serotype Enteritidis) in the last 60 days. 
+* Shigella: Identify local clusters of 5 or more human cases with no more than 10 cgMLST allele differences, with two being no more than 5 alleles different (cgMLST) in the last 60 days.
+* Listeria: Look for local clusters of sequences of three or more human cases within 25 wgMLST allele differences, with two being no more than 10 alleles different (wgMLST), within the last 120 days. 
+* Vibrio: Look for local clusters of sequences representing three or more human cases within 15 wgMLST allele differences in the last 60 days. 
+* Yersinia: Look for local clusters of sequences of two or more human cases within 5 cgMLST allele differences in the last 60 days.
+
+Source: Pulsenet SMEs (Pers. Comm.)
+
 
 
 </body>
