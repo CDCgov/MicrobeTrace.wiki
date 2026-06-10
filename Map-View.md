@@ -1,7 +1,13 @@
 ![image](https://user-images.githubusercontent.com/33426295/150436851-c33d5a74-1de6-43e1-aab6-3558f14a8be2.png)
 
 
-Nodes in the data can be displayed in a global, geographic map using Map View if geo-coordinates are included in the node file. The map allows you to zoom to the geolocation indicated in the node list. Although latitude and longitude give you the most precise location, zip codes and other geopolitical demarcations (counties, and states) are also rendered on the map if latitude longitude data is unavailable. MicrobeTrace uses Stamen.com for base map tiles, which in turn uses openstreetmaps.com for some other libraries.
+Nodes in the data can be displayed in a global, geographic map using Map View if geo-coordinates are included in the node file. The map allows you to zoom to the geolocation indicated in the node list. Although latitude and longitude give you the most precise location, zip codes and other geopolitical demarcations (counties, and states) are also rendered on the map if latitude longitude data is unavailable. MicrobeTrace uses CARTO Voyager as our base map provider; the map tiles are based on OpenStreetMap data and are served/managed by CARTO.
+
+## IMPORTANT ATTRIBUTION NOTE
+### If you use a screenshot of your data in Map View for a journal publication, please add the following attribution note "“Basemap © CARTO and © OpenStreetMap contributors; OpenStreetMap data licensed under ODbL. Overlaid MicrobeTrace data © [authors/year]."
+___
+
+## Map settings
 Use the various settings as described below.
 The settings dialog box has four tabs: **Data, Components, Nodes, and Links.**
 
