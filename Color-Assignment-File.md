@@ -1,0 +1,1 @@
+This page will describe how to use a color assignment file and the acceptable file formats.
