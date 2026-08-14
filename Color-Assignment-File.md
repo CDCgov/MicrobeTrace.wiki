@@ -1,5 +1,9 @@
 # Node Color Assignment Files
 
+> **⚠️ Feature in development**
+>
+> Color assignment files are currently under development and are not yet available on the [main MicrobeTrace site](https://microbetrace.cdc.gov/).
+
 Node color assignment files let you assign specific colors to values in a node-data field. For example, you can consistently display a lineage, profession, location, MLST type, or node ID with the same color across datasets and sessions.
 
 ## Apply a color assignment file
