@@ -40,6 +40,17 @@ Similarly, you can customize branch settings as well.
 
 ![image](https://github.com/user-attachments/assets/6471c49f-e6fb-43bb-bb98-d3d14a56caac) ![image](https://github.com/user-attachments/assets/5e8c1bf0-fd6d-42e7-889f-cd5fb776d984)
 
+## Subtrees
+You can view any clade as a subtree by first left clicking on the desired node to highlight it, and then right clicking to display the drop dow menu from which you would select "Display Subtree" (see below)
+
+<img width="2620" height="1895" alt="image" src="https://github.com/user-attachments/assets/4c469422-145f-41a7-a1e9-8de9d66c6c1c" />
+
+Once you click this option, the subtree will open up in the same window. In order to revert to the original tree, click the revert button (see highlighted in image below).
+
+<img width="2697" height="1932" alt="image" src="https://github.com/user-attachments/assets/2f98059d-6f8d-47e8-8292-99b630f17f7f" />
+
+
+
 
 
 
