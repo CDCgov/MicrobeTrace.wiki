@@ -46,6 +46,11 @@ Below is a 2D network with nodes colored by whether or not they are co-infected 
 
 ![image](https://github.com/user-attachments/assets/6e8fbeb2-48b0-4aa2-b8c6-b02856f2e383)
 
+## Docked tables versus floating
+For visual appeal and orderly arrangement, all key tables are docked in a side panel. This panel can be closed if needed using the X on the top left corner. Individual key tables can toggle between floating and docked using the icon highlighted in the image below. In this image the node color table is floating while the others are docked.
+
+![MicrobeTrace screenshot](https://github.com/user-attachments/assets/0f63b112-8ec3-477a-bb75-4df8087e41dc)
+
 ## Link properties
 You can color links by a variable, adjust transparency, or set link width by a numerical variable such as distance
 
