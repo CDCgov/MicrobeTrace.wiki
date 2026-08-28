@@ -34,7 +34,8 @@ Select the Toggle Network Settings icon mentioned earlier to display a context m
 ### Labels and tooltips 
 You can change labels and tooltips of the node by selecting from drop down menus for each parameter. You can use the slider bar to change label size.
 ### Shape and size 
-You can select Shapes and Sizes to map shapes to the nodes and change sizes of the nodes to demographic characteristics picked from the drop down menu. 
+You can select Shapes and Sizes to map shapes to the nodes and change sizes of the nodes to demographic characteristics picked from the drop down menu. You can pick from 46 custom node icons/shapes, like persons, various facilities, environmental icons, vectors, viruses etc. for intuitive visuals  which will transfer across 2D Network, Map, and Tree views.
+
 ### Colors
 Selecting the Colors button takes you to the styling tab of the Global Settings menu where you can use drop down menus to map the color of nodes or links to demographic data. You can also change background color. 
 
