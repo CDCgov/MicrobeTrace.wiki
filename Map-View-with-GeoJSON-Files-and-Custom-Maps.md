@@ -39,12 +39,13 @@ The example [`example_node_locations.geojson`](https://github.com/CDCgov/Microbe
 
 Use this workflow when you want to display and/or higlight GeoJSON elements such as state, county, campus, or building boundaries. Uploading GeoJSON here displays it as a map but does not add its properties or coordinates to nodes.
 
+(https://github.com/CDCgov/MicrobeTrace/blob/dev/examples/example_files/selected_states.geojson?short_path=eeab830)
 <a href="https://raw.githubusercontent.com/CDCgov/MicrobeTrace/refs/heads/dev/examples/example_files/selected_states.geojson" download>Download Example File</a>
 
 <a href="../../raw/dev/examples/example_files/selected_states.geojson" download>Download Example File 2</a>
 <a href="../raw/dev/examples/example_files/selected_states.geojson" download>Download Example File 3</a>
-<a href="../../raw/dev/examples/example_files/selected_states.geojson" download>Download Example File 4</a>
-<a href="../../raw/dev/examples/example_files/selected_states.geojson" download>Download Example File 5</a>
+<a href="../../raw/dev/examples/example_files/selected_states.geojson?download=true" download>Download Example File 4</a>
+<a href="../raw/dev/examples/example_files/selected_states.geojson?download=true" download>Download Example File 5</a>
 MicrobeTrace/dev/examples/example_files/selected_states.geojson
 
 #### Steps
