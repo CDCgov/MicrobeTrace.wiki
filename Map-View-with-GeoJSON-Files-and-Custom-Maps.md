@@ -42,6 +42,9 @@ Use this workflow when you want to display and/or higlight GeoJSON elements such
 <a href="https://raw.githubusercontent.com/CDCgov/MicrobeTrace/refs/heads/dev/examples/example_files/selected_states.geojson" download>Download Example File</a>
 
 <a href="../../raw/dev/examples/example_files/selected_states.geojson" download>Download Example File 2</a>
+<a href="../raw/dev/examples/example_files/selected_states.geojson" download>Download Example File 3</a>
+<a href="../../raw/dev/examples/example_files/selected_states.geojson" download>Download Example File 4</a>
+<a href="../../raw/dev/examples/example_files/selected_states.geojson" download>Download Example File 5</a>
 MicrobeTrace/dev/examples/example_files/selected_states.geojson
 
 #### Steps
