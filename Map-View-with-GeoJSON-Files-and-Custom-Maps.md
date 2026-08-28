@@ -29,7 +29,7 @@ Use this workflow when a GeoJSON file contains locations for nodes that are alre
 
 For each match, MicrobeTrace adds `GeoJSON Latitude`, `GeoJSON Longitude`, and `GeoJSON Feature ID` to the node. It also selects the new latitude and longitude fields for Map View.
 
-The example [`example_node_locations.geojson`](example_node_locations.geojson) works with the preloaded dataset.
+The example [`example_node_locations.geojson`](https://github.com/CDCgov/MicrobeTrace/blob/dev/examples/example_files/example_node_locations.geojson) works with the preloaded dataset.
 
 ![Nodes positioned using coordinates from a GeoJSON file](https://github.com/user-attachments/assets/2e825f73-d523-4d6b-ac52-db884806d904)
 
@@ -38,6 +38,8 @@ The example [`example_node_locations.geojson`](example_node_locations.geojson) w
 ### Use case 2: Display a GeoJSON custom map
 
 Use this workflow when you want to display and/or higlight GeoJSON elements such as state, county, campus, or building boundaries. Uploading GeoJSON here displays it as a map but does not add its properties or coordinates to nodes.
+
+<a href="https://raw.githubusercontent.com/CDCgov/MicrobeTrace/refs/heads/dev/examples/example_files/selected_states.geojson" download>Download Example File</a>
 
 #### Steps
 
