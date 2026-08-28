@@ -29,7 +29,7 @@ Use this workflow when a GeoJSON file contains locations for nodes that are alre
 
 For each match, MicrobeTrace adds `GeoJSON Latitude`, `GeoJSON Longitude`, and `GeoJSON Feature ID` to the node. It also selects the new latitude and longitude fields for Map View.
 
-The example [`example_node_locations.geojson`](https://github.com/CDCgov/MicrobeTrace/blob/dev/examples/example_files/example_node_locations.geojson) works with the preloaded dataset.
+The example [`example_node_locations.geojson`](https://github.com/CDCgov/MicrobeTrace/blob/dev/examples/example_files/example_node_locations.geojson)*(Right-click to save)* works with the preloaded dataset.
 
 ![Nodes positioned using coordinates from a GeoJSON file](https://github.com/user-attachments/assets/2e825f73-d523-4d6b-ac52-db884806d904)
 
@@ -39,14 +39,8 @@ The example [`example_node_locations.geojson`](https://github.com/CDCgov/Microbe
 
 Use this workflow when you want to display and/or higlight GeoJSON elements such as state, county, campus, or building boundaries. Uploading GeoJSON here displays it as a map but does not add its properties or coordinates to nodes.
 
-(https://github.com/CDCgov/MicrobeTrace/blob/dev/examples/example_files/selected_states.geojson?short_path=eeab830)
-<a href="https://raw.githubusercontent.com/CDCgov/MicrobeTrace/refs/heads/dev/examples/example_files/selected_states.geojson" download>Download Example File</a>
-
-<a href="../../raw/dev/examples/example_files/selected_states.geojson" download>Download Example File 2</a>
-<a href="../raw/dev/examples/example_files/selected_states.geojson" download>Download Example File 3</a>
-<a href="../../raw/dev/examples/example_files/selected_states.geojson?download=true" download>Download Example File 4</a>
-<a href="../raw/dev/examples/example_files/selected_states.geojson?download=true" download>Download Example File 5</a>
-MicrobeTrace/dev/examples/example_files/selected_states.geojson
+**[Download Example GeoJSON File](https://githubusercontent.com/com/CDCgov/MicrobeTrace/refs/heads/dev/examples/example_files/selected_states.geojson)** 
+*(Right-click to save)*
 
 #### Steps
 
@@ -75,12 +69,12 @@ Use this workflow to place nodes on a non-geographic image such as a floorplan, 
 
 If you want MicrobeTrace to place groups of nodes into labeled areas, first add a field containing the area name for each node, for example, `Room`. For your own dataset, this field can just be added to the node list.
 
-The example [`COVID-19_simulated_testFloorplan.csv`](COVID-19_simulated_testFloorplan.csv) adds room numbers to nodes in the preloaded dataset. Add it on the **Files** tab and select **Update** before opening Map View.
+The example [`COVID-19_simulated_testFloorplan.csv`](https://raw.githubusercontent.com/CDCgov/MicrobeTrace/refs/heads/dev/examples/example_files/COVID-19_simulated_testFloorplan.csv) adds room numbers to nodes in the preloaded dataset. Add it on the **Files** tab and select **Update** before opening Map View.
 
 #### Add the floorplan
 
 1. Open **Map View > Settings > Custom Map**.
-2. Under **Background**, select an image. For example, use [`example_floorPlan.png`](example_floorPlan.png).
+2. Under **Background**, select an image. For example, use [`example_floorPlan.png`](https://github.com/CDCgov/MicrobeTrace/blob/dev/examples/example_files/example_floorPlan.png).
 3. Set **Layer** to **Show**.
 4. Select **Center**.
 
