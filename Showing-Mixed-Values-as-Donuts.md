@@ -1,7 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><span>⚠️ Feature in development:</span></strong><span> This feature is in development and is not yet available on the </span><a href="https://microbetrace.cdc.gov/"><span>main MicrobeTrace site</span></a><span>.</span></p></blockquote><p><span>Mixed-value node coloring makes it possible to distinguish a node containing one categorical value from a node containing several values. A mixed genotype or other mixed categorical value is displayed as a hollow, segmented ring instead of a pie chart.</span></p><p><span>The colored segments are always divided evenly. They identify which values are present; they do not represent proportions within an individual node.</span></p><p><span>Although this page uses genotypes as examples, the feature can be used with any node field containing mixed categorical values.</span></p><h3><span>Visual guide</span></h3>
-
+<!--StartFragment--><html><head></head><body><h1><span>Showing Mixed Values as Hollow, Multi-Color Rings</span></h1><blockquote><p><strong><span>⚠️ Feature in development:</span></strong><span> This feature is in development and is not yet available on the </span><a href="https://microbetrace.cdc.gov/"><span>main MicrobeTrace site</span></a><span>.</span></p></blockquote><p><span>Mixed-value node coloring makes it possible to distinguish a node containing one categorical value from a node containing several values. A mixed genotype or other mixed categorical value is displayed as a hollow, segmented ring instead of a pie chart.</span></p><p><span>The colored segments are always divided evenly. They identify which values are present; they do not represent proportions within an individual node.</span></p><p><span>Although this page uses genotypes as examples, the feature can be used with any node field containing mixed categorical values.</span></p><h2><span>Visual guide</span></h2>
 Data represented | Appearance | Meaning
 -- | -- | --
 One node with one value | Solid node | One value is associated with one person, sample, or record.
@@ -9,15 +8,9 @@ One node with multiple values | Hollow, multi-color ring | Multiple values are a
 Collapsed group | Filled aggregate pie or bubble with a thicker outline | Multiple nodes have been combined. Pie slices represent the number of nodes in each category.
 Collapsed group containing mixed values | Aggregate pie or bubble with only the mixed portion hollow | The hollow portion represents the members with mixed values. Other portions remain solid.
 
-<p><span>The collapsed group contains three equal outer slices:</span></p><ul><li><p><span>One-third is solid in the color assigned to A.</span></p></li><li><p><span>One-third is solid in the color assigned to B.</span></p></li><li><p><span>One-third has a transparent inner portion and an outer ring divided evenly between C and D.</span></p></li></ul><p><span>Only the one-third associated with the mixed member is hollow. The other two-thirds remain solid.</span></p><p><span>The C and D segments indicate that both values occur in the mixed member. Their equal widths do not indicate that C and D occur in equal biological proportions.</span></p><p><span>If several members have the same mixed label, their combined slice grows according to the number of members. The component colors within that mixed slice remain evenly distributed.</span></p><p><span>Collapsed groups also include:</span></p><ul><li><p><span>A visibly thicker outer border identifying the node as an aggregate</span></p></li><li><p><span>Thin black lines between top-level pie slices</span></p></li><li><p><span>No black inner outline around the hollow portion</span></p></li></ul><p><span>Because the hollow part of a collapsed slice is transparent, it may appear white when the visualization or exported image has a white background.</span></p>
-
-<img alt="image" src="https://github.com/user-attachments/assets/8f51c031-2501-416b-a7fd-9ed8feac4968" />
-
-<h3><span>Reading the legend</span></h3><p><span>The legend deliberately uses rectangular swatches rather than miniature node shapes.</span></p><ul><li><p><span>Solid values use the standard single-color swatch.</span></p></li><li><p><span>Mixed combinations use one rectangular swatch divided into colored stripes.</span></p></li><li><p><span>The stripe order matches the order used in the nodes.</span></p></li><li><p><span>The legend does not use hollow rings or donuts.</span></p></li></ul><p><span>This keeps the legend consistent with the other color-table entries while still showing every component in a mixed value.</span></p><h3><span>Saving and exporting</span></h3><p><span>Saving the project as a </span><code><span>.microbetrace</span></code><span> session preserves the mixed-value setting, component colors, and component transparency values.</span></p><p><span>Normal visualization exports capture the displayed mixed-value styling. Remember that transparent portions of collapsed nodes may appear white in raster exports or other formats that use a white background.</span></p><h3><span>Interpretation guidance</span></h3><p><span>Use the visual shapes as follows:</span></p><ul><li><p><strong><span>Solid</span></strong><span> means one value in one individual node.</span></p></li><li><p><strong><span>Hollow and segmented</span></strong><span> means several values in one individual node.</span></p></li><li><p><strong><span>Filled and proportionally divided with a thick border</span></strong><span> means several nodes have been collapsed.</span></p></li><li><p><strong><span>Partly hollow aggregate</span></strong><span> means that only some members of a collapsed group contain mixed values.</span></p></li></ul><p><span>Do not interpret the equal segments of an individual mixed ring as measured proportions. They are categorical indicators only.</span></p><h3><span>Helpful notes</span></h3><ul><li><p><span>Each node is counted once, even when its value contains multiple components.</span></p></li><li><p><span>Each distinct mixed combination receives its own legend row.</span></p></li><li><p><span>Equivalent combinations such as </span><code><span>A/B</span></code><span> and </span><code><span>B/A</span></code><span> are combined.</span></p></li><li><p><span>Component colors remain consistent between individual and collapsed nodes.</span></p></li><li><p><span>Solid and mixed nodes may use the same underlying component colors; the fill treatment distinguishes their meanings.</span></p></li><li><p><span>The selected node geometry is preserved.</span></p></li><li><p><span>The setting is off by default, preserving the previous behavior for existing sessions and datasets.</span></p></li></ul><h3><span>Quick troubleshooting</span></h3><ul><li><p><strong><span>The Mixed Values option is missing:</span></strong><span> Select a field under </span><strong><span>Color Nodes By</span></strong><span>. The option is hidden when node coloring is set to </span><strong><span>None</span></strong><span>.</span></p></li><li><p><strong><span>A mixed value still appears solid:</span></strong><span> Confirm that the option is selected and that the value contains at least two distinct, nonblank components separated by a supported delimiter.</span></p></li><li><p><strong><span>A value is being split unexpectedly:</span></strong><span> Check whether its category label contains </span><code><span>/</span></code><span>, </span><code><span>,</span></code><span>, </span><code><span>;</span></code><span>, </span><code><span>+</span></code><span>, </span><code><span>|</span></code><span>, or the word “and.”</span></p></li><li><p><strong><span>The colors are unexpected:</span></strong><span> Open the Node Color Table and edit the stripes in the mixed-value swatch. Also check for inconsistent spelling or capitalization in the source data.</span></p></li><li><p><strong><span>The component order differs from the source text:</span></strong><span> This is expected. MicrobeTrace uses a canonical order so equivalent mixtures look the same in every view.</span></p></li><li><p><strong><span>Only part of a collapsed node is hollow:</span></strong><span> This is intentional. Only the share belonging to mixed members is hollow.</span></p></li><li><p><strong><span>An individual node has a white center instead of a transparent center:</span></strong><span> Individual mixed nodes intentionally use a neutral white center. Transparency is used for the hollow portion of collapsed aggregate slices.</span></p></li><li><p><strong><span>A transparent aggregate hole looks white:</span></strong><span> The view or exported image may have a white background. Change the visualization background to confirm that the hole is transparent.</span></p></li><li><p><strong><span>The hollow center is hard to see:</span></strong><span> Zoom in or increase the node size. At extremely small on-screen sizes, there may not be enough pixels to display every segment clearly.</span></p></li></ul><h3><span>Current limitations</span></h3><ul><li><p><span>Mixed components are categorical and evenly divided; weighted proportions are not supported.</span></p></li><li><p><span>MicrobeTrace does not infer a mixture from multiple unrelated columns. The components must appear together in the selected node-color field.</span></p></li><li><p><span>Separator characters cannot be used literally within a single category name while mixed-value coloring is enabled.</span></p></li><li><p><span>At extreme zoom levels, very small nodes may not have enough screen pixels to show every color or hollow region clearly.</span></p></li></ul></body></html><!--EndFragment-->
+<p><span>The collapsed group contains three equal outer slices:</span></p><ul><li><p><span>One-third is solid in the color assigned to A.</span></p></li><li><p><span>One-third is solid in the color assigned to B.</span></p></li><li><p><span>One-third has a transparent inner portion and an outer ring divided evenly between C and D.</span></p></li></ul><p><span>Only the one-third associated with the mixed member is hollow. The other two-thirds remain solid.</span></p><p><span>The C and D segments indicate that both values occur in the mixed member. Their equal widths do not indicate that C and D occur in equal biological proportions.</span></p><p><span>If several members have the same mixed label, their combined slice grows according to the number of members. The component colors within that mixed slice remain evenly distributed.</span></p><p><span>Collapsed groups also include:</span></p><ul><li><p><span>A visibly thicker outer border identifying the node as an aggregate</span></p></li><li><p><span>Thin black lines between top-level pie slices</span></p></li><li><p><span>No black inner outline around the hollow portion</span></p></li></ul><p><span>Because the hollow part of a collapsed slice is transparent, it may appear white when the visualization or exported image has a white background.</span></p><p><br></p><h2><span>Reading the legend</span></h2><p><span>The legend deliberately uses rectangular swatches rather than miniature node shapes.</span></p><ul><li><p><span>Solid values use the standard single-color swatch.</span></p></li><li><p><span>Mixed combinations use one rectangular swatch divided into colored stripes.</span></p></li><li><p><span>The stripe order matches the order used in the nodes.</span></p></li><li><p><span>The legend does not use hollow rings or donuts.</span></p></li></ul><p><span>This keeps the legend consistent with the other color-table entries while still showing every component in a mixed value.</span></p><h2><span>Saving and exporting</span></h2><p><span>Saving the project as a </span><code><span>.microbetrace</span></code><span> session preserves the mixed-value setting, component colors, and component transparency values.</span></p><p><span>Normal visualization exports capture the displayed mixed-value styling. Remember that transparent portions of collapsed nodes may appear white in raster exports or other formats that use a white background.</span></p><h2><span>Interpretation guidance</span></h2><p><span>Use the visual shapes as follows:</span></p><ul><li><p><strong><span>Solid</span></strong><span> means one value in one individual node.</span></p></li><li><p><strong><span>Hollow and segmented</span></strong><span> means several values in one individual node.</span></p></li><li><p><strong><span>Filled and proportionally divided with a thick border</span></strong><span> means several nodes have been collapsed.</span></p></li><li><p><strong><span>Partly hollow aggregate</span></strong><span> means that only some members of a collapsed group contain mixed values.</span></p></li></ul><p><span>Do not interpret the equal segments of an individual mixed ring as measured proportions. They are categorical indicators only.</span></p><h2><span>Helpful notes</span></h2><ul><li><p><span>Each node is counted once, even when its value contains multiple components.</span></p></li><li><p><span>Each distinct mixed combination receives its own legend row.</span></p></li><li><p><span>Equivalent combinations such as </span><code><span>A/B</span></code><span> and </span><code><span>B/A</span></code><span> are combined.</span></p></li><li><p><span>Component colors remain consistent between individual and collapsed nodes.</span></p></li><li><p><span>Solid and mixed nodes may use the same underlying component colors; the fill treatment distinguishes their meanings.</span></p></li><li><p><span>The selected node geometry is preserved.</span></p></li><li><p><span>The setting is off by default, preserving the previous behavior for existing sessions and datasets.</span></p></li></ul><h2><span>Quick troubleshooting</span></h2><ul><li><p><strong><span>The Mixed Values option is missing:</span></strong><span> Select a field under </span><strong><span>Color Nodes By</span></strong><span>. The option is hidden when node coloring is set to </span><strong><span>None</span></strong><span>.</span></p></li><li><p><strong><span>A mixed value still appears solid:</span></strong><span> Confirm that the option is selected and that the value contains at least two distinct, nonblank components separated by a supported delimiter.</span></p></li><li><p><strong><span>A value is being split unexpectedly:</span></strong><span> Check whether its category label contains </span><code><span>/</span></code><span>, </span><code><span>,</span></code><span>, </span><code><span>;</span></code><span>, </span><code><span>+</span></code><span>, </span><code><span>|</span></code><span>, or the word “and.”</span></p></li><li><p><strong><span>The colors are unexpected:</span></strong><span> Open the Node Color Table and edit the stripes in the mixed-value swatch. Also check for inconsistent spelling or capitalization in the source data.</span></p></li><li><p><strong><span>The component order differs from the source text:</span></strong><span> This is expected. MicrobeTrace uses a canonical order so equivalent mixtures look the same in every view.</span></p></li><li><p><strong><span>Only part of a collapsed node is hollow:</span></strong><span> This is intentional. Only the share belonging to mixed members is hollow.</span></p></li><li><p><strong><span>An individual node has a white center instead of a transparent center:</span></strong><span> Individual mixed nodes intentionally use a neutral white center. Transparency is used for the hollow portion of collapsed aggregate slices.</span></p></li><li><p><strong><span>A transparent aggregate hole looks white:</span></strong><span> The view or exported image may have a white background. Change the visualization background to confirm that the hole is transparent.</span></p></li><li><p><strong><span>The hollow center is hard to see:</span></strong><span> Zoom in or increase the node size. At extremely small on-screen sizes, there may not be enough pixels to display every segment clearly.</span></p></li></ul><h2><span>Current limitations</span></h2><ul><li><p><span>Mixed components are categorical and evenly divided; weighted proportions are not supported.</span></p></li><li><p><span>MicrobeTrace does not infer a mixture from multiple unrelated columns. The components must appear together in the selected node-color field.</span></p></li><li><p><span>Separator characters cannot be used literally within a single category name while mixed-value coloring is enabled.</span></p></li><li><p><span>At extreme zoom levels, very small nodes may not have enough screen pixels to show every color or hollow region clearly.</span></p></li></ul></body></html><!--EndFragment-->
 </body>
-</html>
-
-## Showing Mixed Values as Hollow, Multi-Color Rings
+</html># Showing Mixed Values as Hollow, Multi-Color Rings
 
 > **⚠️ Feature in development:** This feature is in development and is not yet available on the [[main MicrobeTrace site](https://microbetrace.cdc.gov/)](https://microbetrace.cdc.gov/).
 
@@ -27,7 +20,7 @@ The colored segments are always divided evenly. They identify which values are p
 
 Although this page uses genotypes as examples, the feature can be used with any node field containing mixed categorical values.
 
-### Visual guide
+## Visual guide
 
 | Data represented | Appearance | Meaning |
 | --- | --- | --- |
@@ -38,9 +31,9 @@ Although this page uses genotypes as examples, the feature can be used with any 
 
 Individual mixed nodes have a neutral white center. In collapsed groups, the inner part of a mixed slice is transparent, so the visualization background can be seen through it.
 
-<img alt="image" src="https://github.com/user-attachments/assets/ac2f40a3-44ea-4e23-90e1-3c07d9dc24a1" />
+![Four mixed-value node states: solid individual, mixed individual ring, collapsed group, and collapsed group containing a mixed value](https://github.com/user-attachments/assets/ac2f40a3-44ea-4e23-90e1-3c07d9dc24a1)
 
-### Before you begin
+## Before you begin
 
 Your node data must contain a field that will be used to color the nodes. For example:
 
@@ -71,7 +64,7 @@ Leading and trailing spaces are ignored. Blank, null-like, and `N/A` components 
 
 > Do not use these separator characters as part of a single category name. MicrobeTrace will interpret the value as mixed.
 
-### Enable mixed-value coloring
+## Enable mixed-value coloring
 
 1. Load the node data and launch a visualization.
 2. Open **Settings**.
@@ -84,9 +77,9 @@ The **Mixed Values** option appears only after a field has been selected under *
 
 If the option is not selected, a value such as `2a/3a` is treated as one ordinary category and displayed as a solid node.
 
-<img alt="image" src="https://github.com/user-attachments/assets/fc65f129-f0e0-4f3d-9bb1-a8fc9980c8d6" />
+![MicrobeTrace Styling settings with Color Nodes By set to Genotype and Mixed Values selected](https://github.com/user-attachments/assets/fc65f129-f0e0-4f3d-9bb1-a8fc9980c8d6)
 
-### How mixed rings are calculated
+## How mixed rings are calculated
 
 Every distinct component receives its normal category color. The ring is then divided into equal segments.
 
@@ -100,7 +93,7 @@ The segment sizes do not indicate abundance, probability, allele frequency, or a
 
 The colored band normally occupies the outer 50% of the node’s radius. MicrobeTrace may make small readability adjustments for narrow or irregular parts of custom shapes.
 
-### Consistent ordering
+## Consistent ordering
 
 MicrobeTrace uses a consistent component order across the legend and supported visualizations.
 
@@ -108,7 +101,7 @@ Values containing the same components in a different order are treated as the sa
 
 The existing color-table order is used first. Values that are not already in that order use natural alphanumeric ordering.
 
-### Change colors and transparency
+## Change colors and transparency
 
 The Node Color Table contains entries for solid values and mixed combinations.
 
@@ -132,37 +125,33 @@ The count for a mixed row is the number of nodes containing that mixed combinati
 
 For example, a single `A/B` node contributes one count to the `A/B` row. It does not add half a count to A and half a count to B.
 
-<!-- Add screenshot: Node Color Table showing a mixed-value row with one rectangular striped swatch and its transparency control. -->
-
-### Supported views
+## Supported views
 
 Mixed-value coloring is displayed consistently across the principal node visualizations.
 
-#### 2D Network
+### 2D Network
 
 Individual mixed nodes appear as hollow, segmented rings. The ring follows the node’s selected geometry, including custom shapes.
 
 Collapsed groups appear as aggregate pies with a thicker outer border. Thin black lines separate the aggregate slices.
 
-#### Bubble View
+### Bubble View
 
 Individual mixed nodes use the same hollow ring treatment as the 2D Network.
 
 When nodes are collapsed within a Bubble group, the resulting aggregate bubble uses proportional slices, a thicker outer border, and thin black separators.
 
-#### Map View
+### Map View
 
 Individual map markers display the mixed-value ring using the node’s selected shape. Zooming the geographic map does not change the meaning or ordering of its segments.
 
 Map clustering continues to use the existing Map View cluster behavior rather than the collapsed aggregate pies used in 2D and Bubble views.
 
-#### Phylogenetic View
+### Phylogenetic View
 
 Mixed leaf nodes have a white center surrounded by evenly divided colored ring segments. The component colors and ordering match the other views.
 
-<!-- Add screenshot: The same mixed value displayed in 2D, Bubble, Map, and Phylogenetic views. -->
-
-### Custom and irregular node shapes
+## Custom and irregular node shapes
 
 Mixed-value coloring preserves the selected node shape. It does not replace custom geometry with a circle.
 
@@ -180,9 +169,7 @@ The segmented outer region follows the silhouette of the shape. MicrobeTrace ada
 
 At very small rendered sizes, the center may be enlarged slightly to keep the hollow cue visible. The outer colors remain clipped to the original shape.
 
-<!-- Add screenshot: Several mixed values rendered with circular, person, parasite, virus, and tick shapes. -->
-
-### Mixed values in collapsed groups
+## Mixed values in collapsed groups
 
 Collapsed nodes use a different visual treatment because they represent multiple people, samples, or records.
 
@@ -216,9 +203,9 @@ Collapsed groups also include:
 
 Because the hollow part of a collapsed slice is transparent, it may appear white when the visualization or exported image has a white background.
 
-<!-- Add screenshot: A three-member collapsed node in which exactly one-third is hollow and the remaining two-thirds are solid. -->
+![Three-member collapsed node with exactly one-third hollow and the remaining two-thirds solid](https://github.com/user-attachments/assets/8f51c031-2501-416b-a7fd-9ed8feac4968)
 
-### Reading the legend
+## Reading the legend
 
 The legend deliberately uses rectangular swatches rather than miniature node shapes.
 
@@ -229,13 +216,13 @@ The legend deliberately uses rectangular swatches rather than miniature node sha
 
 This keeps the legend consistent with the other color-table entries while still showing every component in a mixed value.
 
-### Saving and exporting
+## Saving and exporting
 
 Saving the project as a `.microbetrace` session preserves the mixed-value setting, component colors, and component transparency values.
 
 Normal visualization exports capture the displayed mixed-value styling. Remember that transparent portions of collapsed nodes may appear white in raster exports or other formats that use a white background.
 
-### Interpretation guidance
+## Interpretation guidance
 
 Use the visual shapes as follows:
 
@@ -246,7 +233,7 @@ Use the visual shapes as follows:
 
 Do not interpret the equal segments of an individual mixed ring as measured proportions. They are categorical indicators only.
 
-### Helpful notes
+## Helpful notes
 
 - Each node is counted once, even when its value contains multiple components.
 - Each distinct mixed combination receives its own legend row.
@@ -256,7 +243,7 @@ Do not interpret the equal segments of an individual mixed ring as measured prop
 - The selected node geometry is preserved.
 - The setting is off by default, preserving the previous behavior for existing sessions and datasets.
 
-### Quick troubleshooting
+## Quick troubleshooting
 
 - **The Mixed Values option is missing:** Select a field under **Color Nodes By**. The option is hidden when node coloring is set to **None**.
 - **A mixed value still appears solid:** Confirm that the option is selected and that the value contains at least two distinct, nonblank components separated by a supported delimiter.
@@ -268,7 +255,7 @@ Do not interpret the equal segments of an individual mixed ring as measured prop
 - **A transparent aggregate hole looks white:** The view or exported image may have a white background. Change the visualization background to confirm that the hole is transparent.
 - **The hollow center is hard to see:** Zoom in or increase the node size. At extremely small on-screen sizes, there may not be enough pixels to display every segment clearly.
 
-### Current limitations
+## Current limitations
 
 - Mixed components are categorical and evenly divided; weighted proportions are not supported.
 - MicrobeTrace does not infer a mixture from multiple unrelated columns. The components must appear together in the selected node-color field.
