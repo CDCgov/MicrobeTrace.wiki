@@ -2,7 +2,9 @@
 
 Mixed-value node coloring makes it possible to distinguish a node containing one categorical value from a node containing several values. A mixed genotype or other mixed categorical value is displayed as a hollow, segmented ring instead of a pie chart.
 
-By default, the segments are divided evenly. You can also add weights directly to the mixed value when the segments should represent different proportions.
+The unweighted approach is the starting point: enter labels such as `2a/3a` to create equal ring segments that show which values are present.
+
+When relative proportions are known, use the weighted approach: enter a weight after every label, such as `2a:70/3a:30`, to size the ring segments proportionally.
 
 Although this page uses genotypes as examples, the feature can be used with any node field containing mixed categorical values.
 
@@ -14,29 +16,31 @@ Although this page uses genotypes as examples, the feature can be used with any 
 | One node with multiple unweighted values | Hollow, multi-color ring with equal segments | Multiple values are associated with one person, sample, or record. |
 | One node with multiple weighted values | Hollow, multi-color ring with proportional segments | Multiple values are associated with one person, sample, or record, and the source value supplies their relative proportions. |
 | Collapsed group | Filled aggregate pie or bubble with a thicker outline | Multiple nodes have been combined. Outer slices represent the number of nodes in each complete category. |
-| Collapsed group containing mixed values | Aggregate pie or bubble with only the mixed portion hollow | The hollow portion represents the members with mixed values. Weights divide the ring within that outer slice. |
+| Collapsed group containing mixed values | Aggregate pie or bubble with only the mixed portion hollow | The hollow portion represents the members with mixed values. Its ring is divided equally for unweighted values or proportionally for weighted values. |
 
 Individual mixed nodes have a neutral white center. In collapsed groups, the inner part of a mixed slice is transparent, so the visualization background can be seen through it.
 
 ![Four mixed-value node states: solid individual, mixed individual ring, collapsed group, and collapsed group containing a mixed value](https://github.com/user-attachments/assets/ac2f40a3-44ea-4e23-90e1-3c07d9dc24a1)
 
-## Before you begin
+## Unweighted mixed values
 
-Your node data must contain a field that will be used to color the nodes. For example:
+Start with the unweighted approach when the data identifies which values are present but does not provide their relative proportions. Your node data must contain a field that will be used to color the nodes. For example:
 
 | ID | Genotype |
 | --- | --- |
 | Sample 1 | `2a` |
 | Sample 2 | `3a` |
 | Sample 3 | `2a/3a` |
-| Sample 4 | `2a:70/3a:30` |
+| Sample 4 | `2a/3a/6` |
 
-In this example:
+In this unweighted example:
 
 - `Sample 1`, containing only `2a`, is displayed as a solid node.
 - `Sample 2`, containing only `3a`, is displayed as a solid node.
-- `Sample 3` is displayed as a hollow ring divided evenly between the colors assigned to `2a` and `3a`.
-- `Sample 4` is displayed as a hollow ring with 70% assigned to `2a` and 30% assigned to `3a`.
+- `Sample 3` is displayed as a hollow ring divided equally between `2a` and `3a`.
+- `Sample 4` is displayed as a hollow ring divided equally among `2a`, `3a`, and `6`.
+
+Unweighted values are presence indicators. Equal segment widths do not claim that the underlying biological quantities are equal.
 
 MicrobeTrace recognizes mixed values separated by:
 
@@ -51,13 +55,19 @@ Leading and trailing spaces are ignored. Blank, null-like, and `N/A` components 
 
 > If a mixed value contains a comma in a CSV file, quote the complete field, for example `"2a,3a"`. Do not use the supported separators as part of a single category name while mixed-value coloring is enabled.
 
-## Add weights to a mixed value
+## Weighted mixed values
 
-Add a weight after each component using `<label>:<weight>`. For example:
+Use the weighted approach when the source data includes relative proportions. Add a weight after every component using `<label>:<weight>`. For example:
 
-```text
-2a:70/3a:30
-```
+| ID | Genotype |
+| --- | --- |
+| Sample 5 | `2a:70/3a:30` |
+| Sample 6 | `2a:25/3a:25/6:50` |
+
+In this weighted example:
+
+- `Sample 5` is displayed as a hollow ring with 70% assigned to `2a` and 30% assigned to `3a`.
+- `Sample 6` is displayed as a hollow ring with 25% assigned to `2a`, 25% assigned to `3a`, and 50% assigned to `6`.
 
 Weights may be counts, decimals, or percentages. MicrobeTrace normalizes them automatically, so these values produce the same 70-to-30 ring:
 
@@ -78,7 +88,7 @@ If a weighted value is incomplete or invalid, MicrobeTrace safely displays that 
 - `A:-1/B:2` because negative weights are not allowed
 - `A:many/B:2` because the weight is not numeric
 
-Legacy values such as `A/B` remain valid and use equal proportions.
+Existing unweighted values such as `A/B` remain valid and continue to use equal proportions.
 
 ## Enable mixed-value coloring
 
@@ -97,12 +107,19 @@ If the option is not selected, a value such as `2a/3a` or `2a:70/3a:30` is treat
 
 ## How mixed rings are calculated
 
-Every distinct component receives its normal category color and transparency. Only the component label controls those style assignments; changing its weight changes the segment size, not its color.
+Every distinct component receives its normal category color and transparency. Only the component label controls those style assignments. When weights are present, changing a weight changes the segment size, not its color.
 
-- An unweighted value such as `A/B` creates two equal segments.
-- An unweighted value such as `A/B/C` creates three equal segments.
-- A weighted value such as `A:3/B:1` creates a 75% A segment and a 25% B segment.
+### Unweighted calculation
+
+- `A/B` creates two equal segments.
+- `A/B/C` creates three equal segments.
 - `A/A` contains only one distinct component and therefore remains solid.
+
+Unweighted segments identify the distinct values that are present. They do not represent measured abundance, probability, allele frequency, or another quantitative proportion.
+
+### Weighted calculation
+
+- `A:3/B:1` creates a 75% A segment and a 25% B segment.
 - `A:2/A:1/B:1` merges the duplicate A entries and creates the same 75-to-25 ring as `A:3/B:1`.
 
 The final segment is closed exactly at the end of the ring so rounding does not leave a visible gap.
@@ -193,25 +210,33 @@ At very small rendered sizes, the center may be enlarged slightly to keep the ho
 
 Collapsed nodes use a different visual treatment because they represent multiple people, samples, or records.
 
-The aggregate pie’s outer slices represent the number of members belonging to each complete category. A mixed member occupies the same outer share as any other member. Its supplied weights divide only the hollow ring within that slice; they do not change the member’s share of the collapsed group.
+The aggregate pie’s outer slices represent the number of members belonging to each complete category. A mixed member occupies the same outer share as any other member. Using weights changes only the divisions within that member’s hollow ring; it does not change the member’s share of the collapsed group.
 
-For example, consider a collapsed group containing three nodes:
+### Unweighted collapsed example
+
+Start with a collapsed group containing one unweighted mixed member:
 
 | Member | Value |
 | --- | --- |
 | Person 1 | `A` |
 | Person 2 | `B` |
-| Person 3 | `C:3/D:1` |
+| Person 3 | `C/D` |
 
 The collapsed group contains three equal outer slices:
 
 - One-third is solid in the color assigned to A.
 - One-third is solid in the color assigned to B.
-- One-third has a transparent inner portion and an outer ring divided 75% C and 25% D.
+- One-third has a transparent inner portion and an outer ring divided equally between C and D.
+
+![Three-member collapsed node with exactly one-third hollow and the remaining two-thirds solid](https://github.com/user-attachments/assets/8f51c031-2501-416b-a7fd-9ed8feac4968)
+
+### Weighted collapsed example
+
+If Person 3’s value is changed to `C:3/D:1`, the three outer slices remain equal because the group still contains three members. Only Person 3’s hollow ring changes: it is divided 75% C and 25% D.
 
 Only the one-third associated with the mixed member is hollow. The other two-thirds remain solid.
 
-If several members have the same normalized mixed ratio, their combined outer slice grows according to the number of members. The component colors and weights within that mixed slice stay proportional to the normalized ratio.
+If several members have the same normalized mixture, their combined outer slice grows according to the number of members. Unweighted mixtures remain evenly divided, while weighted mixtures retain their normalized proportions within that slice.
 
 Collapsed groups also include:
 
@@ -221,11 +246,11 @@ Collapsed groups also include:
 
 Because the hollow part of a collapsed slice is transparent, it may appear white when the visualization or exported image has a white background.
 
-![Three-member collapsed node with exactly one-third hollow and the remaining two-thirds solid](https://github.com/user-attachments/assets/8f51c031-2501-416b-a7fd-9ed8feac4968)
-
 ## Reading the legend
 
 The legend deliberately uses rectangular swatches rather than miniature node shapes.
+
+For an unweighted value such as `A/B`, the swatch has two equal stripes and the row is labeled `A 50% / B 50%`. For a weighted value such as `A:3/B:1`, the swatch uses 75% of its width for A and 25% for B, and the row is labeled `A 75% / B 25%`.
 
 - Solid values use the standard single-color swatch.
 - Mixed combinations use one rectangular swatch divided into colored stripes.
@@ -243,7 +268,7 @@ Saving the project as a `.microbetrace` session preserves the mixed-value settin
 
 Existing sessions, unweighted mixed values, and color assignments remain compatible. Legacy mixed values continue to use equal proportions.
 
-Normal visualization exports capture the displayed weighted styling. Remember that transparent portions of collapsed nodes may appear white in raster exports or other formats that use a white background.
+Normal visualization exports capture the displayed mixed-value styling, including both equal unweighted segments and proportional weighted segments. Remember that transparent portions of collapsed nodes may appear white in raster exports or other formats that use a white background.
 
 ## Interpretation guidance
 
@@ -260,8 +285,9 @@ Only interpret segment widths as proportions when the source value includes vali
 ## Helpful notes
 
 - Each node is counted once, even when its value contains multiple components.
-- Each distinct normalized mixed ratio receives its own legend row.
-- Equivalent values such as `A:70/B:30`, `B:30/A:70`, and `A:7/B:3` are combined.
+- Each distinct normalized mixed combination or ratio receives its own legend row.
+- Equivalent unweighted values such as `A/B` and `B/A` are combined.
+- Equivalent weighted values such as `A:70/B:30`, `B:30/A:70`, and `A:7/B:3` are combined.
 - Duplicate component labels are merged by adding their weights.
 - Component colors and transparency remain consistent between individual and collapsed nodes.
 - Solid and mixed nodes may use the same underlying component colors; the fill treatment distinguishes their meanings.
