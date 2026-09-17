@@ -1,5 +1,3 @@
-# Showing Mixed Values as Hollow, Multi-Color Rings
-
 > **⚠️ Feature in development:** This feature is in development and is not yet available on the [main MicrobeTrace site](https://microbetrace.cdc.gov/).
 
 Mixed-value node coloring makes it possible to distinguish a node containing one categorical value from a node containing several values. A mixed genotype or other mixed categorical value is displayed as a hollow, segmented ring instead of a pie chart.
