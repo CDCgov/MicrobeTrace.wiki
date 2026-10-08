@@ -42,3 +42,64 @@ This graphic can be saved. To do this, click the download icon on the top left c
  Use the export dialog to navigate to the desired destination and type in a filename. The heatmap graphic can be saved as either a png or jpg image file. In addition, you can also export distances in the form of a csv file. 
 
 ![image](https://github.com/user-attachments/assets/78a82e7f-4fcd-43b8-82f3-ee9a3041c0cf)
+
+## Custom Heatmaps
+
+> **⚠️ Feature in development:** Custom Heatmaps are in development and are not yet available on the [main MicrobeTrace site](https://microbetrace.cdc.gov/).
+
+Custom Heatmaps use fields already present on imported node or link records. The imported data does not have to be a CSV. Choose a layout based on how each record stores the values you want to display.
+
+### Choose a data layout
+
+1. Import the records and launch MicrobeTrace.
+2. Select **View > Heatmap**.
+3. Select the **Settings** gear in the Heatmap toolbar, then open **Configuration**.
+4. Choose the matching **Data Layout**.
+
+| Data Layout | Use it when each record contains | Fields to choose |
+| --- | --- | --- |
+| **One cell value per record (long)** | One row label, one column label, and one value | **Column Axis**, **Row Axis**, and **Cell Value** |
+| **Multiple cell values per record (wide)** | One row label and values for several Heatmap columns | **Row Labels** and one or more **Value Columns** |
+
+MicrobeTrace suggests fields when you switch layouts. Review those suggestions before interpreting the Heatmap. Row and column labels are shown by default when you switch to either custom layout; they can be hidden in **Appearance**.
+
+### One cell value per record (long)
+
+Use this layout when each record supplies a single Heatmap cell. For example:
+
+| Serum | Isolate ID | HI Titer |
+| --- | --- | ---: |
+| S1 | Virus A | 40 |
+| S2 | Virus A | 80 |
+| S1 | Virus B | 20 |
+| S2 | Virus B | 40 |
+
+Set **Column Axis** to `Serum`, **Row Axis** to `Isolate ID`, and **Cell Value** to `HI Titer`. The same layout can be used with categorical results by selecting a categorical field as **Cell Value**.
+
+![Long custom Heatmap configuration showing one cell value per record](https://raw.githubusercontent.com/wiki/CDCgov/MicrobeTrace/images/custom-heatmap-long-configuration.png)
+
+### Multiple cell values per record (wide)
+
+Use this layout when each record supplies an entire Heatmap row. For example:
+
+| Virus | A/Bris/10/07 | A/Per/16/09 | A/S Aus/3/11 |
+| --- | ---: | ---: | ---: |
+| A/Brisbane/10/2007 | 1280 | 160 | 320 |
+| A/Perth/16/2009 | 80 | 1280 | 640 |
+| A/Ghana/FS-11-1014/2011 | 320 | 160 | not tested |
+
+Set **Row Labels** to `Virus`, then select all assay fields under **Value Columns**. Each selected value field becomes a Heatmap column.
+
+![Wide custom Heatmap configuration showing multiple cell values per record](https://raw.githubusercontent.com/wiki/CDCgov/MicrobeTrace/images/custom-heatmap-wide-configuration.png)
+
+### Interpret and refine a custom Heatmap
+
+- Numeric values use a continuous color scale. Categorical values use a separate color for each category.
+- Blank or recognized missing values are displayed as **No Data**. The missing-value color can be changed under **Appearance**.
+- Hover over a cell to see its row label, column label, and value.
+- Use **Sort Rows By** when a field provides the desired order. Use **Invert X Axis** or **Invert Y Axis** under **Appearance** to reverse an axis.
+- If more than one long-format record maps to the same row and column, MicrobeTrace displays a warning and renders the first non-missing value.
+
+### Save or export
+
+The Heatmap toolbar can export the displayed custom Heatmap as PNG, JPEG, or SVG, or export the displayed matrix as CSV. Saving a `.microbetrace` session preserves the custom layout, selected fields, colors, label visibility, sorting, and axis direction.
