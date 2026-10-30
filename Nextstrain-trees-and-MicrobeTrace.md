@@ -4,7 +4,7 @@ Nextstrain users can now directly view Nextstrain tree data in MicrobeTrace with
 * Scroll to the bottom with the download options.
 * You will see View this dataset on other platforms; click MicrobeTrace.
 * The data instantly opens in MicrobeTrace as a 2D network.
-* CAVEAT: the tree has to have less than 500 taxa.
+* Updates to MicrobeTrace now allow it to import trees larger than 500 nodes.
 
 ![Image](https://github.com/user-attachments/assets/c200f64d-f322-4790-a7b2-5e2528aeb0c8)
 
