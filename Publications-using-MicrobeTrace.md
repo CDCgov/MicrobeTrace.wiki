@@ -61,9 +61,7 @@
 
 [Phylogenomic analysis of Neisseria gonorrhoeae transmission to assess sexual mixing and HIV transmission risk in England: a cross-sectional, observational, whole-genome sequencing study](https://pubmed.ncbi.nlm.nih.gov/31978353/)
 
-
-[Tuberculosis Outbreak Associated With Delayed Diagnosis and Long Infectious Periods in Rural Arkansas, 2010-2018]
-(https://pubmed.ncbi.nlm.nih.gov/33729050/)
+[Tuberculosis Outbreak Associated With Delayed Diagnosis and Long Infectious Periods in Rural Arkansas, 2010-2018](https://pubmed.ncbi.nlm.nih.gov/33729050/)
 
 [Evaluation of an ensemble-based distance statistic for clustering MLST datasets using epidemiologically defined clusters of cyclosporiasis](https://pubmed.ncbi.nlm.nih.gov/32741426/)
 
