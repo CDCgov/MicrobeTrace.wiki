@@ -68,6 +68,7 @@ Simulated Data:
 | View | Docs | Demo |
 | ---- | ---- | ---- |
 | 2D Network | [Read 🗎](https://github.com/CDCgov/MicrobeTrace/wiki/Network-View) | [Watch ▶️](https://www.youtube.com/watch?v=T5IHSveMBPY) |
+| 3D Network (development) | [Read 🗎](https://github.com/CDCgov/MicrobeTrace/wiki/3D-Network-View) | |
 | Table | [Read 🗎](https://github.com/CDCgov/MicrobeTrace/wiki/Table) | [Watch ▶️](https://www.youtube.com/watch?v=ohoIePqNfrA) |
 | Aggregation | [Read 🗎](https://github.com/CDCgov/MicrobeTrace/wiki/Aggregation) | [Watch ▶️](https://www.youtube.com/watch?v=MW9oT-8mV0I) |
 | Bubbles | [Read 🗎](https://github.com/CDCgov/MicrobeTrace/wiki/Bubbles) | [Watch ▶️](https://www.youtube.com/watch?v=rUx-DwGE9wU) |
