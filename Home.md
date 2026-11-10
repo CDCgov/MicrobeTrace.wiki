@@ -89,6 +89,7 @@ _As of July 2026, MicrobeTrace has received more than 36K visitors, including ov
 
 ## More
 
+* [Reproducibility Report (development)](https://github.com/CDCgov/MicrobeTrace/wiki/Reproducibility-Report)
 * Watch [Using MicrobeTrace - Adjusting genetic distance threshold settings ](https://www.youtube.com/watch?v=gvg-GfZcM4Y)
 * [Troubleshooting](https://github.com/CDCgov/MicrobeTrace/wiki/Troubleshooting)
 
