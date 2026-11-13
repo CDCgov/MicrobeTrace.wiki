@@ -72,9 +72,9 @@ Image retention covers the 2D network, Map, Bubble, Phylogenetic Tree, Heatmap, 
 
 <img alt="Optional report title and summary fields filled with a North region network review and separate question, findings, and limitations paragraphs" src="https://raw.githubusercontent.com/wiki/CDCgov/MicrobeTrace/images/reproducibility-report/02-title-and-summary.png" />
 
-5. Open **Review exported images**. Add an optional title and caption to each image. Use **Move up** and **Move down** to change their order, or **Remove** to leave an accidental export out of future reports.
+5. Open **Optional tools → Review exported images**. Add an optional title and complete **Caption and accessible description — required for reports** for each image. Explain its purpose, important labels, relationships, selections, patterns, and legend meanings. Open the full-size image, check readable labels and meanings without color, and confirm its review. Editing the title, caption, or caption language requires review again. Use **Move up** and **Move down** to change image order, or **Remove** to leave an accidental export out of future reports.
 
-<img alt="Review exported images showing a retained network thumbnail, its filename and export time, title and caption fields, and ordering and removal controls" src="https://raw.githubusercontent.com/wiki/CDCgov/MicrobeTrace/images/reproducibility-report/04-review-images.png" />
+<img alt="Image review showing the retained network thumbnail and export metadata, title, caption and accessible description, caption language, recorded image review, download-with-description and original download buttons, and ordering/removal controls" src="https://raw.githubusercontent.com/wiki/CDCgov/MicrobeTrace/images/reproducibility-report/04-review-images.png" />
 
 6. Select **Save investigation** and save an investigation bundle again to include the new images and report text.
 7. Extract the downloaded ZIP and open **investigation-record.html** in a browser.
@@ -91,11 +91,11 @@ The report preserves each image as it appeared when exported. Later filtering, l
 
 1. Open **Reproducibility Report** and select **Download report PDF**.
 2. Open the downloaded PDF. It includes the report title, summary, exported images and captions, saved findings, and recorded analysis settings.
-3. Use the **Sections** index to jump to a section, **Back to sections** in the page footer to return, and the audit-appendix links for detailed records.
+3. Use the **Sections** index and heading bookmarks to jump to a section. Numbered audit-appendix links identify the figure or record, and **Return to section index** at the end returns to the index. Current PDFs omit repeated footer links to preserve reading order.
 
-<img alt="The first page of the generated PDF, with a colored report banner, network counts, clickable section names and page numbers, an Audit appendix entry, and Back to sections in the footer" src="https://raw.githubusercontent.com/wiki/CDCgov/MicrobeTrace/images/reproducibility-report/16-pdf-index.png" />
+<img alt="The first page of the generated PDF, with a colored report banner, loaded and visible counts, a linked section index with page references, and an Audit appendix link" src="https://raw.githubusercontent.com/wiki/CDCgov/MicrobeTrace/images/reproducibility-report/16-pdf-index.png" />
 
-The PDF presents expandable HTML details in a linked **Audit appendix**. Use **Return to report** there to go back to the original reference. Original image files and exact supporting data remain in the investigation bundle.
+The PDF presents expandable HTML details in a linked **Audit appendix**. Its numbered return links take you to the figure or supporting-record reference. Original image files and exact supporting data remain in the investigation bundle.
 
 HTML and PDF reports are for reading and sharing. Keep the investigation bundle or `.microbetrace` session when you want to reopen and continue the analysis. Downloading a report does not rerun calculations.
 
@@ -300,6 +300,25 @@ During preparation, wait for the save controls to become available again. **Down
 - **Edit relationship layers:** Name, enable, disable, reorder, or style existing relationship sources. A relationship supported by several enabled sources is counted once.
 - **Edit notes:** Attach plain-text notes to the investigation, samples, relationships, or cohorts. Search the note list or use the linked and unlinked counts to review a group.
 - **Report text and captions:** These explain your findings without changing completed calculations or the original exported images.
+
+### Accessible descriptions, recovery, and keyboard use
+
+<img alt="Reproducibility Report with Save investigation, Download report PDF, options to review images or save a standalone session, completed and stale result counts, linked and unlinked note counts, and collapsed Optional tools" src="https://raw.githubusercontent.com/wiki/CDCgov/MicrobeTrace/images/reproducibility-report/18-accessible-controls.png" />
+
+- **Image review:** Expand **View image at full size** and check readable labels, normal-text contrast of at least 4.5:1, and meanings that can be understood without color. After changing the title, caption, or caption language, inspect and record review again. Replace faint older images rather than silently changing their original pixels.
+- **Image descriptions:** For accessible reports, provide a meaningful caption and recorded image review for every retained image. A filename or view name alone is insufficient. If the warning appears, use **Review images** to reach the affected description. Use **Save standalone session** to preserve your work without producing a report; no report content is silently omitted from a requested bundle.
+- **Share an original with its description:** After captioning and reviewing an image, choose **Download with description**. Share the complete ZIP, containing the unchanged image, an offline readable description and data/key, a text description, and its historical supporting record when available. This image package does not reopen the investigation.
+- **Undo:** After deleting a cohort, note, or retained image, or replacing cohort membership, use the Undo control above Optional tools. The last ten such actions can be recovered while the same investigation is open, including when you close and reopen the panel. Opening another investigation or refreshing the page clears recovery history. Save a session for durable recovery.
+- **Keyboard:** Use Tab and Shift+Tab to move between controls. Enter or Space opens a disclosure or selects a checkbox. In a searchable picker, search, select multiple options, and move through result pages without losing selections. Results show at most 50 matches per page. Escape closes the picker and returns focus. In view settings, use arrow keys, Home, and End to switch tabs. Focus a scrollable report table and use the arrow keys to see wider content.
+- **Text language:** The report interface and headings are English. Optional language controls on the summary, each caption, and each note mark a passage for assistive technology, using codes such as `en`, `es`, or `fr`; they do not translate it. Put passages in different languages in separate notes. Unsupported PDF characters produce an explanation instead of a damaged download; save the HTML bundle or standalone session to retain the exact text.
+- **Export with an accessibility warning:** Missing image descriptions or unfinished reviews do not prevent exporting. Before each affected PDF or bundle export, respond to the popup: **Export anyway**, **Review images**, or **Cancel**. Export anyway records the acknowledgement and outstanding checks in that captured report; it does not change the open investigation or establish compliance. A previous export never approves the next one. Standalone session and local saves do not require this warning.
+- **Download messages:** The temporary notice can be dismissed; it does not take keyboard focus. Review **Optional tools → Recent download messages** or your browser's download list later. Table cohort creation also retains its latest outcome beside the table controls.
+
+<img alt="Accessibility warning dialog explaining missing descriptions or unfinished image review, listing the affected image, and offering Cancel, Review images, and Export anyway" src="https://raw.githubusercontent.com/wiki/CDCgov/MicrobeTrace/images/reproducibility-report/19-export-warning.png" />
+
+Each numbered figure also has readable data/key tables from its saved capture. New exports include available view labels/tables and exact heatmap values. These supplement the caption; describe the actual view population, patterns, selections, units, and important legend meanings.
+
+Captions and automated validation cannot establish Section 508 compliance. Authors must also check the figures themselves and complete the documented screen-reader and PDF reading-order review.
 
 ### Quick troubleshooting
 
