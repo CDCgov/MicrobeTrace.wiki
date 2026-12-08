@@ -22,7 +22,7 @@ Read through the rest of the page for training resources before you try the tool
 
 Download and read the user manuals below- now available in multiple languages!!
 
-**ENGLISH** (https://github.com/CDCgov/MicrobeTrace/files/9577093/MicrobeTrace_User_Manual_v0.6.2_Oct_2021.pdf) 
+**ENGLISH** (https://github.com/CDCgov/MicrobeTrace/blob/dev/docs/MicrobeTrace2.0UserManual_2026_FINAL_508pass.pdf) 
 
 **SPANISH** (https://github.com/CDCgov/MicrobeTrace/raw/master/docs/MicrobeTrace_manual_May_2021_Espanol_508.docx)
 
