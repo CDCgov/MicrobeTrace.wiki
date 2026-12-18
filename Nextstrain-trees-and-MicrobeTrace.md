@@ -13,7 +13,7 @@ CDC users who have their own Nextstrain build on Scicomp will be able to use thi
 
 
 
-Alternatively, Nextstrain trees can be downloaded in Newick format and used as input into MicrobeTrace.
+Alternatively, Nextstrain trees can be downloaded in Auspice (Nextstrain) JSON or in Newick format and used as input into MicrobeTrace.
 
 When you select for tree branch lengths to be displayed as **Divergence**, Nextstrain trees show the number of mutations on the x-axis under the tree.
 
